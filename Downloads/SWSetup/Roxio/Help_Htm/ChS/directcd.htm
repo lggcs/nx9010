@@ -1,0 +1,731 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=GB2312">
+<meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 6.0.5">
+<meta name="TEMPLATEBASE" content="Roxio Generic HTML 1.0">
+<meta name="TEMPLATEVERSION" content="5.2.2">
+<meta name="LASTUPDATED" content="02/20/02 13:27:42">
+<meta name="SUBJECT" content="Software">
+<meta name="REVISION" content="A01">
+<link rel="stylesheet" type="text/css" href="roxio.css">
+<title>使用 DirectCD 制作数据 CD</title>
+</head>
+
+<body bgcolor="#FFFFFF">
+
+<p><a href="index.htm">返回目录页面</a></p>
+
+
+<p><br clear="all"></p>
+
+<a name="124509"> </a><h2>使用 DirectCD 制作数据 CD</h2>
+
+<p> <a href="directcd.htm#124516">DirectCD 入门</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#124558">了解 CD-R 和 CD-RW 技术</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#124599">DirectCD 的用途</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#124629">启动 DirectCD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#124648">了解 DirectCD 主窗口</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#124755">更改 DirectCD 选项</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#124816">将文件复制到 CD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#125120">弹出 CD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#125261">读取 CD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#125354">添加文件和拭除文件</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#125549">检查 CD 查找问题</a>
+
+
+</p>
+
+  <hr>
+  <a name="124516"> </a>  <h3>DirectCD 入门</h3>
+
+<p>
+  <a name="124520"> </a>  DirectCD 能格式化可记录 CD (CD-R)、可重写 CD (CDRW) 或 DVD-R 光盘，可以将文件直接复制到光盘上，就像将文件复制到软盘或可移动驱动器那样。然后可使用“Windows 资源管理器”或任何其它可读写驱动器盘符的程序将文件复制到 CD 中。</p>
+
+
+<p>
+  <a name="124522"> </a>  DirectCD 提供基于 UDF v.1.5 的文件系统并使用数据包写入技术将数据写入 CD。此文件系统可令 CD 刻录机能够访问驱动器中格式化后的 CD。</p>
+
+
+<p>
+  <a name="124554"> </a>  格式化 CD 后，您可在“Windows 资源管理器”中使用拖放以及其它方法，将文件复制到 CD 上。请参阅<a href="directcd.htm#125079">复制方法</a>。</p>
+
+
+  <hr>
+  <a name="124558"> </a>  <h3>了解 CD-R 和 CD-RW 技术</h3>
+
+<p>
+  <a name="124560"> </a>  如果您不熟悉如何制作自己的数据 CD，如下部分将有助于理解一些相关术语和技术。</p>
+
+
+  <a name="124562"> </a>  <h4>关于 CD 可重写技术</h4>
+
+<p>
+  <a name="124568"> </a>  如果您有 CD 可重写驱动器，可使用两种类型的 CD 来制作自己的 CD： </p>
+
+<ul>
+  <li><a name="124570"> </a>CD 可录 (CD-R) 光盘  <li><a name="124572"> </a>CD 可重写 (CD-RW) 光盘</ul>
+
+<p>
+  <a name="124574"> </a>  CD-RW 类似 CD-R 技术一样，允许将信息录制到 CD 上。不同的是，使用 CD-RW 您也可拭除 CD 上的内容并将新信息重写到其中。每种 CD 类型都有其独特的优点，这取决于使用 CD 的方法。</p>
+
+
+  <a name="124577"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong>  仅 CD-RW 和 MultiRead CD-ROM 驱动器可读取 CD-RW 光盘，仅 CD-RW 驱动器可将数据写入到 CDRW 光盘。</td>
+    </tr>
+  </table>
+
+
+  <a name="124579"> </a>  <h4>关于 UDF v.1.5</h4>
+
+<p>
+  <a name="124587"> </a>  “通用光盘格式” 1.5 版为文件系统标准，该标准可使 CD 刻录机成为计算机系统上的逻辑设备。换言之，UDF 允许在 CD 刻录机中对 CD 读写文件，如同对软盘或硬盘读写文件一样。 </p>
+
+
+<p>
+  <a name="124593"> </a>  如果已安装 DirectCD 5.0，您的系统将自动拥有读取 UDF v.1.5 格式 CD 所需的 UDF Reader。使用 DirectCD 制作 CD 时，它自动将 Windows 版的 UDF Reader 复制到 CD。将该 CD 插入驱动器时，读取程序将自动询问是否要进行安装。 </p>
+
+
+<p>
+  <a name="124597"> </a>  UDF v.1.5 兼容读取程序可用于多数常用操作系统，要使 CD 刻录机可读取 UDF v.1.5 格式的 CD，则必须安装读取程序。</p>
+
+
+  <hr>
+  <a name="124599"> </a>  <h3>DirectCD 的用途</h3>
+
+<p>
+  <a name="124603"> </a>  DirectCD 是将数据文件复制到 CD 中最简便的方法。DirectCD 的一些用途包括：</p>
+
+<ul>
+  <li><a name="124605"> </a>存档数据  <li><a name="124607"> </a>备份硬盘  <li><a name="124609"> </a>将信息传播到现场办公室  <li><a name="124611"> </a>将数据传送和分发到其它 Windows 系统  <li><a name="124613"> </a>分发数据库</ul>
+
+<p>
+  <a name="124617"> </a>  制作 CD 时应使用 CD 原版盘制作软件（如 Easy CD Creator）制作：</p>
+
+<ul>
+  <li><a name="124619"> </a>在工厂大规模复制 CD 前制作 CD 测试副本  <li><a name="124621"> </a>可在不同操作系统中读取的 CD，如 DOS 或 Windows 3.x 操作系统  <li><a name="124623"> </a>音乐 CD  <li><a name="124625"> </a>特殊数据 CD，如增强型 CD</ul>
+
+<p>
+  <a name="124627"> </a>  有关详细信息，请参阅 CD 原版盘制作软件的“在线帮助”。</p>
+
+
+  <hr>
+  <a name="124629"> </a>  <h3>启动 DirectCD</h3>
+
+<p>
+  <a name="124635"> </a>  选择启动 DirectCD 的一种方法，以便开始将文件复制到 CD：</p>
+
+<ul>
+  <li><a name="124637"> </a>在“Easy CD Creator 项目选择器”窗口中，单击<strong>制作数据 CD</strong>，然后单击 <strong>DirectCD</strong>。  <li><a name="124639"> </a>在 Windows 任务栏上，单击<strong>开始</strong>，依次指向<strong>程序Roxio Easy CD Creator 5应用程序</strong>，并选择 <strong>DirectCD 格式化实用工具</strong>。  <li><a name="124642"> </a>双击 Windows 任务栏上的 DirectCD 图标 <img src="images/dcd_bas5.jpg" height="35" width="38" alt="">
+。  <li><a name="124644"> </a>将已使用 DirectCD 或其它 UDF v.1.5 兼容程序进行格式化的 CD-R、CD-RW 或 DVD-R 光盘插入您的 CD 或 DVD 刻录机。几秒钟后，出现“CD 就绪”对话框。这表示现在您可以使用能读写驱动器盘符的任何程序来读写文件。</ul>
+
+<p>
+  <a name="124646"> </a>  DirectCD 主窗口出现，您可在此处格式化 CD 以便使用拖放方式复制文件。</p>
+
+
+  <hr>
+  <a name="124648"> </a>  <h3>了解 DirectCD 主窗口</h3>
+
+<p>
+  <a name="124671"> </a>  DirectCD 主窗口显示 DirectCD 的功能并显示关于所选 CD 刻录机及 CD 的信息。在这里，您可以格式化准备用于复制文件的 CD。格式化 CD 后，使用“Windows 资源管理器”或其它 Windows 程序将文件复制到该 CD。请参阅<a href="directcd.htm#125079">复制方法</a>。</p>
+
+
+<p>
+  <a name="1059305"> </a>  <img src="images/dcd_bas6.jpg" height="282" width="401" alt="">
+</p>
+
+<ul>
+  <li><a name="124673"> </a><strong>选择 CD：</strong>选择含有您要处理 CD 的 CD 刻录机。如果仅安装了一台 CD 刻录机，系统则为您自动选择此 CD 刻录机。如果您要使用的 CD 刻录机没有列出，确保已正确安装或查看 Roxio 网站来查找支持驱动器的更新程序。  <li><a name="124675"> </a><strong>CD 信息：</strong>显示关于所选 CD 刻录机中 CD 的下列信息：   <ul>
+    <li><a name="124679"> </a><strong>状态：</strong>CD 的当前状态。关于“状态”和“类型”信息，请参阅“在线帮助”。     <li><a name="124681"> </a><strong>标签：</strong>键入以标识 CD 的名称。    <li><a name="124683"> </a><strong>可用空间：</strong>CD 上可用的空间量 (MB)。    <li><a name="124685"> </a><strong>总空间：</strong>CD 可存储的数据量 (MB)。    <li><a name="124689"> </a><strong>类型：</strong>CD 类型。关于“状态”和“类型”信息，请参阅“在线帮助”。     <li><a name="124691"> </a><strong>已压缩：</strong>CD 的压缩状态：“是”或“否”。    <li><a name="124693"> </a><strong>使用者：</strong>当前使用该 CD 的程序。  </ul>
+  <li><a name="124709"> </a><strong>格式化 CD：</strong>显示“格式化”对话框，您可在此处格式化一个新的、未使用的 CD。格式化 CD 后将为接收文件做准备。您也可格式化先前使用过的 CD-RW 或 DVD-R光盘 ，这样将使删除该 CD 上的任何现有文件。请参阅<a href="directcd.htm#124822">首次将文件复制到 CD-R 光盘</a>、<a href="directcd.htm#124887">首次将文件复制到 CD-RW 光盘</a>、<a href="directcd.htm#124987">首次将文件复制到 DVD-R 光盘</a>。  <li><a name="124721"> </a><strong>弹出：</strong>从当前所选 CD 刻录机中弹出 CD。可能会出现“弹出选项”对话框，这取决于选定的 CD 类型和所选的选项。请参阅<a href="directcd.htm#125126">弹出 CD-R 光盘</a>、<a href="directcd.htm#125247">弹出 CD-RW 或 DVD-R 光盘</a>。  <li><a name="124729"> </a><strong>CD 实用工具：</strong>显示“实用工具”对话框，您可在此处访问 ScanDisc。请参阅<a href="directcd.htm#125549">检查 CD 查找问题</a>。  <li><a name="124735"> </a><strong>拭除 CD：</strong>允许拭除 CD-RW 或 DVD-R光盘的内容以释放空间。请参阅<a href="directcd.htm#125454">拭除 CD</a>。  <li><a name="124741"> </a><strong>使可写：</strong>允许将文件添加到使用 Easy CD Creator 制作的 CD-R 光盘，制作光盘时选中 Easy CD Creator “关闭会话”和“保持 CD 打开”选项打开的。将更多文件添加到 CD 之前，必须使其可写。请参阅<a href="directcd.htm#125360">将更多文件添加到 Easy CD Creator CD-R 光盘</a>。  <li><a name="124743"> </a><strong>Web-CheckUp：</strong>启动计算机的浏览器并自动转到软件更新网站。   <li><a name="124749"> </a><strong>选项：</strong>显示“选项”对话框，可在此处更改 DirectCD 的选项。请参阅<a href="directcd.htm#124755">更改 DirectCD 选项</a>。</ul>
+
+  <hr>
+  <a name="124755"> </a>  <h3>更改 DirectCD 选项</h3>
+
+<p>
+  <a name="124781"> </a>  DirectCD 允许自定义若干选项。 </p>
+
+
+<p>
+  <a name="124783"> </a>  要更改选项：</p>
+
+<ol type="1">
+  <li value="1"><a name="124787"> </a>在 DirectCD 主窗口的“选择 CD”下拉列表框中，选择所需 CD 刻录机。  <li value="2"><a name="124792"> </a>单击<strong>选项</strong>。“选项”对话框出现。</ol>
+
+<p>
+  <a name="1059309"> </a>  <img src="images/dcd_bas2.jpg" height="376" width="543" alt="">
+</p>
+
+<ol type="1">
+  <li value="3"><a name="124794"> </a>根据需要更改选项。    <dl>
+      <dt><a name="124797"> </a>无论何时在该计算机上使用 DirectCD 都应用所选选项。</dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="1059313"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="123867"> </a>设置</th>
+    <th align="left" valign="top"><a name="123869"> </a>说明</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123875"> </a>显示 CD 就绪通知</td>
+    <td align="left" valign="top"><a name="123879"> </a>如果希望在 CD 就绪时出现“CD 就绪”提示对话框，请选择此选项。这表示您将使用 DirectCD 格式化的 CD 插入 CD 刻录机时，该 CD 为直接读写访问准备就绪。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123885"> </a>显示 CD 弹出通知</td>
+    <td align="left" valign="top"><a name="123887"> </a>如果希望每次使用 DirectCD 弹出 CD 时出现“CD 已弹出”提示对话框，请选择此选项。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123895"> </a>在任务栏上显示图标</td>
+    <td align="left" valign="top"><a name="123898"> </a>如果您要使 DirectCD 图标 <img src="images/dcd_bas4.jpg" height="35" width="38" alt="">
+ 出现在 Windows 任务栏上，请选择此选项。双击或右键单击此图标，可调用 DirectCD 的各种功能。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123906"> </a>CD-R 弹出选项</td>
+    <td align="left" valign="top"><a name="123916"> </a>有关详细信息，请参阅<a href="directcd.htm#125126">弹出 CD-R 光盘</a>和<a href="directcd.htm#125217">比较 CDR 弹出选项</a>。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123924"> </a>始终保持原样</td>
+    <td align="left" valign="top"><a name="123926"> </a>如果希望 DirectCD 自动将 CD 保持为其原样，以在将来单击“弹出”时可通过驱动器盘符进行读写访问，则请选择此选项。仅带有 CD-R 或 CD-RW 驱动器的计算机可读取该 CD。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123934"> </a>每次都显示弹出选项对话框</td>
+    <td align="left" valign="top"><a name="123940"> </a>单击“弹出”时，如果您要 DirectCD 自动显示“弹出选项”对话框，以允许选择每次都要使用的弹出选项，请选择此选项。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123946"> </a>始终关闭</td>
+    <td align="left" valign="top"><a name="123948"> </a><br></td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123958"> </a>关闭以使用 UDF v.1.5</td>
+    <td align="left" valign="top"><a name="123960"> </a>如果希望单击“弹出”时 DirectCD 自动关闭 CD 以使用 UDF v.1.5 格式，请选择此选项。安装 UDF Reader 后，则可在多数 CD-ROM 驱动器上读取该 CD 。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="123970"> </a>关闭以便在任意计算机上读取</td>
+    <td align="left" valign="top"><a name="123972"> </a>单击“弹出”时，如果您要 DirectCD 以 ISO 9660 标准自动关闭 CD，请选择此选项。然后，可在 Windows 下的多数标准 CD-ROM 驱动器中自动读取该 CD。</td>
+</tr>
+</table>
+
+
+
+</p>
+
+<ol type="1">
+  <li value="4"><a name="124799"> </a>根据需要更改适用于驱动器“盘符”的选项。    <dl>
+      <dt><a name="124801"> </a>这些选项仅应用到您在 DirectCD 主窗口中的所选 CD 刻录机中。</dt>
+    </dl>
+  <ul>
+    <li><a name="124803"> </a><strong>标签：</strong>键入一个新名称以标识您的 CD 或保持相同名称。CD 标签最多可为 11 个字符。在标签中不能使用如下字符： \ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。
+  <a name="124806"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong> 您应确保将要使用的 CD 速度设定为驱动器速度。通常不需要更改读取或写入速度。</td>
+    </tr>
+  </table>
+
+    <li><a name="124808"> </a><strong>读取速度：</strong>显示驱动器的当前读取速度。如果要将大量数据写入 CD，可能需要更改读取速度，使其更接近写入速度。关于更改读取速度的其它信息，请参阅“在线帮助”。    <li><a name="124810"> </a><strong>写入速度：</strong>显示驱动器的当前写入速度。可能需要更改写入速度，使其与 CD 的额定速度相匹配。如果制作一个 CD 后，在同一个驱动器中无法进行读取，则请尝试降低写入速度并重新写入数据。关于更改写入速度的其它信息，请参阅“在线帮助”。  </ul>
+  <li value="5"><a name="124812"> </a>单击<strong>确定</strong>。</ol>
+
+  <hr>
+  <a name="124816"> </a>  <h3>将文件复制到 CD</h3>
+
+<p>
+  <a name="124818"> </a>  将文件复制到空白 CD 前，您必须将其格式化。可用格式化选项根据所使用的 CD 类型的不同而变化。如下部分说明您可使用的首次复制文件以及各种文件复制的方法。</p>
+
+
+  <a name="124822"> </a>  <h4>首次将文件复制到 CD-R 光盘</h4>
+
+<p>
+  <a name="124840"> </a>  将文件复制到 CD-R 光盘之前，您必须将其格式化。 </p>
+
+
+  <a name="124843"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong> 对于以前已格式化的 CD-R 光盘，“格式化 CD”按钮不可用。</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="124845"> </a>  要格式化 CD-R 光盘：</p>
+
+<ol type="1">
+  <li value="1"><a name="124847"> </a>将空白 CD-R 光盘插入 CD 刻录机。  <li value="2"><a name="124851"> </a>在 DirectCD 主窗口的“选择 CD”下拉列表框中，选择已放入要格式化 CD 的 CD 刻录机。  <li value="3"><a name="124857"> </a>单击<strong>格式化 CD</strong>。“格式化”对话框将出现。  <li value="4"><a name="124861"> </a>在“标签”文本框中，键入一个名称以标识您的 CD。    <dl>
+      <dt><a name="124863"> </a>CD 标签最多可为 11 个字符。在标签中不能使用如下字符： \ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+      <dt><a name="124869"> </a>如果正在格式化 CD-R 光盘，则不提供“格式化类型”选项，格式化需要 15 到 30 秒钟。</dt>
+    </dl>
+  <li value="5"><a name="124873"> </a>单击<strong>开始格式化</strong>。开始格式化 CD，并出现进度对话框。    <dl>
+      <dt><a name="124877"> </a>格式化 CD 时，可在计算机上执行其它任务。格式化完毕后，“CD 就绪”对话框将出现。</dt>
+    </dl>
+  <li value="6"><a name="124883"> </a>单击<strong>确定</strong>。CD 已经准备就绪，可将文件复制到其中。请参阅<a href="directcd.htm#125079">复制方法</a>。</ol>
+
+  <a name="124887"> </a>  <h4>首次将文件复制到 CD-RW 光盘</h4>
+
+<p>
+  <a name="124919"> </a>  将文件复制到 CD-RW 光盘前，您必须将其格式化。 </p>
+
+
+<p>
+  <a name="124921"> </a>  也可格式化 CD 以拭除其数据。为此可使用“快捷格式化”，仅删除列出文件的内部目录。您将无法查看或访问这些文件，但文件仍存储在该 CD 上。</p>
+
+
+<p>
+  <a name="124923"> </a>  要格式化或拭除 CD-RW 光盘：</p>
+
+<ol type="1">
+  <li value="1"><a name="124925"> </a>将空白 CD-RW 光盘插入 CD 刻录机。  <li value="2"><a name="124929"> </a>在 DirectCD 主窗口的“选择 CD”下拉列表框中，选择所需 CD 刻录机。  <li value="3"><a name="124935"> </a>单击<strong>格式化 CD</strong>。“格式化”对话框将出现。  <li value="4"><a name="124939"> </a>在“标签”文本框中，键入一个名称以标识您的 CD。    <dl>
+      <dt><a name="124941"> </a>CD 标签最多可为 11 个字符。在标签中不能使用如下字符： \ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+    </dl>
+  <li value="5"><a name="124947"> </a>如果要在 CD 上启用数据压缩功能，请选择<strong>启用压缩</strong>选项。    <dl>
+      <dt><a name="124949"> </a>压缩功能可使您的文件在 CD 上占用较少的空间。使用压缩方式格式化 CD 后，该 CD 上的所有数据将被压缩。压缩率从大约 1.5:1 到 3:1，这取决于复制到 CD 的文件类型。 </dt>
+      <dt><a name="124951"> </a>要读取 CD，必须已安装 DirectCD 5.0 或 UDF Reader。使用 DirectCD 制作 CD 时，它自动将 Windows 版的 UDF Reader 复制到 CD。将该 CD 插入 CD 刻录机时，读取程序 (Reader) 将自动询问是否希望安装它。要在其它计算机中用其它 CD 刻录机写入 CD，则必须使用 DirectCD 5.0。</dt>
+    </dl>
+  <li value="6"><a name="124953"> </a>选择要使用的“格式化类型”。    <dl>
+      <dt><a name="1059477"> </a>如果要格式化空白 CD-RW 光盘，您可用下列选项：</dt>
+    </dl>
+  <ul>
+    <li><a name="1060222"> </a><strong>快速格式化：</strong>快速格式化是仅在某些 CD-RW 驱动器上支持的特殊格式化类型。此选项只有在您的驱动器支持它时才可用。快速格式化允许在 3 到 7 分钟后开始使用 CD，此时其余部分的格式化在后台进行。后台格式化最多需要 90 分钟完成，这取决于CD 刻录机的速度和当时计算机所进行的其它任务。可通过弹出 CD 来安全地中断快速格式化。将 CD 重新插入不支持快速格式化的 CD-RW 驱动器时，您可读取 CD，但格式化完成后才可向其中写入数据。当您将这张 CD 重新插入支持快速格式化的驱动器时，则从上次停止处继续进行格式化并可将数据写入这张 CD 中。    <li><a name="124963"> </a><strong>完全格式化：</strong>对于 2x 驱动器，完全格式化需要大约 60 分钟，对于 8x 驱动器，需要大约 15 分钟。它校验 CD 表面的完整性，为 CD 进行数据处理做好准备，并将 UDF 文件系统写入到 CD 中。     <li><a name="124969"> </a><strong>快捷格式化：</strong>如果您有这一选项，则只需几分钟就可格式化一张光盘。  </ul>
+  <li value="7"><a name="124975"> </a>单击<strong>开始格式化</strong>。CD 格式化开始并且出现进程对话框。    <dl>
+      <dt><a name="124977"> </a>格式化 CD 时，可在计算机上执行其它任务。完成后，将出现“CD 就绪”对话框。</dt>
+    </dl>
+  <li value="8"><a name="124983"> </a>单击<strong>确定</strong>。CD 已经准备就绪，可将信息写入其中。请参阅<a href="directcd.htm#125079">复制方法</a>。</ol>
+
+  <a name="124987"> </a>  <h4>首次将文件复制到 DVD-R 光盘</h4>
+
+<p>
+  <a name="125011"> </a>  将文件复制到 DVD-R 光盘前，您必须将其格式化。 </p>
+
+
+<p>
+  <a name="125013"> </a>  也可格式化视盘以拭除其数据。为此可使用“快捷格式化”，仅删除列出文件的内部目录。您将无法再看到这些文件，但这些文件却仍然存在。</p>
+
+
+<p>
+  <a name="125015"> </a>  要格式化 DVD-R 光盘：</p>
+
+<ol type="1">
+  <li value="1"><a name="125017"> </a>将空白 DVD-R 光盘插入DVD刻录机。  <li value="2"><a name="125021"> </a>在 DirectCD 主窗口的“选择 CD”下拉列表框中，选择所需 光盘刻录机。  <li value="3"><a name="125027"> </a>单击<strong>格式化 CD</strong>。“格式化”对话框将出现。  <li value="4"><a name="125031"> </a>在“标签”文本框中，键入一个名称以标识您的光盘。    <dl>
+      <dt><a name="125033"> </a>光盘标签最多可为 11 个字符。在标签中不能使用如下字符：\ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+    </dl>
+  <li value="5"><a name="125039"> </a>如果要在光盘上启用数据压缩功能，请选择<strong>启用压缩选项</strong>。    <dl>
+      <dt><a name="125041"> </a>压缩功能可使您的文件在光盘上占用较少的空间。使用压缩方式格式化光盘后，该光盘上的所有数据将被压缩。压缩率从大约 1.5:1 到 3:1，这取决于复制到光盘的文件类型。 </dt>
+      <dt><a name="125043"> </a>要读取光盘，必须已安装 DirectCD 5.0 或 UDF Reader。使用 DirectCD 制作光盘时，它自动将 Windows 版的 UDF Reader 复制到光盘。将该光盘插入光盘刻录机时，读取程序 (Reader) 将自动询问是否希望安装它。要在其它计算机中用其它刻录机写入光盘，则必须使用 DirectCD 5.0。</dt>
+    </dl>
+  <li value="6"><a name="125045"> </a>选择要使用的“格式化类型”：  <ul>
+    <li><a name="125049"> </a>如果要格式化空白 DVD-R 光盘，您仅有一个选项：    <ul>
+      <li><a name="125051"> </a><strong>完全格式化：</strong>对于 1x 驱动器，完全格式化需要大约一小时。它校验光盘表面的完整性，为光盘进行数据处理做好准备，并将 UDF 文件系统写入到光盘中。     </ul>
+    <li><a name="125055"> </a>如果要格式化先前使用过的 DVD-R 光盘，您有两个选项：    <ul>
+      <li><a name="125057"> </a><strong>快捷格式化：</strong>快捷格式化仅需要几分钟。它将 DirectCD 文件系统写入光盘，但不校验光盘的物理状况。该光盘上的任何文件将不可使用，但它们仍存在于光盘上。      <li><a name="125061"> </a><strong>完全格式化：</strong>与上面“完全格式化”选项的说明相同。光盘上的任何数据将被完全拭除。    </ul>
+  </ul>
+  <li value="7"><a name="125065"> </a>单击<strong>开始格式化</strong>。开始格式化光盘，并出现进度对话框。    <dl>
+      <dt><a name="125069"> </a>格式化光盘时，可在计算机上执行其它任务。格式化完毕后，“光盘就绪”对话框将出现。</dt>
+    </dl>
+  <li value="8"><a name="125075"> </a>单击<strong>确定</strong>。光盘已经准备就绪，可将文件复制到其中。请参阅<a href="directcd.htm#125079">复制方法</a>。</ol>
+
+  <a name="125079"> </a>  <h4>复制方法</h4>
+
+<p>
+  <a name="125107"> </a>  CD 已格式化并准备好存储数据后，即可用几种方法将文件复制到其上：</p>
+
+<ul>
+  <li><a name="125110"> </a>在“Windows 资源管理器”中，将文件拖放到 CD 刻录机驱动器盘符（它有一个类似 <img src="images/dcd_bas1.jpg" height="39" width="36" alt="">
+ 的图标）。  <li><a name="125112"> </a>从任何 Windows 程序的“文件”菜单中选择<strong>另存为</strong>并选择您的 CD 刻录机的驱动器盘符。  <li><a name="125114"> </a>通过在“Windows 资源管理器”中右键单击一个文件，然后从弹出菜单中选择您的 CD 刻录机，使用<strong>发送到</strong>命令。  <li><a name="125116"> </a>在 DOS 窗口中使用 MS-DOS 命令。</ul>
+
+  <hr>
+  <a name="125120"> </a>  <h3>弹出 CD</h3>
+
+<p>
+  <a name="125122"> </a>  必须弹出 CD 以将其从 CD 刻录机中取出。弹出 CD 的可用选项取决于所使用的 CD 类型。如下部分是弹出 CD 的说明。</p>
+
+
+  <a name="125126"> </a>  <h4>弹出 CD-R 光盘</h4>
+
+<p>
+  <a name="125138"> </a>  弹出 CD-R 光盘时，可选择三个选项。要选择的选项取决于您准备使用 CD 的方法。</p>
+
+
+<p>
+  <a name="125140"> </a>  要弹出 CD-R 光盘：</p>
+
+<ol type="1">
+  <li value="1"><a name="125144"> </a>在 DirectCD 主窗口的“选择 CD”下拉列表框中，选择所需 CD 刻录机。  <li value="2"><a name="125146"> </a>单击<strong>弹出</strong>， 或 在“Windows 资源管理器”中，右键单击 CD刻录机驱动器盘符并选择<strong>弹出</strong>。    <dl>
+      <dt><a name="125152"> </a>如果已打开“显示弹出选项对话框”选项，则“弹出选项”对话框出现。 </dt>
+      <dt><a name="1056839"> </a>如果已关闭“显示弹出选项对话框”选项，DirectCD 立即使用在“CD-R 弹出选项”下选择的选项弹出 CD。请参阅<a href="directcd.htm#124755">更改 DirectCD 选项</a>。</dt>
+    </dl>
+  <li value="3"><a name="1056844"> </a>如果“弹出选项”对话框出现，请选择所需选项：  <ul>
+    <li><a name="1056846"> </a><strong>保持原样：</strong>保留 CD 原样，使它可以作为驱动器盘符来读写。标准 CD-ROM 驱动器无法读取该 CD。     <ul>
+      <li><a name="125170"> </a>仅带有 CD-R 或 CD-RW 驱动器的计算机可读取该 CD。      <li><a name="125172"> </a>当您准备继续将文件添加到 CD 并且不需要将该 CD 交给其它人使用时，可使用此选项。     </ul>
+    <li><a name="125180"> </a><strong>关闭以使用 UDF v.1.5：</strong>以 UDF v1.5 格式关闭 CD，以便在安装 UDF v1.5 读取程序后可在大多数 CD-ROM 驱动器上读取它。     <ul>
+      <li><a name="125182"> </a>当需要将 CD 交给已安装 DirectCD 5.0 或已安装 UDF v.1.5 兼容读取程序的人时，可使用此选项。对于每个会话，此选项所使用的 CD 空间少于下面“注释”中所述的用于 ISO 9660 标准的空间 。      <li><a name="125184"> </a>使用 DirectCD 制作 CD 时，它自动将 Windows 版的 UDF Reader 复制到 CD。将该 CD 插入 CD-ROM 驱动器时，读取程序将自动询问是否要进行安装。     </ul>
+    <li><a name="125190"> </a><strong>关闭以便在任意计算机上读取：</strong>关闭 CD，以便可在大多数标准 CD-ROM 驱动器中自动读取。     <ul>
+      <li><a name="125192"> </a>需要将 CD 交给其它人使用并且其计算机可能没有安装 UDF v.1.5 兼容读取程序时，使用此选项。其它操作系统（如 Unix、Linux 和 Macintosh）下的 CD-ROM 驱动器不使用任何特殊读取程序也可阅读该 CD。 
+  <a name="125195"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong> 它以 ISO 9660 标准格式关闭 CD。对于第一个会话，ISO 9660 信息在 CD 上需要约 22 MB 空间，对于每个其它会话需要约 13 MB 空间。 </td>
+    </tr>
+  </table>
+
+    </ul>
+  </ul>
+  <li value="4"><a name="125201"> </a>如果已选择“关闭以便在任意计算机上读取”选项，您也可选择“保护 CD 使其无法重新写入”选项。    <dl>
+      <dt><a name="125203"> </a>选择此选项将永久关闭 CD，因此您将<em>不能</em>复制更多文件到该 CD。</dt>
+    </dl>
+  <li value="5"><a name="125205"> </a>单击<strong>弹出</strong>。    <dl>
+      <dt><a name="125207"> </a>DirectCD 使用选定的选项弹出 CD。 </dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="125213"> </a>  关于弹出选项的详细信息，请参阅<a href="directcd.htm#125217">比较 CDR 弹出选项</a>。</p>
+
+
+  <a name="125217"> </a>  <h4>比较 CDR 弹出选项</h4>
+
+<p>
+  <a name="125229"> </a>  弹出 CD-R 光盘时，有三个可使用的不同选项。选择的选项取决于您准备使用 CD 的方法。下表概述了每个选项的关键特征。</p>
+
+
+  <a name="125241"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong> 必须选择“显示弹出选项对话框”选项才能在弹出 CD 时查看如下选项，或您可选择一个选项作为缺省选项。请参阅<a href="directcd.htm#124755">更改 DirectCD 选项</a>。</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="1059317"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="124050"> </a>设置</th>
+    <th align="left" valign="top"><a name="124052"> </a>所用空间</th>
+    <th align="left" valign="top"><a name="124054"> </a>“文件名”和“路径长度”</th>
+    <th align="left" valign="top"><a name="124056"> </a>文件的只读设置</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="124070"> </a>保持原样</td>
+    <td align="left" valign="top"><a name="124072"> </a>不使用 CD 上的其它空间。</td>
+    <td align="left" valign="top"><a name="124074"> </a>除 Windows 操作系统的限制外不受其它限制。</td>
+    <td align="left" valign="top"><a name="124076"> </a>不会将 CD 中的文件更改为只读。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="124090"> </a>关闭以便在任意计算机上读取</td>
+    <td align="left" valign="top"><a name="124092"> </a>对于第一个会话，在 CD 上需要约 22 MB 空间，对于每个其它会话需要 13 MB 空间。</td>
+    <td align="left" valign="top"><a name="124094"> </a>文件名限制在 64 个字符内，路径限制在 8 个文件夹和子文件夹内。</td>
+    <td align="left" valign="top"><a name="124096"> </a>将 CD 中的文件更改为只读。将文件复制到另一计算机后，您可在“Windows 资源管理器”中右键单击该文件并选择<strong>属性</strong>来更改只读设置。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="124112"> </a>关闭以使用 UDF v.1.5</td>
+    <td align="left" valign="top"><a name="124114"> </a>每个已关闭会话所使用的空间少于“关闭以便在任意计算机上读取”所需的空间。</td>
+    <td align="left" valign="top"><a name="124116"> </a>文件名限制在 64 个字符内，路径长度最多 248 字符。</td>
+    <td align="left" valign="top"><a name="124118"> </a>不会将 CD 中的文件更改为只读。</td>
+</tr>
+</table>
+
+
+
+</p>
+
+
+  <a name="125247"> </a>  <h4>弹出 CD-RW 或 DVD-R 光盘</h4>
+
+<p>
+  <a name="125257"> </a>  弹出 CD-RW 或 DVD-R 光盘时，没有可供选择的选项。DirectCD 立刻弹出 CD。 </p>
+
+
+  <hr>
+  <a name="125261"> </a>  <h3>读取 CD</h3>
+
+<p>
+  <a name="125263"> </a>  何种设备情况下可以使用 CD 的取决于 CD 类型和所选弹出选项。如下部分说明了读取每种类型的 CD 的设备情况。</p>
+
+
+  <a name="125265"> </a>  <h4>读取 CD-R 光盘</h4>
+
+<p>
+  <a name="125283"> </a>  您使用 CD-R 光盘的位置取决于弹出 CD 时所选择的选项。弹出 CD-R 光盘时，您有三个可用选项。 </p>
+
+
+  <a name="125290"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong> 必须选择“显示弹出选项对话框”选项，弹出 CD 时才能查看以下弹出选项。请参阅<a href="directcd.htm#124755">更改 DirectCD 选项</a>。</td>
+    </tr>
+  </table>
+
+<ul>  <ul>
+    <li><a name="125294"> </a><strong>保持原样：</strong>此选项保持会话打开且为 UDF v.1.5 格式。可在具有如下配置之一的计算机上读取此 CD：    <ul>
+      <li><a name="125296"> </a>已安装 DirectCD 5.0 的 CD-R 或 CD-RW 驱动器。      <li><a name="125300"> </a>已安装 UDF v.1.5 兼容读取程序的 CD-R 或 CD-RW 驱动器。使用 DirectCD 制作 CD 时，它自动将 Windows 版的 UDF Reader 复制到 CD。将该 CD 插入驱动器时，读取程序将自动询问是否要进行安装。       <li><a name="125304"> </a>已安装 UDF v.1.5 兼容读取程序的 MultiRead CD-ROM 驱动器。使用 DirectCD 制作 CD 时，它自动将 Windows 版的 UDF Reader 复制到 CD。将该 CD 插入驱动器时，读取程序将自动询问是否要进行安装。     </ul>
+    <li><a name="125312"> </a><strong>关闭以使用 UDF v.1.5：</strong>此选项可关闭会话，但以 UDF v.1.5 格式保存 CD。可在具有如下配置之一的计算机上读取此 CD：    <ul>
+      <li><a name="125314"> </a>已安装 DirectCD 5.0 的 CD-R 或 CD-RW 驱动器。      <li><a name="125318"> </a>已安装 UDF v.1.5 兼容读取程序的 CD-R 或 CD-RW 驱动器。使用 DirectCD 制作 CD 时，它自动将 Windows 版的 UDF Reader 复制到 CD。将该 CD 插入驱动器时，读取程序将自动询问是否要进行安装。       <li><a name="125322"> </a>已安装 UDF v.1.5 兼容读取程序的大多数 CD-ROM 驱动器。使用 DirectCD 制作 CD 时，它自动将 Windows 版的 UDF Reader 复制到 CD。将该 CD 插入 CDROM 驱动器时，读取程序将自动询问是否希望安装它。     </ul>
+    <li><a name="125328"> </a><strong>关闭以便在任意计算机上读取：</strong>它以 ISO 9660 标准格式关闭 CD。Windows 和其它操作系统（如 Unix、Linux 和 Macintosh）下的 CD-ROM 驱动器可读取此 CD。不需要任何读取程序来读取此 CD。  </ul>
+  </ul>
+
+<p>
+  <a name="125334"> </a>  关于弹出选项的详细信息，请参阅<a href="directcd.htm#125217">比较 CDR 弹出选项</a>。</p>
+
+
+  <a name="125336"> </a>  <h4>读取 CD-RW 光盘</h4>
+
+<p>
+  <a name="125342"> </a>  仅 CD-RW 驱动器和 MultiRead CD-ROM 驱动器可读取 CDRW 光盘。</p>
+
+
+  <a name="125344"> </a>  <h4>读取 DVD-R 光盘</h4>
+
+<p>
+  <a name="125350"> </a>  DVD-R 驱动器有不同的类型，因此各种类型的DVD-R 驱动器只能读取专为其制造的 DVD-R 光盘。例如，只有 DVD-RW 驱动器能够读取 DVD-RW 光盘，同时只有 DVD+RW 驱动器能够读取 DVD+RW 光盘。</p>
+
+
+  <hr>
+  <a name="125354"> </a>  <h3>添加文件和拭除文件</h3>
+
+<p>
+  <a name="125356"> </a>  将文件复制到 CD 后，您可向其中添加更多文件或拭除文件。</p>
+
+
+  <a name="125360"> </a>  <h4>将更多文件添加到 Easy CD Creator CD-R 光盘</h4>
+
+<p>
+  <a name="125384"> </a>  如果使用 CD-R 光盘，因为该光盘使用 Easy CD Creator 制作，带有“关闭会话”和“保持 CD 打开”选项，在将更多文件添加到该 CD 前，必须使 CD 可写。</p>
+
+
+<p>
+  <a name="125386"> </a>  要将更多文件添加到 Easy CD Creator CD-R 光盘：</p>
+
+<ol type="1">
+  <li value="1"><a name="125388"> </a>将 CD 插入您的 CD 刻录机。  <li value="2"><a name="125390"> </a>在 DirectCD 主窗口的“选择 CD”下拉列表框中，选择所需 CD 刻录机。  <li value="3"><a name="125394"> </a>单击<strong>使可写</strong>。“使可写”对话框出现。  <li value="4"><a name="125396"> </a>如果需要则键入新标签。    <dl>
+      <dt><a name="125398"> </a>CD 标签最多可为 11 个字符。在标签中不能使用如下字符： \ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+    </dl>
+  <li value="5"><a name="125400"> </a>单击<strong>使可写</strong>并等待，直至“CD 就绪”对话框出现。</ol>
+
+<p>
+  <a name="125406"> </a>  现在，您可使用“Windows 资源管理器”或其它 Windows 程序将更多文件添加到 CD。请参阅<a href="directcd.htm#125079">复制方法</a>。</p>
+
+
+  <a name="125408"> </a>  <h4>将更多文件添加到所有其它 CD</h4>
+
+<p>
+  <a name="125428"> </a>  如果使用 DirectCD 先前已格式化 CD-R、CD-RW 或 DVD-R 光盘，您可将更多文件添加到其中直到该 CD 空间用尽为止。 </p>
+
+
+<p>
+  <a name="125434"> </a>  如果使用 Easy CD Creator 制作的 CD-R 光盘，且选择了“关闭会话”和“保持 CD 打开”选项，请参阅<a href="directcd.htm#125360">将更多文件添加到 Easy CD Creator CD-R 光盘</a>。</p>
+
+
+<p>
+  <a name="125436"> </a>  要将更多文件添加到 CD：</p>
+
+<ol type="1">
+  <li value="1"><a name="125438"> </a>将 CD 插入您的 CD 刻录机。  <li value="2"><a name="125444"> </a>如果已选择“显示 CD 就绪通知”选项，请等待“CD 就绪”对话框出现然后单击<strong>确定</strong>。请参阅<a href="directcd.htm#124755">更改 DirectCD 选项</a>。  <li value="3"><a name="125450"> </a>继续将文件复制到 CD 中。请参阅<a href="directcd.htm#125079">复制方法</a>。</ol>
+
+  <a name="125454"> </a>  <h4>拭除 CD</h4>
+
+<p>
+  <a name="125480"> </a>  您可在 CD-RW 和 DVD-R 光盘上使用“拭除 CD”功能，在该 CD 上拭除列出文件的内部目录，使这些文件不可用。将文件复制到该 CD 前，必须将其重新格式化。请参阅<a href="directcd.htm#124887">首次将文件复制到 CD-RW 光盘</a>和<a href="directcd.htm#124987">首次将文件复制到 DVD-R 光盘</a>。</p>
+
+
+  <a name="125483"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong> 您不能在 CD-R 光盘上使用“拭除 CD”功能。</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="125485"> </a>  要拭除 CD 中的内容：</p>
+
+<ol type="1">
+  <li value="1"><a name="125487"> </a>将 CD 插入您的 CD 刻录机。  <li value="2"><a name="125489"> </a>在 DirectCD 主窗口的“选择 CD”下拉列表框中，选择所需 CD 刻录机。  <li value="3"><a name="125491"> </a>单击<strong>拭除 CD</strong>。    <dl>
+      <dt><a name="125493"> </a>DirectCD 将确认您要从 CD 中删除所有数据，且完成该拭除操作需要几分钟时间。</dt>
+    </dl>
+  <li value="4"><a name="125495"> </a>单击<strong>是</strong>以确认要拭除 CD。DirectCD 将拭除该 CD 的全部内容。</ol>
+
+  <a name="125499"> </a>  <h4>删除单个文件</h4>
+
+<p>
+  <a name="125533"> </a>  您可使用“Windows 资源管理器”从 CD 中删除单个文件。当您从 CD-RW 或 DVD-R 光盘中删除文件时，释放该 CD 的空间。 </p>
+
+
+<p>
+  <a name="125535"> </a>  从 CD-R 光盘中删除文件时，您仅删除列出文件的内部目录。您无法在 CD 上再看到这些文件，但实际上并没有释放该 CD 上的空间。</p>
+
+
+<p>
+  <a name="125537"> </a>  要删除单个文件：</p>
+
+<ol type="1">
+  <li value="1"><a name="125539"> </a>将 CD 插入您的 CD 刻录机。  <li value="2"><a name="125541"> </a>在“Windows 资源管理器”中，右键单击要删除的文件或多个文件。  <li value="3"><a name="125543"> </a>在弹出菜单中，选择<strong>删除</strong>。“资源管理器”将确认要删除选定的文件。  <li value="4"><a name="125545"> </a>单击<strong>是</strong>以删除所选文件。</ol>
+
+  <hr>
+  <a name="125549"> </a>  <h3>检查 CD 查找问题</h3>
+
+<p>
+  <a name="125555"> </a>  如果 CD 不能正常工作，ScanDisc 允许从使用 DirectCD 所创建的 CD 中恢复文件。ScanDisc 有恢复几种类型文件的机会，包括：</p>
+
+<ul>
+  <li><a name="125557"> </a><strong>在“Windows 资源管理器”中，文件不可见：</strong>在文件目录信息完成前写入过程被中断，但多数或全部文件已写入到 CD。这意味着文件可能存在于该 CD 中，但“Windows 资源管理器”不能进行查看。  <li><a name="125559"> </a><strong>损坏的文件：</strong>由于 CD 损坏，该 CD 上的文件有不可读部分。  <li><a name="125561"> </a><strong>丢失文件：</strong>没有与其关联文件名的完整文件。它们也可能是您从该 CD 中已删除的文件。</ul>
+
+<p>
+  <a name="125563"> </a>  某些文件可能被损坏以致 ScanDisc 无法恢复。ScanDisc 尝试报告任何此类文件的名称。</p>
+
+
+<p>
+  <a name="125565"> </a>  ScanDisc 也可修理损坏的 CD，使它的某些或全部内容可重新可用。 </p>
+
+
+<p>
+  <a name="125571"> </a>  当使用 CD-R、CDRW 或 DVD-R 光盘时出现任何如下情况，且光盘在 CD 刻录机中，请使用 ScanDisc：</p>
+
+<ul>
+  <li><a name="125573"> </a>使用“Windows 资源管理器”，您无法查看 CD 上的某些文件或所有文件。  <li><a name="125575"> </a>您不能使用创建 CD 上某文件的软件打开该文件。  <li><a name="125577"> </a>文件写入 CD 过程被系统或电源故障中断。  <li><a name="125579"> </a>DirectCD 报告 CD 状态为<code>不识别数据</code>。</ul>
+
+  <a name="125581"> </a>  <h4>启动 ScanDisc</h4>
+
+<p>
+  <a name="125589"> </a>  要启动 ScanDisc：</p>
+
+<ol type="1">
+  <li value="1"><a name="125591"> </a>将 CD 插入您的 CD 刻录机。  <li value="2"><a name="125597"> </a>在 DirectCD 主窗口中，单击 <strong>CD 实用工具</strong>。“实用工具”对话框出现。  <li value="3"><a name="125603"> </a>单击 <strong>ScanDisc</strong>。ScanDisc 对话框出现。  <li value="4"><a name="125613"> </a>单击<strong>扫描</strong>以启动 ScanDisc 进程。ScanDisc 开始检查 CD 并将出现“ScanDisc 进程”对话框。    <dl>
+      <dt><a name="125617"> </a>如果 ScanDisc 在 CD 上发现问题，它将询问是否希望扫描该 CD，查找恢复文件及修复该 CD 的所需信息。</dt>
+    </dl>
+  <li value="5"><a name="125619"> </a>单击<strong>是</strong>。     <dl>
+      <dt><a name="125629"> </a>ScanDisc 开始扫描 CD 并出现“ScanDisc 进程”对话框。关于“状态”信息，请参阅“在线帮助”。</dt>
+      <dt><a name="125637"> </a>如果 ScanDisc 在 CD 上找到可恢复的文件，将询问是否将其恢复。请参阅<a href="directcd.htm#125711">恢复文件</a>。</dt>
+      <dt><a name="125643"> </a>如果 ScanDisc 没有找到可恢复的文件，将继续扫描过程。</dt>
+    </dl>
+</ol>
+
+  <a name="125645"> </a>  <h4>了解 ScanDisc 进程</h4>
+
+<p>
+  <a name="125657"> </a>  启动 ScanDisc 后，ScanDisc 会读取 CD，查找特定问题并显示进程中如下各个步骤的进度：</p>
+
+<ol type="1">
+  <li value="1"><a name="125661"> </a><strong>检查 CD：</strong>ScanDisc 将检查是否能读取 CD，即，是否能够查看 CD 上的文件和文件夹的列表。  <li value="2"><a name="125663"> </a><strong>获取 CD 信息：</strong>如果 ScanDisc 不能查看 CD 上的文件和文件夹，它会收集关于该 CD 的信息。这可能需要几分钟或更长时间。  <ol type="a">
+    <li><a name="125669"> </a>收集信息后，ScanDisc 会询问是否要恢复 CD 上的文件。我们<em>强烈建议</em>您执行此操作（如果您需要访问这些文件）。请参阅<a href="directcd.htm#125711">恢复文件</a>。    <li><a name="125671"> </a>如果决定恢复这些文件，ScanDisc 允许选择要恢复的文件夹和文件以及要进行复制的位置。    <li><a name="125679"> </a>在恢复过程中，如果 ScanDisc 发现损坏的文件，会显示它已恢复的损坏文件的列表。请参阅<a href="directcd.htm#125786">恢复丢失文件</a>。  </ol>
+  <li value="3"><a name="125687"> </a><strong>查找丢失文件：</strong> ScanDisc 查找丢失文件并能够将它找到的任何丢失文件复制到其它位置。请参阅<a href="directcd.htm#125786">恢复丢失文件</a>。  <li value="4"><a name="125693"> </a><strong>修理 CD：</strong>ScanDisc 尝试修理 CD 以便您可重新使用。修理后，CD 上的文件可能不再能使用且该 CD 由于添加了新文件而空间变小。ScanDisc 不能修理严重损坏的 CD。请参阅<a href="directcd.htm#125858">修理 CD</a>。  <li value="5"><a name="125699"> </a><strong>检查文件完整性：</strong>ScanDisc 查找损坏的文件。如果没有找到，ScanDisc 会报告操作已完成。  <ol type="a">
+    <li><a name="125705"> </a>如果找到损坏的文件，ScanDisc 会询问是否将损坏的文件复制到另一位置（如硬盘或软盘）。ScanDisc 不能修理损坏的文件，所以每次您在 CD 上运行 ScanDisc 时它都将报告损坏的文件。请参阅<a href="directcd.htm#125893">恢复损坏的文件</a>。    <li><a name="125707"> </a>复制损坏的文件后，ScanDisc 会报告操作已完成。  </ol>
+</ol>
+
+  <a name="125711"> </a>  <h4>恢复文件</h4>
+
+<p>
+  <a name="125733"> </a>  如果 ScanDisc 发现 CD 存在问题并且在该 CD 上有可恢复的文件，会询问是否希望尝试恢复该 CD 上的文件。我们<em>强烈建议</em>您恢复含有需要数据的所有文件。如果不这样作，在稍后的进程中 ScanDisc 修理该 CD 后，可能再也无法访问这些文件。</p>
+
+
+<p>
+  <a name="125735"> </a>  要恢复文件：</p>
+
+<ol type="1">
+  <li value="1"><a name="125739"> </a>当 ScanDisc 询问是否尝试恢复文件时，单击<strong>是 </strong>。“文件恢复”对话框出现。  <li value="2"><a name="125743"> </a>在“源文件夹”列表中，选择含有要恢复文件的文件夹。    <dl>
+      <dt><a name="125745"> </a>默认情况下，选择列出的所有文件和文件夹。</dt>
+    </dl>
+  <li value="3"><a name="125749"> </a>在“源文件”列表中，取消选择<em>不</em>希望恢复的文件。   <li value="4"><a name="125753"> </a>在“目标驱动器”下拉列表框中，选择要将文件复制到的位置。     <dl>
+      <dt><a name="125755"> </a>您可选择计算机上的任何驱动器，但要从中恢复文件的 CD 刻录机除外。如果要将文件复制到网络中的另一计算机上，您必须首先映射该驱动器。关于映射驱动器的信息，请参阅您的操作系统文档。</dt>
+    </dl>
+  <li value="5"><a name="125759"> </a>在“目标文件夹”列表中，选择要将文件复制到的文件夹。    <dl>
+      <dt><a name="125764"> </a>如果要创建新文件夹，单击<strong>新文件夹</strong> <img src="images/dcd_bas3.jpg" height="26" width="26" alt="">
+ 并<strong>键入</strong>文件夹名称。</dt>
+    </dl>
+  <li value="6"><a name="125766"> </a>单击<strong>复制</strong>。    <dl>
+      <dt><a name="125768"> </a>ScanDisc 将所选文件复制到选定的位置，并出现“文件复制进程”对话框。 </dt>
+      <dt><a name="125770"> </a>如果 ScanDisc 找到损坏的文件，则列出文件名。</dt>
+    </dl>
+  <li value="7"><a name="125774"> </a>单击<strong>完成</strong>。“文件恢复”对话框出现。  <li value="8"><a name="125776"> </a>根据需要多次重复执行步骤 2-7，从 CD 中复制您需要的所有文件。  <li value="9"><a name="125780"> </a>在“文件恢复”对话框中，单击<strong>完成</strong>，继续修理过程。</ol>
+
+  <a name="125786"> </a>  <h4>恢复丢失文件</h4>
+
+<p>
+  <a name="125806"> </a>  如果 ScanDisc 在恢复过程中发现丢失文件，会询问是否要恢复这些文件。 </p>
+
+
+<p>
+  <a name="125808"> </a>  我们<em>强烈建议</em>您恢复可能含有需要数据的所有文件。如果不这样作，在稍后的进程中 ScanDisc 修理该 CD 后，可能再也无法访问这些文件。</p>
+
+
+<p>
+  <a name="125810"> </a>  要恢复丢失文件：</p>
+
+<ol type="1">
+  <li value="1"><a name="125814"> </a>在 ScanDisc 显示已发现没有文件名的文件后，单击<strong>是</strong>。“选择一个目标”对话框出现。  <li value="2"><a name="125818"> </a>在“目标驱动器”下拉列表框中，选择要将文件复制到的位置。    <dl>
+      <dt><a name="125820"> </a>您可选择计算机上的任何驱动器，但要从中恢复文件的 CD 刻录机除外。如果要将文件复制到网络中的另一计算机上，您必须首先映射该驱动器。关于映射驱动器的信息，请参阅您的操作系统文档。</dt>
+    </dl>
+  <li value="3"><a name="125824"> </a>在“目标文件夹”列表中，选择要将文件复制到的文件夹。  <li value="4"><a name="125828"> </a>单击<strong>复制</strong>。“文件复制进程”对话框出现并显示 ScanDisc 的进度。     <dl>
+      <dt><a name="125832"> </a>ScanDisc 将丢失文件复制到选定位置。给予丢失文件以 <em>sd000001.rec</em> 开头的唯一、连续编码的文件名。</dt>
+      <dt><a name="125842"> </a>丢失文件也可能被损坏。如果 ScanDisc 发现损坏的丢失文件，则在“损坏的文件”对话框中使用唯一的名称 (<em>sd000001.rec</em>) 将其列出。ScanDisc 将损坏的丢失文件复制到选定位置，但它用空白空间代替它不能读取的数据位置。您仍然能够使用创建这些文件的原始应用程序来打开它们，或者也可能不得不尝试使用其它方法。请参阅<a href="directcd.htm#125858">修理 CD</a>。</dt>
+    </dl>
+  <li value="5"><a name="125846"> </a>单击<strong>完成</strong>，继续修理过程。出现一条消息，让您存取关于丢失文件的信息。  <li value="6"><a name="125852"> </a>单击<strong>继续 </strong>，继续 ScanDisc 进程。请参阅<a href="directcd.htm#125858">修理 CD</a>。</ol>
+
+  <a name="125858"> </a>  <h4>修理 CD</h4>
+
+<p>
+  <a name="125874"> </a>  让您从使用 DirectCD 所制作的已损坏的 CD 中恢复文件后，ScanDisc 询问是否要修理该 CD 以便使其可用。如果单击“是”，ScanDisc 尝试使该 CD 可用。 </p>
+
+
+  <a name="125879"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注释"></td>
+      <td valign="top" align="left"><strong>注释:</strong> 修理 CD 后，在它上面的文件可能不可访问。ScanDisc 不能修理所有损坏的 CD。</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="125881"> </a>  要修理 CD： </p>
+
+<ol type="1">
+  <li value="1"><a name="125885"> </a>在 ScanDisc 询问是否希望修理 CD 时，单击<strong>是</strong>。ScanDisc 修理该 CD 并且出现“ScanDisc 进程”对话框。    <dl>
+      <dt><a name="125887"> </a>修理完成后，ScanDisc 可能检查该 CD 上文件的完整性。</dt>
+    </dl>
+  <li value="2"><a name="125889"> </a>单击<strong>完成</strong>。</ol>
+
+  <a name="125893"> </a>  <h4>恢复损坏的文件</h4>
+
+<p>
+  <a name="125917"> </a>  ScanDisc 修理 CD 后，它检查该 CD 上每个文件的完整性，查找损坏的文件。如果找到损坏的文件，就询问是否将损坏的文件复制到另一位置（如硬盘或软盘）。</p>
+
+
+<p>
+  <a name="125919"> </a>  要恢复损坏的文件：</p>
+
+<ol type="1">
+  <li value="1"><a name="125925"> </a>当 ScanDisc 显示已找到损坏的文件时，单击<strong>是</strong>。“选择一个目标”对话框出现。  <li value="2"><a name="125929"> </a>在“目标驱动器”下拉列表框中，选择要将文件复制到的位置。    <dl>
+      <dt><a name="125931"> </a>您可选择计算机上的任何驱动器，但要从中恢复文件的 CD 刻录机除外。如果要将文件复制到网络中的另一计算机上，您必须首先映射该驱动器。关于映射驱动器的信息，请参阅您的操作系统文档。</dt>
+    </dl>
+  <li value="3"><a name="125935"> </a>在“目标文件夹”列表中，选择要将文件复制到的文件夹。    <dl>
+      <dt><a name="125940"> </a>如果要创建新文件夹，单击<strong>新文件夹 </strong><img src="images/dcd_bas7.jpg" height="26" width="26" alt="">
+ 并键入该文件夹的名称。</dt>
+    </dl>
+  <li value="4"><a name="125944"> </a>单击<strong>复制</strong>。“文件复制进程”对话框出现并显示 ScanDisc 的进度。   <li value="5"><a name="125950"> </a>单击<strong>完成</strong>，继续修理过程。出现“损坏的文件”对话框，列出被复制的损坏的文件。  <li value="6"><a name="125952"> </a>单击<strong>继续</strong>，继续 ScanDisc 进程。    <dl>
+      <dt><a name="125956"> </a>如果存在 ScanDisc 无法恢复的任何文件，出现带有这些文件列表的“不可恢复”对话框。</dt>
+      <dt><a name="125960"> </a>出现“ScanDisc 进程”对话框，显示 ScanDisc 进程已完成。</dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="1058744"> </a>  </p>
+
+<hr>
+
+<p><a href="index.htm">返回目录页面</a></p>
+
+</body>
+</html>

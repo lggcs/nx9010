@@ -1,0 +1,47 @@
+;----------------------------------------------------------------------------
+; Preinstall.inx
+;
+; Installs Registry Keys that need to be present before install.
+; Suffix isn't .inf to avoid .cat file messes.
+;----------------------------------------------------------------------------
+[Version]
+Signature="$Chicago$"
+Provider=%Provider%
+
+;----------------------------------------------------------------------------
+; Manufacturer Sections
+;----------------------------------------------------------------------------
+
+[Manufacturer]
+%SynMfg% = SynMfg ; (Standard types)
+
+[SynMfg]
+; No devices in this file, only default install
+
+;----------------------------------------------------------------------------
+; Install Sections
+;----------------------------------------------------------------------------
+
+;----------------------------------------------------------------------------
+; Default install
+; Copy files and setup the registry so that when a device is subsequently
+; plugged in, the driver will install without user intervention.
+;----------------------------------------------------------------------------
+
+[DefaultInstall]
+AddReg = Preinstall_AddReg
+
+;----------------------------------------------------------------------------
+; AddReg section. This is the "meat" of this "inf" file.
+;----------------------------------------------------------------------------
+
+[Preinstall_AddReg]
+HKLM,Software\Synaptics\SynTP\Install,InstallPS2,0x00010001,1
+
+;----------------------------------------------------------------------------
+; User visible strings
+;----------------------------------------------------------------------------
+
+[Strings]
+Provider = "Synaptics"
+SynMfg = "Synaptics"

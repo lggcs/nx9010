@@ -1,0 +1,390 @@
+; Copyright (c) 2001, LAN-Express Wireless LAN Card INF for Windows XP
+;
+;   Date       Revision         Author          Comment
+; ----------------------------------------------------------------------------------
+;  01/18/2002  1.07.29.20118     Alfred.Lu       Fix version info.
+;  You can search 'WHQL_DIFF' to see what are the differences for WHQL INF
+;
+
+[Version]
+Signature    = "$Chicago$"    ; Single INF file for Windows 98 and Windows 2000
+Compatible   = 1              ; Single INF file for Windows 98 and Windows 2000
+Class        = Net
+ClassGUID    = {4D36E972-E325-11CE-BFC1-08002BE10318}
+Provider     = %Vendor_String%
+DriverVer    = 01/18/2002,1.07.29.20118  ; Recognized by Windows 2000 only
+CatalogFile  = NetWlan.cat               ; Provided by WHQL (WHQL_DIFF)
+
+[Manufacturer]
+%Vendor_String% = Vendor
+
+[ControlFlags]
+ExcludeFromSelect   = PCMCIA\LAN-Express_PC_CARD-HFA384X/IEEE-2610
+ExcludeFromSelect   = PCMCIA\LAN-Express_PC_CARD-HFA384X/IEEE-9BF0
+ExcludeFromSelect   = PCMCIA\LAN-Express_PC_CARD-HFA3842/IEEE-A874
+ExcludeFromSelect   = PCMCIA\LAN-Express_PC_CARD-HFA3842/IEEE-C295
+ExcludeFromSelect   = PCMCIA\LAN-EXPRESS-HFA384X/IEEE-C231
+ExcludeFromSelect   = PCI\VEN_1260&DEV_3873&SUBSYS_02001468
+
+[Vendor]
+%LEX_PCMCIA5V.DeviceDesc%  = LEX_PCMCIA5V,   PCMCIA\LAN-Express_PC_CARD-HFA384X/IEEE-2610
+%LEX_PCMCIA3V.DeviceDesc%  = LEX_PCMCIA3V,   PCMCIA\LAN-Express_PC_CARD-HFA384X/IEEE-9BF0
+%LEX_PCMCIA3842.DeviceDesc%= LEX_PCMCIA3842, PCMCIA\LAN-Express_PC_CARD-HFA3842/IEEE-A874
+%LEX_PCMCIA425V.DeviceDesc%= LEX_PCMCIA425V, PCMCIA\LAN-Express_PC_CARD-HFA3842/IEEE-C295
+%LEX_PCMCIA3V.DeviceDesc%  = LEX_INTERSIL7,  PCMCIA\LAN-EXPRESS-HFA384X/IEEE-C231
+%LEX_PCI.DeviceDesc%       = LEX_PCI_04,     PCI\VEN_1260&DEV_3873&SUBSYS_02001468
+
+;==========================================
+[LEX_PCMCIA5V.NT]  ; Win2k
+ AddReg          = PCMCIA5V_2k.reg, PCMCIA5V_9x_2k.reg, COMMON_NDIS_2k.reg, COMMON_PCMCIA.reg, COMMON.reg
+ CopyFiles       = WLAN_2k.CopyFiles
+ BusType         = 8     ; PCMCIA
+ Characteristics = 0x84  ; NCF_PHYSICAL | NCF_HAS_UI
+
+[LEX_PCMCIA5V.NT.Services]
+ AddService      = LEX_NIC_SERVICE, 2, WlanNetCard.Service, WlanNetCard.EventLog
+
+[PCMCIA5V_2k.reg]
+
+
+[PCMCIA5V_9x_2k.reg] 
+ HKR,    , VendorDesc,  0, %LEX_PCMCIA5V.DeviceDesc%
+
+;==========================================
+[LEX_PCMCIA3842.NT]  ; Win2k
+ AddReg          = PCMCIA3842_2k.reg, PCMCIA3842_9x_2k.reg, COMMON_NDIS_2k.reg, COMMON_PCMCIA.reg, COMMON.reg
+ CopyFiles       = WLAN_2k.CopyFiles
+ BusType         = 8     ; PCMCIA
+ Characteristics = 0x84  ; NCF_PHYSICAL | NCF_HAS_UI
+
+[LEX_PCMCIA3842.NT.Services]
+ AddService      = LEX_NIC_SERVICE, 2, WlanNetCard.Service, WlanNetCard.EventLog
+
+[PCMCIA3842_2k.reg]
+
+
+[PCMCIA3842_9x_2k.reg] 
+ HKR,    , VendorDesc,  0, %LEX_PCMCIA3842.DeviceDesc%
+
+;==========================================
+[LEX_PCMCIA425V.NT]  ; Win2k
+ AddReg          = PCMCIA425V_2k.reg, PCMCIA425V_9x_2k.reg, COMMON_NDIS_2k.reg, COMMON_PCMCIA.reg, COMMON.reg
+ CopyFiles       = WLAN_2k.CopyFiles
+ BusType         = 8     ; PCMCIA
+ Characteristics = 0x84  ; NCF_PHYSICAL | NCF_HAS_UI
+
+[LEX_PCMCIA425V.NT.Services]
+ AddService      = LEX_NIC_SERVICE, 2, WlanNetCard.Service, WlanNetCard.EventLog
+
+[PCMCIA425V_2k.reg]
+
+
+[PCMCIA425V_9x_2k.reg] 
+ HKR,    , VendorDesc,  0, %LEX_PCMCIA425V.DeviceDesc%
+ 
+;==========================================
+[LEX_INTERSIL7.NT]  ; Win2k
+ AddReg          = INTERSIL7_2k.reg, INTERSIL7_9x_2k.reg, COMMON_NDIS_2k.reg, COMMON_PCMCIA.reg, COMMON.reg
+ CopyFiles       = WLAN_2k.CopyFiles
+ BusType         = 8     ; PCMCIA
+ Characteristics = 0x84  ; NCF_PHYSICAL | NCF_HAS_UI
+
+[LEX_INTERSIL7.NT.Services]
+ AddService      = LEX_NIC_SERVICE, 2, WlanNetCard.Service, WlanNetCard.EventLog
+
+[INTERSIL7_2k.reg]
+
+ 
+[INTERSIL7_9x_2k.reg] 
+ HKR,    , VendorDesc,  0, %LEX_PCMCIA3V.DeviceDesc%
+     
+;==========================================
+[LEX_PCMCIA3V.NT]  ; Win2k
+ AddReg          = PCMCIA3V_2k.reg, PCMCIA3V_9x_2k.reg, COMMON_NDIS_2k.reg, COMMON_PCMCIA.reg, COMMON.reg
+ CopyFiles       = WLAN_2k.CopyFiles
+ BusType         = 8     ; PCMCIA
+ Characteristics = 0x84  ; NCF_PHYSICAL | NCF_HAS_UI
+
+[LEX_PCMCIA3V.NT.Services]
+ AddService      = LEX_NIC_SERVICE, 2, WlanNetCard.Service, WlanNetCard.EventLog
+
+[PCMCIA3V_2k.reg]
+
+ 
+[PCMCIA3V_9x_2k.reg] 
+ HKR,    , VendorDesc,  0, %LEX_PCMCIA3V.DeviceDesc%
+  
+;==========================================
+[LEX_PCI_04.NT]    ; Win2k
+ AddReg          = PCI_04_2k.reg, PCI_04_9x_2k.reg, COMMON_NDIS_2k.reg, COMMON_PCI.reg, COMMON.reg
+ CopyFiles       = WLAN_2k.CopyFiles
+ BusType         = 5      ; PCI
+ Characteristics = 0x84  ; NCF_PHYSICAL | NCF_HAS_UI
+
+[LEX_PCI_04.NT.Services]
+ AddService      = LEX_NIC_SERVICE, 2, WlanNetCard.Service, WlanNetCard.EventLog
+
+[PCI_04_2k.reg]
+
+ 
+[PCI_04_9x_2k.reg] 
+ HKR,    , VendorDesc,  0, %LEX_PCI.DeviceDesc%
+   
+;###############################################################################
+
+[WlanNetCard.Service]
+ DisplayName    = %Service.DispName%
+ ServiceType    = 1    ; SERVICE_KERNEL_DRIVER
+ StartType      = 3    ; SERVICE_DEMAND_START
+ ErrorControl   = 1    ; NORMAL
+ ServiceBinary  = %12%\Express.sys
+ LoadOrderGroup = NDIS
+
+[WlanNetCard.EventLog]
+ AddReg         = WlanNetCard.EventLog.reg
+
+[WlanNetCard.EventLog.reg]
+ HKR, , EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll"
+ HKR, , TypesSupported,   0x00010001, 7
+
+;###############################################################################
+
+[COMMON_PCMCIA.reg]
+;RegKey,SubKey          ,Name                   ,Type   ,Value
+;-------------          -----                   -----   ------
+ HKR,NDI                ,CardType               ,0      ,"PCMCIA"
+ HKR,                   ,BusType                ,0      ,"8"
+
+[COMMON_PCI.reg]
+ HKR,NDI                ,CardType               ,0      ,"PCI"
+ HKR,                   ,BusType                ,0      ,"5"
+
+[COMMON_NDIS_2k.reg]
+ HKR,NDI\Interfaces     ,UpperRange             ,0      ,"ndis5"
+ HKR,NDI\Interfaces     ,LowerRange             ,0      ,"ethernet"
+ HKR,NDI                ,Service                ,0      ,"LEX_NIC_SERVICE"
+
+[COMMON.reg]
+; HKR,                   ,EnableIRQSharing       ,1      ,01,00,00,00
+; HKR,                   ,IOBaseAddress          ,1      ,02,00,00,00
+; HKR,                   ,InterruptNumber        ,1      ,04,00,00,00
+ ;(WHQL_DIFF: Remark the three lines above for WHQL Testing)
+ HKR,                   ,APDensity              ,0      ,"1"
+ HKR,                   ,ListenInterval         ,0      ,"3"
+ HKR,                   ,DSChannel              ,0      ,"3"
+ HKR,                   ,Encapsulation          ,0      ,"1"
+ HKR,                   ,TxRate                 ,0      ,"15"
+ HKR,                   ,RTSThresh              ,0      ,"2432"
+ HKR,                   ,FragThresh             ,0      ,"2432"
+ HKR,                   ,NetworkType            ,0      ,%NETWORK_TYPE_DEF_STR%
+ HKR,                   ,PSMode                 ,0      ,"1"
+ HKR,                   ,WatchDogInDriver       ,0      ,"1"
+ HKR,                   ,WepReq                 ,0      ,"0"
+ HKR,                   ,EncryptInDriver        ,0      ,"1"
+ HKR,                   ,DecryptInDriver        ,0      ,"1"
+ HKR,                   ,IBSSInDriver           ,0      ,"0"
+ HKR,                   ,WEPFactor              ,0      ,"3"
+ HKR,                   ,Esarhpssap             ,0      ,""
+ HKR,                   ,PreambleMode           ,0      ,"1"
+ HKR,                   ,AuthentAlg             ,0      ,%AUTHENT_TYPE_DEF_STR%
+
+;===== Add differences from netwlan.inf by Alfred.Lu =====
+ HKR,                   ,StationName            ,0      ,"Client"
+ HKR,                   ,ATIMWindow             ,0      ,"0"
+ HKR,                   ,PSLevel                ,0      ,"0"
+ 
+ HKR,defaults,ListenInterval,0,3
+ HKR,NDI\params\ListenInterval,ParamDesc,,%LISTENINTERVAL_STR%
+ HKR,NDI\params\ListenInterval,type,0,"int"
+ HKR,Ndi\params\ListenInterval,default,0,"3"
+ HKR,NDI\params\ListenInterval,min,0,"0"
+ HKR,NDI\params\ListenInterval,max,0,"77"
+ HKR,NDI\params\ListenInterval,step,0,"1"
+ HKR,NDI\params\ListenInterval,optional,0,"0"
+
+ HKR,defaults,RTSThresh,0,2432
+ HKR,NDI\params\RTSThresh,ParamDesc,0,%RTSTHRESH_STR%
+ HKR,NDI\params\RTSThresh,type,0,"int"
+ HKR,NDI\params\RTSThresh,default,0,"2432"
+ HKR,NDI\params\RTSThresh,min,0,"0"
+ HKR,NDI\params\RTSThresh,max,0,"2432"
+ HKR,NDI\params\RTSThresh,step,0,"64"
+ HKR,NDI\params\RTSThresh,optional,0,"0"
+
+ HKR,defaults,FragThresh,0,2432
+ HKR,NDI\params\FragThresh,ParamDesc,0,%FRAGTHRESH_STR%
+ HKR,NDI\params\FragThresh,type,0,"int"
+ HKR,NDI\params\FragThresh,default,0,"2432"
+ HKR,NDI\params\FragThresh,min,0,"256"
+ HKR,NDI\params\FragThresh,max,0,"2432"
+ HKR,NDI\params\FragThresh,step,0,"128"
+ HKR,NDI\params\FragThresh,optional,0,"0"
+
+ HKR,defaults,AuthentAlg,,%AUTHENT_TYPE_DEF_STR%
+ HKR,NDI\params\AuthentAlg,ParamDesc,,%AUTHENT_TYPE_STR%
+ HKR,NDI\params\AuthentAlg,type,0,"enum"
+ HKR,NDI\params\AuthentAlg,default,0,%AUTHENT_TYPE_DEF_STR%
+ HKR,NDI\params\AuthentAlg\enum,1,0,%AUTHENT_OPEN_STR%
+ HKR,NDI\params\AuthentAlg\enum,2,0,%AUTHENT_SHARE_STR%
+;HKR,NDI\params\AuthentAlg\enum,65535,0,%AUTHENT_AUTO_STR%
+
+;===== Add/mark differences from netwlan.inf by Alfred.Lu =====
+ ;HKR,defaults,PreambleMode,0,1
+ ;HKR,NDI\params\PreambleMode,ParamDesc,0,%PREAM_MODE_STR%
+ ;HKR,NDI\params\PreambleMode,type,0,"enum"
+ ;HKR,NDI\params\PreambleMode,default,0,"1"
+ ;HKR,NDI\params\PreambleMode\enum,1,0,%PREAM_MODE_TX_LONG%
+ ;HKR,NDI\params\PreambleMode\enum,2,0,%PREAM_MODE_TX_SHORT%
+ ;HKR,NDI\params\PreambleMode\enum,3,0,%PREAM_MODE_TX_AUTO%
+ ;HKR,NDI\params\PreambleMode,optional,0,"0"
+ 
+ ;WHQL_DIFF
+ ;HKR,,SSID,0,%SSID_DEF_STR%
+ ;HKR,defaults,SSID,0,%SSID_DEF_STR%
+ ;HKR,NDI\params\SSID,ParamDesc,0,%SSID_STR%
+ ;HKR,Ndi\params\SSID,type,0,"edit"
+ ;HKR,NDI\params\SSID,limitText,0,"32"
+ ;HKR,NDI\params\SSID,default,0,%SSID_DEF_STR%
+ 
+ HKR,defaults,DSChannel,0,3
+ HKR,NDI\params\DSChannel,ParamDesc,0,%CHANNEL_STR%
+ HKR,NDI\params\DSChannel,type,0,"enum"
+ HKR,Ndi\params\DSChannel,default,0,"3"
+ HKR,NDI\params\DSChannel\enum,1,0,"01"
+ HKR,NDI\params\DSChannel\enum,2,0,"02"
+ HKR,NDI\params\DSChannel\enum,3,0,"03"
+ HKR,NDI\params\DSChannel\enum,4,0,"04"
+ HKR,NDI\params\DSChannel\enum,5,0,"05"
+ HKR,NDI\params\DSChannel\enum,6,0,"06"
+ HKR,NDI\params\DSChannel\enum,7,0,"07"
+ HKR,NDI\params\DSChannel\enum,8,0,"08"
+ HKR,NDI\params\DSChannel\enum,9,0,"09"
+ HKR,NDI\params\DSChannel\enum,10,0,"10"
+ HKR,NDI\params\DSChannel\enum,11,0,"11"
+ HKR,NDI\params\DSChannel\enum,12,0,"12"
+ HKR,NDI\params\DSChannel\enum,13,0,"13"
+ HKR,NDI\params\DSChannel\enum,14,0,"14"
+ 
+ ;WHQL_DIFF
+ HKR,defaults,TxRate,,15
+ HKR,NDI\params\TxRate,ParamDesc,0,%TX_RATE_STR%
+ HKR,NDI\params\TxRate,type,0,"enum"
+ HKR,NDI\params\TxRate,default,0,"15"
+ HKR,NDI\params\TxRate\enum,8,0,%TX_RATE_FIX_110%
+ HKR,NDI\params\TxRate\enum,15,0,%TX_RATE_AUTO%
+ 
+ HKR,,LanExpress,0,"1"
+ HKR,,PRISMIOC,0,"1"        ; For INTERSIL utility
+ 
+ ;WHQL_DIFF
+ ;HKR,defaults,NetworkType,0,1
+ ;HKR,,NetworkType,0,%NETWORK_TYPE_DEF_STR%
+ ;HKR,defaults,NetworkType,0,%NETWORK_TYPE_DEF_STR%
+ ;HKR,NDI\params\NetworkType,ParamDesc,0,%NETWORK_TYPE_STR%
+ ;HKR,NDI\params\NetworkType,type,0,"enum"
+ ;HKR,Ndi\params\NetworkType,default,0,%NETWORK_TYPE_DEF_STR%
+ ;HKR,NDI\params\NetworkType\enum,0,0,%NETWORK_TYPE_ADHOC%
+ ;HKR,NDI\params\NetworkType\enum,1,0,%NETWORK_TYPE_INFRASTRUCT%
+ 
+ HKR,defaults,PSMode,0,1
+ HKR,NDI\params\PSMode,ParamDesc,0,%PSMODE_STR%
+ HKR,NDI\params\PSMode,type,0,"enum"
+ HKR,Ndi\params\PSMode,default,0,"1"
+ HKR,NDI\params\PSMode\enum,1,0,%DISABLE_STR%
+ HKR,NDI\params\PSMode\enum,2,0,%ENABLE_STR%
+ 
+ HKR,defaults,WepReq,0,0
+ HKR,NDI\params\WepReq,ParamDesc,0,%WEPREQ_STR%
+ HKR,NDI\params\WepReq,type,0,"enum"
+ HKR,Ndi\params\WepReq,default,0,"0"
+ HKR,NDI\params\WepReq\enum,0,0,%DISABLE_STR% 
+ HKR,NDI\params\WepReq\enum,2,0,%64_BIT_STR%
+ HKR,NDI\params\WepReq\enum,6,0,%128_BIT_STR%
+ HKR,NDI\params\WepReq,optional,0,"0"
+
+ HKR,,DefaultKeyId,0,"1"
+ HKR,,DefaultKeys,0,""
+ HKR,,Profile,0,"Default"
+ 
+[POLLING.driver.params]
+ HKR,,PollInDriver,0,"1"
+ HKR,defaults,PollInDriver,0,1
+
+;###############################################################################
+[DestinationDirs]
+;CopyFiles Section      = Destination Directory ID -- see layout.inf
+;-----------------        ------------------------
+ DefaultDestDir         = 11 ; Win9x=%windir%\system Win2k=%windir%\system32
+ WLAN_2k.CopyFiles      = 12 ; Win2k=%windir%\system32\drivers
+
+[WLAN_2k.CopyFiles]
+ Express.sys,,,0x00000004   ; COPYFLG_NOVERSIONCHECK
+
+[SourceDisksNames]
+;Source Disk ID         = Disk Name
+;--------------           ---------
+ 1                      = %DriverDiskName%,,,
+
+[SourceDisksFiles.X86]  ; WinXP
+ Express.sys                  = 1
+
+;###############################################################################
+[Strings]
+ DriverDiskName             = "LAN-Express IEEE 802.11 PCMCIA/PCI Driver Disk"
+ Vendor_String              = "LAN-Express"
+ LEX_PCMCIA5V.DeviceDesc    = "LAN-Express IEEE 802.11 PC Card Adapter(5v)"
+ LEX_PCMCIA3842.DeviceDesc  = "LAN-Express IEEE 802.11 PC Card Adapter(42)"
+ LEX_PCMCIA425V.DeviceDesc  = "LAN-Express IEEE 802.11 PC Card Adapter(425v)"
+ LEX_PCMCIA3V.DeviceDesc    = "LAN-Express IEEE 802.11 PC Card Adapter"
+ LEX_PCI.DeviceDesc         = "LAN-Express IEEE 802.11 PCI Adapter"
+ Service.DispName           = "IEEE 802.11 Wireless NIC Win2000 Driver"
+  
+ NETWORK_TYPE_DEF_STR       = "1"
+ NETWORK_TYPE_STR           = "NetworkType"
+ NETWORK_TYPE_ADHOC         = "Ad-Hoc"                       
+ NETWORK_TYPE_INFRASTRUCT   = "Infrastructure"   
+
+ AUTHENT_TYPE_DEF_STR       = "1"
+ AUTHENT_TYPE_STR           = "Authentication Algorithm"
+ AUTHENT_OPEN_STR           = "Open System"
+ AUTHENT_SHARE_STR          = "Shared Key"
+ AUTHENT_AUTO_STR           = "Automatic"
+ 
+ ;WHQL_DIFF
+ TX_RATE_STR                = "Transmit Rate"                      
+ TX_RATE_FIX_110            = "Fixed 11 Mbps"                  
+ TX_RATE_AUTO               = "Fully Auto"          
+
+ PREAM_MODE_STR             = "Preamble Mode"
+ PREAM_MODE_TX_LONG         = "Long Tx Preamble"            
+ PREAM_MODE_TX_SHORT        = "Short Tx Preamble"           
+ PREAM_MODE_TX_AUTO         = "Auto"   
+
+ RTSTHRESH_STR              = "RTS Threshold"
+ FRAGTHRESH_STR             = "Fragmentation Threshold"
+ LISTENINTERVAL_STR         = "Listen Interval"
+ CHANNEL_STR                = "Channel"
+ 
+ SSID_STR                   = "SSID"   
+ SSID_DEF_STR               = "ANY"
+ 
+ WEPREQ_STR                 = "Use Wep"
+ 64_BIT_STR                 = "64 bit"                              
+ 128_BIT_STR                = "128 bit"  
+
+ PSMODE_STR                 = "PowerSaveMode"                                                     
+ DISABLE_STR                = "Disabled"                           
+ ENABLE_STR                 = "Enabled"  
+                 
+                 
+                                                   
+                            
+                            
+              
+     
+                     
+                                                   
+                          
+                          
+                                                   
+                      

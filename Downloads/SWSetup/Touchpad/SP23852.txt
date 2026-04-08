@@ -1,0 +1,45 @@
+TITLE: Synaptics Touchpad Driver with Hardware Scroll
+
+VERSION: 7.00 Rev. A
+DESCRIPTION:
+The driver provides advanced features such as PalmCheck, EdgeMotion, tap zones,
+double tap and tap to select.
+
+PURPOSE: Routine Release
+SOFTPAQ NUMBER: SP23852
+SUPERSEDES: SP23675
+EFFECTIVE DATE: March 19, 2003
+CATEGORY: Input Devices
+SSM SUPPORTED: Yes
+
+
+PRODUCT TYPE(S)
+Notebooks
+ 
+PRODUCT MODEL(S): 
+Compaq Evo N1050v
+Compaq Presario 2100AP, 2100CA, 2100LA, 2100US, 2101AP, 2101US, 2102AP, 2102EA, 2102US, 2103AP, 2103EA, 2104AP, 2105AP, 2105CA, 2105EA, 2105US, 2106AP, 2106EA, 2106US, 2107AP, 2107EA, 2108AP, 2108EA, 2109AP, 2109EA, 2110AP, 2110CA, 2110EA, 2110LA, 2110US, 2112EA, 2113AP, 2114EA, 2115AP, 2115EA, 2118EA, 2120AP, 2120EA, 2123AP, 2124EA, 2125AP, 2125EA, 2126EA, 2127EA, 2130AP, 2130EA, 2132EA, 2133AP, 2133EA, 2134EA, 2135AP, 2135EA, 2136EA, 2136RSH, 2140AP, 2143AP, 2145AP, 2150AP
+Compaq Presario 2500AP, 2500LA, 2501AP, 2502AP, 2505AP, 2510AP, 2510EA, 2510LA, 2511EA, 2512EA, 2515AP, 2515EA, 2516EA, 2520AP, 2520EA, 2521EA, 2525AP, 2525CA, 2525EA, 2525US, 2526EA, 2528CL, 2530AP, 2535AP, 2540AP, 2545AP, 2550AP, 2555AP, 2560AP, 2565AP
+HP Pavilion xt236, xt545, ze4201, ze4202s, ze4204s, ze4206s, ze4207, ze4208s, ze4209, ze4210, ze4211, ze4214s, ze4218, ze4219, ze4220, ze4221, ze4224, ze4228, ze4229, ze4230, ze4231, ze4232s, ze4236, ze4239, ze4241, ze4251, ze4258, ze4261, ze4262, ze4268, ze4271, ze4274s, ze4278, ze4281, ze4282, ze4284, ze4292, ze4294, ze4298
+HP Pavilion xt276, xt565, xt575, xt585, ze5207, ze5217, ze5232, ze5236, ze5238, ze5240, ze5242, ze5244, ze5250, ze5252, ze5258, ze5262, ze5270, ze5279
+Presario X1000T, hp Compaq NX7000
+
+OPERATING SYSTEM(S): 
+Microsoft Windows 2000
+Microsoft Windows XP 32-bit Personal
+Microsoft Windows XP 32-bit Professional
+ 
+LANGUAGE(S): 
+Global
+ 
+PREREQUISITES: 
+N/A
+ 
+HOW TO USE: 
+1.  Download the SoftPaq to a directory on your hard drive. The file that is
+downloaded is an executable with a filename based on the SoftPaq Number above.
+2.  Run the downloaded SoftPaq file via Windows Explorer.
+3.  Restart the notebook when the installation has been completed.
+ 
+ 
+Copyright © 2003 Hewlett-Packard Development Company, L.P.

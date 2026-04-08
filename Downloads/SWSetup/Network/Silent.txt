@@ -1,0 +1,2 @@
+To run the installation in silent mode, launch Setup.exe with the /s argument from the
+command line.

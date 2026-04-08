@@ -1,0 +1,27 @@
+[Info]
+WINNT French Setup-File = Setup.Fre
+WINNT German Setup-File = Setup.Gem
+WINNT Spanish Setup-File = Setup.Spa
+WINNT Japanese Setup-File = Setup.Jpn
+WINNT Italian Setup-File = Setup.Ita
+WINNT Chinese-Simplified Setup-File = Setup.SC
+WINNT Chinese-Traditional Setup-File = Setup.TC
+WINNT Danish Setup-File = Setup.Dan
+WINNT Dutch Setup-File = Setup.Dut
+WINNT Finnish Setup-File = Setup.Fin
+WINNT Greek Setup-File = Setup.Gre
+WINNT Korean Setup-File = Setup.Kor
+WINNT Norwegian Setup-File = Setup.Nor
+WINNT Portuguese Setup-File = Setup.Por
+WINNT Swedish Setup-File = Setup.Swe
+WINNT Hebrew Setup-File = Setup.Heb
+WINNT Arabic Setup-File = Setup.Ara
+;; Updated 01.30.2003.
+WINNT Czech Setup-File = Setup.Czh
+WINNT Hungarian Setup-File = Setup.Hun
+WINNT Polish Setup-File = Setup.Pol
+WINNT Russian Setup-File = Setup.Rus
+WINNT Slovak Setup-File = Setup.Slk
+WINNT Turkish Setup-File = Setup.Tur
+WINNT Slovenian Setup-File = Setup.Sln
+Setup-File = Setup.ENG

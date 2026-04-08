@@ -1,0 +1,8 @@
+<update>
+
+	<installer product="Reader" 
+				URL="http://update.adobe.com/pub/adobe/acrobatreader/win/5.x/rp500enu.xml" 
+				build="2002091700" date="09-17-2002" version="5.1"
+	/>
+
+</update>

@@ -1,0 +1,731 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 6.0.5">
+<meta name="TEMPLATEBASE" content="Roxio Generic HTML 1.0">
+<meta name="TEMPLATEVERSION" content="5.2.2">
+<meta name="LASTUPDATED" content="02/19/02 11:36:47">
+<meta name="SUBJECT" content="Software">
+<meta name="REVISION" content="A01">
+<link rel="stylesheet" type="text/css" href="roxio.css">
+<title>Erstellen von Daten-CDs mit DirectCD</title>
+</head>
+
+<body bgcolor="#FFFFFF">
+
+<p><a href="index.htm">Zur&uuml;ck zur Inhaltsseite</a></p>
+
+
+<p><br clear="all"></p>
+
+<a name="2754"> </a><h2>Erstellen von Daten-CDs mit DirectCD</h2>
+
+<p> <a href="directcd.htm#2761">Erste Schritte mit DirectCD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#2803">Erl&auml;uterungen zur CD-R- und CD-RW-Technologie</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#2844">Verwendungsm&ouml;glichkeiten von DirectCD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#2874">Starten von DirectCD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#2893">Erl&auml;uterungen zum DirectCD-Hauptfenster</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#3000">&Auml;ndern der Optionen von DirectCD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#3061">Kopieren von Dateien auf eine CD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#3365">Auswerfen einer CD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#3506">Lesen von CDs</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#3599">Hinzuf&uuml;gen und L&ouml;schen von Dateien</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#3794">CDs auf Probleme &uuml;berpr&uuml;fen</a>
+
+
+</p>
+
+  <hr>
+  <a name="2761"> </a>  <h3>Erste Schritte mit DirectCD</h3>
+
+<p>
+  <a name="2765"> </a>  DirectCD formatiert beschreibbare CDs (CD-R), wiederbeschreibbare CDs (CD-RW) oder beschreibbare DVDs so, da&#223; Sie Dateien &auml;hnlich wie beim Kopieren auf Diskette oder Wechselplattenlaufwerke direkt auf die CD bzw. DVD kopieren k&ouml;nnen. Dazu k&ouml;nnen Sie den Windows-Explorer oder ein anderes Programm verwenden, das Laufwerke lesen und beschreiben kann.</p>
+
+
+<p>
+  <a name="1056403"> </a>  DirectCD bietet ein auf UDF (Version 1.5) basierendes Dateisystem und schreibt die Daten mit Hilfe von Packet Writing (Paket-Schreibmethode) auf die CDs. Bei diesem Dateisystem haben Sie &uuml;ber den Laufwerksbuchstaben Zugriff auf den CD-Recorder.</p>
+
+
+<p>
+  <a name="1056404"> </a>  Nach dem Formatieren einer CD k&ouml;nnen Sie Dateien im Windows-Explorer durch Ziehen und Ablegen oder auf andere Weise auf die CD kopieren. Siehe <a href="directcd.htm#3324">Kopiermethoden</a>.</p>
+
+
+  <hr>
+  <a name="2803"> </a>  <h3>Erl&auml;uterungen zur CD-R- und CD-RW-Technologie</h3>
+
+<p>
+  <a name="2805"> </a>  Wenn Sie bislang noch keine Erfahrungen mit dem Erstellen eigener Daten-CDs gemacht haben, werden die folgenden Abschnitte Ihnen dabei helfen, einige der grundlegenden Begriffe und Technologien zu verstehen.</p>
+
+
+  <a name="2807"> </a>  <h4>Informationen zur CD-RW-Technik</h4>
+
+<p>
+  <a name="2813"> </a>  Wenn Sie ein CD-RW-Laufwerk besitzen, k&ouml;nnen Sie zum Erstellen eigener CDs zwei CD-Typen verwenden: </p>
+
+<ul>
+  <li><a name="2815"> </a>Beschreibbare Datentr&auml;ger (CD-R)  <li><a name="2817"> </a>Wiederbeschreibbare Datentr&auml;ger (CD-RW)</ul>
+
+<p>
+  <a name="2819"> </a>  CD-RW ist wie CD-R eine Technik, die das Aufzeichnen von Informationen auf einer CD erm&ouml;glicht. Im Unterschied zur CD-R k&ouml;nnen Sie bei einer CD-RW den Inhalt einer CD l&ouml;schen und neue Informationen aufzeichnen. Je nach Verwendungszweck der CD bieten die beiden CD-Typen bestimmte Vorteile.</p>
+
+
+  <a name="2822"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Nur CD-RW- und MultiRead-CD-ROM-Laufwerke k&ouml;nnen CD-RWs lesen, und lediglich CD-RW-Laufwerke k&ouml;nnen CD-RWs mit Daten beschreiben.</td>
+    </tr>
+  </table>
+
+
+  <a name="2824"> </a>  <h4>Informationen zu UDF 1.5</h4>
+
+<p>
+  <a name="2832"> </a>  Das Universal Disk Format, Version 1.5, ist ein Dateisystem-Standard, der es erm&ouml;glicht, einen CD-Recorder als logisches Ger&auml;t auf einem Computersystem zu verwenden. Mit Hilfe von UDF k&ouml;nnen Sie also eine CD im CD-Recorder lesen und beschreiben wie eine Diskette oder Festplatte. </p>
+
+
+<p>
+  <a name="2838"> </a>  Wenn DirectCD 5.0 installiert ist, verf&uuml;gen Sie automatisch &uuml;ber den UDF Reader, der zum Lesen von mit UDF 1.5 formatierten CDs erforderlich ist. Wenn Sie mit Hilfe von DirectCD eine CD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die CD kopiert. Wenn Sie die CD in ein Laufwerk einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten. </p>
+
+
+<p>
+  <a name="2842"> </a>  Wenn Sie mit einem CD-Recorder UDF 1.5-formatierte CDs lesen m&ouml;chten, mu&#223; ein Reader installiert sein, der mit UDF (Version 1.5) kompatibel ist. Diese Reader sind f&uuml;r die Mehrzahl der g&auml;ngigen Betriebssysteme verf&uuml;gbar.</p>
+
+
+  <hr>
+  <a name="2844"> </a>  <h3>Verwendungsm&ouml;glichkeiten von DirectCD</h3>
+
+<p>
+  <a name="2848"> </a>  DirectCD bietet eine &uuml;beraus einfache M&ouml;glichkeit, Dateien direkt auf eine CD zu kopieren. Zu den Einsatzgebieten von DirectCD z&auml;hlen unter anderem:</p>
+
+<ul>
+  <li><a name="2850"> </a>Archivieren von Daten  <li><a name="2852"> </a>Sicherungen von Festplatten  <li><a name="2854"> </a>Verteilen von Informationen an Niederlassungen  <li><a name="2856"> </a>&Uuml;bertragen und Verteilen von Daten zu anderen Windows-Systemen  <li><a name="1060163"> </a>Verteilen von Datenbanken</ul>
+
+<p>
+  <a name="1060164"> </a>  Zur Erstellung folgender CD-Typen sollten Sie CD-Mastering-Software wie etwa Easy CD Creator verwenden:</p>
+
+<ul>
+  <li><a name="2864"> </a>Eine Test-CD, bevor diese industriell vervielf&auml;ltigt wird  <li><a name="2866"> </a>CDs, die von verschiedenen Betriebssystemen, wie z. B. DOS oder Windows 3.x, gelesen werden k&ouml;nnen  <li><a name="2868"> </a>Musik-CDs  <li><a name="2870"> </a>Spezielle Daten-CDs, beispielsweise Enhanced-CDs</ul>
+
+<p>
+  <a name="2872"> </a>  Weitere Informationen finden Sie in der Online-Hilfe der CD-Mastering-Software.</p>
+
+
+  <hr>
+  <a name="2874"> </a>  <h3>Starten von DirectCD</h3>
+
+<p>
+  <a name="2880"> </a>  W&auml;hlen Sie eine der folgenden M&ouml;glichkeiten, um DirectCD zu&nbsp;starten, damit Sie mit dem Kopieren von Dateien auf CD beginnen k&ouml;nnen:</p>
+
+<ul>
+  <li><a name="1060184"> </a>Klicken Sie im Project Selector-Fenster von Easy CD Creator auf <strong>Daten-CD erstellen</strong> und dann auf <strong>DirectCD</strong>.  <li><a name="1060185"> </a>Klicken Sie in der Windows-Taskleiste auf <strong>Start</strong>, zeigen Sie auf <strong>Programme</strong>, auf <strong>Roxio Easy CD Creator 5</strong> und schlie&#223;lich auf <strong>Anwendungen</strong>, und w&auml;hlen Sie dann <strong>DirectCD-Formatierungsprogramm</strong>.   <li><a name="2887"> </a>Doppelklicken Sie in der Windows-Taskleiste auf das&nbsp;DirectCD-Symbol <img src="images/dcd_bas4.jpg" height="34" width="37" alt="">
+.  <li><a name="2889"> </a>Legen Sie eine CD-R, CD-RW oder DVD-R in Ihren CD-Recorder ein, die Sie bereits mit DirectCD oder einem anderen mit UDF (Version 1.5) kompatiblen Programm formatiert haben. Nach wenigen Sekunden wird das Dialogfeld <strong>CD&nbsp;bereit</strong> angezeigt. Jetzt k&ouml;nnen Sie Dateien mit jedem beliebigen Programm lesen und schreiben, das Daten von einem Laufwerk lesen und darauf schreiben kann, das durch einen Laufwerksbuchstaben gekennzeichnet ist.</ul>
+
+<p>
+  <a name="2891"> </a>  Das Hauptfenster von DirectCD wird ge&ouml;ffnet. Darin k&ouml;nnen Sie eine CD zum Kopieren von Dateien durch Ziehen und Ablegen formatieren.</p>
+
+
+  <hr>
+  <a name="2893"> </a>  <h3>Erl&auml;uterungen zum DirectCD-Hauptfenster</h3>
+
+<p>
+  <a name="1055129"> </a>  Im DirectCD-Hauptfenster haben Sie Zugriff auf die Funktionen von DirectCD. Au&#223;erdem werden darin Informationen zum gew&auml;hlten CD-Recorder und zur gew&auml;hlten CD angezeigt. In&nbsp;diesem Fenster k&ouml;nnen Sie eine CD formatieren, wodurch die CD auf das Aufzeichnen von Dateien vorbereitet wird. Nach dem Formatieren k&ouml;nnen Sie mit dem Windows-Explorer oder anderen Windows-Programmen Dateien auf die CD kopieren. Siehe <a href="directcd.htm#3324">Kopiermethoden</a>.</p>
+
+
+<p>
+  <a name="1059192"> </a>  <img src="images/dcd_bas6.jpg" height="281" width="401" alt="">
+</p>
+
+<ul>
+  <li><a name="1055144"> </a><strong>CD ausw&auml;hlen:</strong> W&auml;hlen Sie den CD-Recorder, der die CD enth&auml;lt, mit der Sie arbeiten m&ouml;chten. Falls nur ein CD-Recorder installiert ist, wird dieser automatisch gew&auml;hlt. Wenn der CD-Recorder, den Sie verwenden m&ouml;chten, nicht aufgef&uuml;hrt ist, &uuml;berpr&uuml;fen Sie, ob dieser ordnungsgem&auml;&#223; installiert ist, oder schauen Sie auf der Website von Roxio nach, ob Updates zur Unterst&uuml;tzung verschiedener Laufwerke zur Verf&uuml;gung stehen.  <li><a name="2920"> </a><strong>CD-Info:</strong> Zeigt folgende Informationen zu der CD im gew&auml;hlten CD-Recorder an:   <ul>
+    <li><a name="2924"> </a><strong>Status:</strong> der aktuelle Status der CD. Informationen zum Status und Typ finden Sie in der Online-Hilfe.     <li><a name="2926"> </a><strong>Kennung:</strong> die von Ihnen eingegebene Bezeichnung der CD.    <li><a name="2928"> </a><strong>Freier Speicherplatz:</strong> Gr&ouml;&#223;e des auf der CD verf&uuml;gbaren Speicherplatzes (in MB).    <li><a name="2930"> </a><strong>Speicherplatz gesamt:</strong> Datenmenge (in MB), die auf der CD gespeichert werden kann.    <li><a name="2934"> </a><strong>Typ:</strong> CD-Typ. Informationen zum Status und Typ finden Sie in der Online-Hilfe.     <li><a name="2936"> </a><strong>Komprimiert:</strong> Kompressionsstatus der CD: Ja oder Nein.    <li><a name="2938"> </a><strong>Verwendet von:</strong> Programm, das die CD zur Zeit verwendet.  </ul>
+  <li><a name="2954"> </a><strong>CD formatieren:</strong> Zeigt das Dialogfeld <strong>Formatieren</strong>, in dem Sie eine neue, noch nicht verwendete CD formatieren k&ouml;nnen. Das Formatieren einer CD ist zum Kopieren von Dateien erforderlich. Au&#223;erdem haben Sie die M&ouml;glichkeit, eine zuvor benutzte CD-RW oder DVD-R zu formatieren, wodurch jedoch alle darauf gespeicherten Dateien gel&ouml;scht werden. Siehe <a href="directcd.htm#3067">Erstmaliges Kopieren von Dateien auf eine CD-R</a>, <a href="directcd.htm#3132">Erstmaliges Kopieren von Dateien auf eine CD-RW</a>, <a href="directcd.htm#3232">Erstmaliges Kopieren von Dateien auf eine DVD-R</a>.  <li><a name="2966"> </a><strong>Auswerfen:</strong> Wirft die CD aus dem gerade ausgew&auml;hlten CD-Recorder aus. Je nach Typ der CD und den ausgew&auml;hlten Optionen wird das Dialogfeld Auswurfoptionen angezeigt. Siehe <a href="directcd.htm#3371">Auswerfen von CD-Rs</a>, <a href="directcd.htm#1055569">Auswerfen von CD-RWs oder DVD-Rs</a>.  <li><a name="2974"> </a><strong>CD-Dienstprogramme:</strong> Zeigt das Dialogfeld Dienstprogramme an, in dem Sie ScanDisc aufrufen k&ouml;nnen. Siehe&nbsp;<a href="directcd.htm#3794">CDs auf Probleme &uuml;berpr&uuml;fen</a>.  <li><a name="2980"> </a><strong>CD l&ouml;schen:</strong> Erm&ouml;glicht das L&ouml;schen des Inhalts einer CD-RW oder DVD-R, um Speicherplatz freizugeben. Siehe <a href="directcd.htm#3699">L&ouml;schen einer CD</a>.  <li><a name="2986"> </a><strong>Schreibschutz aufheben:</strong> Hiermit k&ouml;nnen Sie einer CD-R Dateien hinzuzuf&uuml;gen, die mit Hilfe von Easy CD Creator und mit der Option <strong>Session schlie&#223;en und CD ge&ouml;ffnet lassen</strong> erstellt wurde. Um der CD weitere Dateien hinzuf&uuml;gen zu k&ouml;nnen, m&uuml;ssen Sie den Schreibschutz der CD aufheben. Siehe <a href="directcd.htm#3605">Hinzuf&uuml;gen von weiteren Dateien auf einer mit Easy CD Creator erstellten CD-R</a>.  <li><a name="2988"> </a><strong>Web-CheckUp:</strong> Startet den Internetbrowser des Computers und wechselt automatisch zur Website mit den Softwareaktualisierungen.   <li><a name="2994"> </a><strong>Optionen:</strong> Zeigt das Dialogfeld Optionen an, in dem Sie die Optionen von DirectCD &auml;ndern k&ouml;nnen. Siehe <a href="directcd.htm#3000">&Auml;ndern der Optionen von DirectCD</a>.</ul>
+
+  <hr>
+  <a name="3000"> </a>  <h3>&Auml;ndern der Optionen von DirectCD</h3>
+
+<p>
+  <a name="3026"> </a>  DirectCD erm&ouml;glicht das Anpassen verschiedener Optionen. </p>
+
+
+<p>
+  <a name="3028"> </a>  So &auml;ndern Sie Optionen:</p>
+
+<ol type="1">
+  <li value="1"><a name="3032"> </a>W&auml;hlen Sie im Hauptfenster von DirectCD aus dem Dropdown-Listenfeld <strong>CD ausw&auml;hlen</strong> den gew&uuml;nschten CD-Recorder.  <li value="2"><a name="3037"> </a>Klicken Sie auf <strong>Optionen</strong>. Das Dialogfeld <strong>Optionen</strong> wird angezeigt.</ol>
+
+<p>
+  <a name="1059405"> </a>  <img src="images/dcd_bas2.jpg" height="396" width="543" alt="">
+</p>
+
+<ol type="1">
+  <li value="3"><a name="3039"> </a>&Auml;ndern Sie die Optionen je nach Bedarf.    <dl>
+      <dt><a name="3042"> </a>Die aktivierten Optionen gelten bei jeder Verwendung von DirectCD auf diesem Computer.</dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="1057981"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="2112"> </a>Einstellung</th>
+    <th align="left" valign="top"><a name="2114"> </a>Beschreibung</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2120"> </a>Meldung CD bereit anzeigen</td>
+    <td align="left" valign="top"><a name="2124"> </a>Aktivieren Sie diese Option, wenn das Dialogfeld <strong>CD bereit</strong> Sie benachrichtigen soll, da&#223; die CD bereit ist. Hiermit werden Sie darauf aufmerksam gemacht, da&#223; eine CD, die mit DirectCD formatiert wurde und in den CD-Recorder eingelegt wird, direkt gelesen und beschrieben werden kann.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2130"> </a>Meldung CD ausgeworfen anzeigen</td>
+    <td align="left" valign="top"><a name="2132"> </a>Aktivieren Sie diese Option, wenn das Dialogfeld <strong>CD ausgeworfen</strong> Sie benachrichtigen soll, wenn Sie eine CD mit Hilfe von DirectCD auswerfen.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2140"> </a>Symbol in Taskleiste anzeigen</td>
+    <td align="left" valign="top"><a name="2143"> </a>Aktivieren Sie diese Option, wenn das DirectCD-Symbol <img src="images/dcd_bas5.jpg" height="35" width="38" alt="">
+ in der Windows-Taskleiste angezeigt werden soll. Sie&nbsp;k&ouml;nnen auf die Funktionen von DirectCD zugreifen, indem Sie auf das Symbol doppelklicken oder mit der rechten Maustaste darauf klicken.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2151"> </a>CD-R-Auswurfoptionen</td>
+    <td align="left" valign="top"><a name="2161"> </a>Weitere Informationen finden Sie unter <a href="directcd.htm#3371">Auswerfen von CD-Rs</a> und <a href="directcd.htm#3462">Vergleich der CD-R-Auswurfoptionen</a>.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2169"> </a>	 Immer unver&auml;ndert lassen</td>
+    <td align="left" valign="top"><a name="2171"> </a>Aktivieren Sie diese Option, damit DirectCD die CD unver&auml;ndert l&auml;&#223;t, so da&#223; sie sp&auml;ter durch Zugriff &uuml;ber den Laufwerksbuchstaben gelesen und beschrieben werden kann, wenn Sie auf <strong>Auswerfen</strong> klicken. Die CD kann nur von Computern mit CD-R- oder CD-RW-Laufwerken gelesen werden.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2179"> </a>	 Dialogfeld Auswurfoptionen immer anzeigen</td>
+    <td align="left" valign="top"><a name="2185"> </a>Aktivieren Sie diese Option, wenn DirectCD automatisch das Dialogfeld Auswurfoptionen anzeigen soll, wenn Sie auf <strong>Auswerfen</strong> klicken. Sie&nbsp;k&ouml;nnen dann jedes Mal die gew&uuml;nschte Auswurfoption w&auml;hlen.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2191"> </a>Immer schlie&#223;en</td>
+    <td align="left" valign="top"><a name="2193"> </a><br></td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2203"> </a>	 F&uuml;r UDF, Version&nbsp;1.5 schlie&#223;en</td>
+    <td align="left" valign="top"><a name="2205"> </a>Aktivieren Sie diese Option, wenn DirectCD die CD automatisch im Format UDF 1.5 schlie&#223;en soll, wenn Sie auf <strong>Auswerfen</strong> klicken. Nach der Installation von UDF Reader kann die CD von den meisten CD-ROM-Laufwerken gelesen werden.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="2215"> </a>	 F&uuml;r Lesezugriff durch jeden Computer schlie&#223;en</td>
+    <td align="left" valign="top"><a name="2217"> </a>Aktivieren Sie diese Option, wenn DirectCD beim Klicken auf Auswerfen automatisch die CD nach dem ISO 9660-Standard schlie&#223;en soll. Die CD kann dann automatisch von den meisten Standard-CD-ROM-Laufwerken unter Windows gelesen werden.</td>
+</tr>
+</table>
+
+
+
+</p>
+
+<ol type="1">
+  <li value="4"><a name="3044"> </a>&Auml;ndern Sie die verf&uuml;gbaren Optionen f&uuml;r Laufwerk [Buchstabe] je nach Bedarf.    <dl>
+      <dt><a name="3046"> </a>Diese Optionen gelten nur f&uuml;r den von Ihnen im DirectCD-Hauptfenster ausgew&auml;hlten CD-Recorder.</dt>
+    </dl>
+  <ul>
+    <li><a name="1060340"> </a><strong>Kennung:</strong> Geben Sie eine neue Bezeichnung f&uuml;r die CD ein, oder lassen Sie die Bezeichnung unver&auml;ndert. Die CD-Kennung darf bis zu 11&nbsp;Zeichen lang sein. Die folgenden Zeichen sind in einer Datentr&auml;gerbezeichnung nicht erlaubt: \ / : ; * ? &quot; &lt; &gt; | + = . , [ ].
+  <a name="1056535"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Vergewissern Sie sich, da&#223; die von Ihnen verwendeten CDs f&uuml;r die Geschwindigkeit des Laufwerks geeignet sind. Normalerweise brauchen Sie die Lese- und Schreibgeschwindigkeit nicht zu &auml;ndern.</td>
+    </tr>
+  </table>
+
+    <li><a name="3053"> </a><strong>Lesegeschwindigkeit:</strong> Zeigt die aktuelle Lesegeschwindigkeit des Laufwerks an. Wenn Sie viele Daten auf die CD schreiben, k&ouml;nnen Sie die Lesegeschwindigkeit enger an die Schreibgeschwindigkeit anpassen. Weitere Informationen zum &Auml;ndern der Lesegeschwindigkeit finden Sie in der Online-Hilfe.    <li><a name="3055"> </a><strong>Schreibgeschwindigkeit:</strong> Zeigt die aktuelle Schreibgeschwindigkeit des Laufwerks an. Sie k&ouml;nnen die Schreibgeschwindigkeit an die Geschwindigkeitseinstellungen der CD anpassen. Wenn Sie eine CD erstellen und diese nicht im selben Laufwerk lesen k&ouml;nnen, verringern Sie die Schreibgeschwindigkeit, und schreiben Sie dann die Daten erneut. Weitere Informationen zum &Auml;ndern der Schreibgeschwindigkeit finden Sie in&nbsp;der Online-Hilfe.  </ul>
+  <li value="5"><a name="3057"> </a>Klicken Sie auf <strong>OK</strong>.</ol>
+
+  <hr>
+  <a name="3061"> </a>  <h3>Kopieren von Dateien auf eine CD</h3>
+
+<p>
+  <a name="3063"> </a>  Um Dateien auf eine leere CD kopieren zu k&ouml;nnen, m&uuml;ssen Sie die CD erst formatieren. Die verf&uuml;gbaren Formatierungsoptionen variieren je nach dem verwendeten CD-Typ. Das erstmalige Kopieren von Dateien und die verschiedenen daf&uuml;r verf&uuml;gbaren Kopierverfahren werden in den folgenden Abschnitten beschrieben.</p>
+
+
+  <a name="3067"> </a>  <h4>Erstmaliges Kopieren von Dateien auf eine CD-R</h4>
+
+<p>
+  <a name="3085"> </a>  Um Dateien auf eine CD-R kopieren zu k&ouml;nnen, m&uuml;ssen Sie die CD erst formatieren. </p>
+
+
+  <a name="3088"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Die Schaltfl&auml;che <strong>CD formatieren</strong> ist bei bereits formatierten CD-Rs nicht verf&uuml;gbar.</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="3090"> </a>  So formatieren Sie eine CD-R:</p>
+
+<ol type="1">
+  <li value="1"><a name="3092"> </a>Legen Sie eine leere CD-R in den CD-Recorder ein.  <li value="2"><a name="3096"> </a>W&auml;hlen Sie im Hauptfenster von DirectCD aus dem Dropdown-Listenfeld <strong>CD ausw&auml;hlen</strong> den CD-Recorder mit der zu&nbsp;formatierenden CD.  <li value="3"><a name="3102"> </a>Klicken Sie auf <strong>CD formatieren</strong>. Das Dialogfeld <strong>Formatieren</strong> wird angezeigt.  <li value="4"><a name="3106"> </a>Geben Sie in das Textfeld <strong>Kennung</strong> die Bezeichnung der CD ein.    <dl>
+      <dt><a name="3108"> </a>Die CD-Kennung darf bis zu 11&nbsp;Zeichen lang sein. Folgende Zeichen sind in einer Datentr&auml;gerbezeichnung nicht erlaubt: \ / : ; * ? &quot; &lt; &gt; | + = . , [ ].</dt>
+      <dt><a name="3114"> </a>Wenn Sie eine CD-R formatieren, stehen keine Formatierungstyp-Optionen zur Verf&uuml;gung. Die Formatierung dauert&nbsp;15 bis 30&nbsp;Sekunden.</dt>
+    </dl>
+  <li value="5"><a name="3118"> </a>Klicken Sie auf <strong>Formatierung starten</strong>. Die Formatierung der CD beginnt; ein Statusdialogfeld wird angezeigt.    <dl>
+      <dt><a name="3122"> </a>W&auml;hrend die CD formatiert wird, k&ouml;nnen Sie auf dem Computer andere Aufgaben ausf&uuml;hren. Nach Abschlu&#223; der Formatierung wird das Dialogfeld <strong>CD bereit</strong> angezeigt.</dt>
+    </dl>
+  <li value="6"><a name="3128"> </a>Klicken Sie auf <strong>OK</strong>. Nun k&ouml;nnen Sie Dateien auf die DVD kopieren. Siehe <a href="directcd.htm#3324">Kopiermethoden</a>.</ol>
+
+  <a name="3132"> </a>  <h4>Erstmaliges Kopieren von Dateien auf eine CD-RW</h4>
+
+<p>
+  <a name="3164"> </a>  Um Dateien auf eine CD-RW kopieren zu k&ouml;nnen, m&uuml;ssen Sie die CD erst formatieren. </p>
+
+
+<p>
+  <a name="1060203"> </a>  Sie k&ouml;nnen die CD auch so formatieren, da&#223; die enthaltenen Daten gel&ouml;scht werden. Wenn Sie zu diesem Zweck <strong>QuickFormat</strong> w&auml;hlen, wird nur das interne Verzeichnis gel&ouml;scht, in dem die Dateien aufgef&uuml;hrt sind. Sie k&ouml;nnen die Dateien dann nicht mehr sehen und&nbsp;nicht mehr darauf zugreifen, doch sie sind immer noch auf der&nbsp;CD gespeichert.</p>
+
+
+<p>
+  <a name="3168"> </a>  So formatieren oder l&ouml;schen Sie eine CD-RW:</p>
+
+<ol type="1">
+  <li value="1"><a name="3170"> </a>Legen Sie eine leere CD-RW in den CD-Recorder ein.  <li value="2"><a name="3174"> </a>W&auml;hlen Sie im Hauptfenster von DirectCD aus dem Dropdown-Listenfeld <strong>CD ausw&auml;hlen</strong> den gew&uuml;nschten CD-Recorder.  <li value="3"><a name="3180"> </a>Klicken Sie auf <strong>CD formatieren</strong>. Das Dialogfeld <strong>Formatieren</strong> wird angezeigt.  <li value="4"><a name="3184"> </a>Geben Sie in das Textfeld <strong>Kennung</strong> die Bezeichnung der CD ein.    <dl>
+      <dt><a name="3186"> </a>Die CD-Kennung darf bis zu 11&nbsp;Zeichen lang sein. Folgende Zeichen sind in einer Datentr&auml;gerbezeichnung nicht erlaubt: \ / : ; * ? &quot; &lt; &gt; | + = . , [ ].</dt>
+    </dl>
+  <li value="5"><a name="3192"> </a>Wenn die Daten auf der CD komprimiert werden sollen, w&auml;hlen Sie die Option <strong>Komprimierung aktivieren</strong>.    <dl>
+      <dt><a name="3194"> </a>Durch die Komprimierung ben&ouml;tigen Ihre Dateien weniger Platz auf der CD. Nachdem eine CD unter Verwendung der Komprimierung formatiert wurde, werden alle Daten auf der CD komprimiert. Das Komprimierungsverh&auml;ltnis variiert je nach Typ der Dateien, die Sie auf die CD kopieren, von ca.&nbsp;1,5:1 bis ca.&nbsp;3:1. </dt>
+      <dt><a name="3196"> </a>Um die CD lesen zu k&ouml;nnen, mu&#223; entweder DirectCD&nbsp;5.0 oder der UDF Reader installiert sein. Wenn Sie eine CD mit Hilfe von DirectCD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die CD kopiert. Wenn Sie die CD in einen CD-Recorder einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten. Um die CD unter Verwendung anderer CD-Recorder in anderen Computern beschreiben zu k&ouml;nnen, m&uuml;ssen Sie DirectCD&nbsp;5.0 verwenden.</dt>
+    </dl>
+  <li value="6"><a name="3198"> </a>W&auml;hlen Sie den gew&uuml;nschten Formatierungstyp.    <dl>
+      <dt><a name="3202"> </a>Wenn Sie eine leere CD-RW formatieren, stehen unter Umst&auml;nden folgende Optionen zur Auswahl:</dt>
+    </dl>
+  <ul>
+    <li><a name="3206"> </a><strong>Schnellformatierung:</strong> Die Schnellformatierung wird nur&nbsp;von bestimmten CD-RW-Laufwerken unterst&uuml;tzt. Diese&nbsp;Option ist nur verf&uuml;gbar, wenn Ihr Laufwerk Schnellformatierung unterst&uuml;tzt. Dank Schnellformatierung k&ouml;nnen Sie nach&nbsp;3 bis 7&nbsp;Minuten mit der CD arbeiten, w&auml;hrend die restliche Formatierung im Hintergrund erfolgt. Je nach Geschwindigkeit des CD-Recorders und den auf dem Computer ausgef&uuml;hrten Vorg&auml;ngen kann die Formatierung im Hintergrund bis zu 90&nbsp;Minuten dauern. Sie k&ouml;nnen die Schnellformatierung durch Auswurf der CD gefahrlos unterbrechen. Wenn Sie dann sp&auml;ter die CD in ein CD-RW-Laufwerk einlegen, das keine Schnellformatierung unterst&uuml;tzt, k&ouml;nnen Sie die CD zwar lesen, aber ein Beschreiben mit Daten ist erst nach Abschlu&#223; der Formatierung m&ouml;glich. Wenn Sie die CD dagegen in ein CD-RW-Laufwerk einlegen, das die Schnellformatierung unterst&uuml;tzt, wird die Formatierung an der Stelle fortgesetzt, an der sie vorher unterbrochen wurde, und Sie k&ouml;nnen die CD mit Daten beschreiben.    <li><a name="3208"> </a><strong>Vollst&auml;ndige Formatierung:</strong> Die vollst&auml;ndige Formatierung dauert bei einem 2fach-Laufwerk ca. 60&nbsp;Minuten, bei einem 8fach-Laufwerk ca. 15&nbsp;Minuten. Bei dieser Option wird die Integrit&auml;t der CD-Oberfl&auml;che &uuml;berpr&uuml;ft, die CD auf Daten vorbereitet und das UDF-Dateisystem auf die CD geschrieben.     <li><a name="1057845"> </a><strong>QuickFormat:</strong> Wenn diese Option unterst&uuml;tzt wird, dauert QuickFormat nur wenige Minuten.  </ul>
+  <li value="7"><a name="3220"> </a>Klicken Sie auf <strong>Formatierung starten</strong>. Die Formatierung der CD beginnt; ein Statusdialogfeld wird angezeigt.    <dl>
+      <dt><a name="3222"> </a>W&auml;hrend die CD formatiert wird, k&ouml;nnen Sie auf dem Computer andere Aufgaben ausf&uuml;hren. Nach Abschlu&#223; der Formatierung wird das Dialogfeld <strong>CD bereit</strong> angezeigt.</dt>
+    </dl>
+  <li value="8"><a name="3228"> </a>Klicken Sie auf <strong>OK</strong>. Nun k&ouml;nnen Sie die Daten auf die CD schreiben. Siehe <a href="directcd.htm#3324">Kopiermethoden</a>.</ol>
+
+  <a name="3232"> </a>  <h4>Erstmaliges Kopieren von Dateien auf eine DVD-R</h4>
+
+<p>
+  <a name="3256"> </a>  Um Dateien auf eine DVD-R kopieren zu k&ouml;nnen, m&uuml;ssen Sie die DVD erst formatieren. </p>
+
+
+<p>
+  <a name="3258"> </a>  Sie k&ouml;nnen die DVD auch so formatieren, da&#223; die darauf enthaltenen Daten gel&ouml;scht werden. Wenn Sie zu diesem Zweck <strong>QuickFormat</strong> w&auml;hlen, wird nur das interne Verzeichnis gel&ouml;scht, in dem die Dateien aufgef&uuml;hrt sind. Die Dateien werden zwar nicht mehr angezeigt, sind jedoch weiter vorhanden.</p>
+
+
+<p>
+  <a name="3260"> </a>  So formatieren Sie eine DVD-R:</p>
+
+<ol type="1">
+  <li value="1"><a name="3262"> </a>Legen Sie eine leere DVD-R in den DVD-Recorder ein.  <li value="2"><a name="3266"> </a>W&auml;hlen Sie im Hauptfenster von DirectCD aus dem Dropdown-Listenfeld <strong>CD ausw&auml;hlen</strong> die gew&uuml;nschte DVD.  <li value="3"><a name="3272"> </a>Klicken Sie auf <strong>CD formatieren</strong>. Das Dialogfeld <strong>Formatieren</strong> wird angezeigt.  <li value="4"><a name="3276"> </a>Geben Sie in das Textfeld <strong>Kennung</strong> die Bezeichnung der DVD ein.    <dl>
+      <dt><a name="3278"> </a>Die CD-Kennung darf bis zu 11&nbsp;Zeichen lang sein. Folgende Zeichen sind in einer Datentr&auml;gerbezeichnung nicht erlaubt: \ / : ; * ? &quot; &lt; &gt; | + = . , [ ].</dt>
+    </dl>
+  <li value="5"><a name="3284"> </a>Wenn die Daten auf der DVD komprimiert werden sollen, w&auml;hlen Sie die Option <strong>Komprimierung aktivieren</strong>.    <dl>
+      <dt><a name="3286"> </a>Durch die Komprimierung ben&ouml;tigen Ihre Dateien weniger Platz auf der DVD. Nachdem eine DVD unter Verwendung der&nbsp;Komprimierung formatiert wurde, werden alle Daten auf der DVD komprimiert. Das Komprimierungsverh&auml;ltnis variiert je nach Typ der Dateien, die Sie auf die DVD kopieren, von&nbsp;ca.&nbsp;1,5:1 bis ca.&nbsp;3:1. </dt>
+      <dt><a name="3288"> </a>Um die DVD lesen zu k&ouml;nnen, mu&#223; entweder DirectCD 5.0 oder der UDF Reader installiert sein. Wenn Sie eine DVD mit Hilfe von DirectCD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die DVD kopiert. Wenn Sie die DVD in einen DVD-Recorder einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten. Um auf die DVD unter Verwendung anderer DVD-Recorder in anderen Computern schreiben zu k&ouml;nnen, m&uuml;ssen Sie DirectCD&nbsp;5.0 verwenden.</dt>
+    </dl>
+  <li value="6"><a name="3290"> </a>W&auml;hlen Sie den gew&uuml;nschten Formatierungstyp.  <ul>
+    <li><a name="3294"> </a>Wenn Sie eine leere DVD-R formatieren, steht Ihnen nur eine Option zur Auswahl:    <ul>
+      <li><a name="3296"> </a><strong>Vollst&auml;ndige Formatierung:</strong> Die vollst&auml;ndige Formatierung dauert bei einem 1fach-Laufwerk etwa eine Stunde. Bei dieser Option wird die Integrit&auml;t der DVD-Oberfl&auml;che &uuml;berpr&uuml;ft, die DVD auf Daten vorbereitet und das&nbsp;UDF-Dateisystem auf die DVD geschrieben. Die&nbsp;DVD+RW wird im Hintergrund formatiert. Dies&nbsp;bedeutet, da&#223; der Benutzer die DVD verwenden kann, w&auml;hrend der Vorgang im Hintergrund abl&auml;uft.    </ul>
+    <li><a name="3300"> </a>Wenn Sie eine zuvor verwendete DVD-R oder eine leere DVD-RAM formatieren, stehen zwei Optionen zur Auswahl:    <ul>
+      <li><a name="3302"> </a><strong>QuickFormat:</strong> QuickFormat dauert nur wenige Minuten. Dabei wird das DirectCD-Dateisystem auf die DVD geschrieben, ohne den physischen Zustand der DVD zu&nbsp;&uuml;berpr&uuml;fen. Auf Dateien, die auf der DVD enthalten waren, kann nicht zugegriffen werden. Sie sind jedoch weiter vorhanden.      <li><a name="3306"> </a><strong>Vollst&auml;ndige Formatierung:</strong> Entspricht der oben beschriebenen vollst&auml;ndigen Formatierungsoption. Auf&nbsp;der DVD gespeicherte Daten werden <em>vollst&auml;ndig</em> gel&ouml;scht.    </ul>
+  </ul>
+  <li value="7"><a name="3310"> </a>Klicken Sie auf <strong>Formatierung starten</strong>. Die Formatierung der&nbsp;DVD beginnt; ein Statusdialogfeld wird angezeigt.    <dl>
+      <dt><a name="3314"> </a>W&auml;hrend die CD formatiert wird, k&ouml;nnen Sie auf dem Computer andere Aufgaben ausf&uuml;hren. Nach Abschlu&#223; der Formatierung wird das Dialogfeld <strong>CD bereit</strong> angezeigt.</dt>
+    </dl>
+  <li value="8"><a name="3320"> </a>Klicken Sie auf <strong>OK</strong>. Nun k&ouml;nnen Sie Dateien auf die DVD kopieren. Siehe <a href="directcd.htm#3324">Kopiermethoden</a>.</ol>
+
+  <a name="3324"> </a>  <h4>Kopiermethoden</h4>
+
+<p>
+  <a name="3352"> </a>  Nach dem Formatieren und Vorbereiten der CD haben Sie verschiedene M&ouml;glichkeiten, Dateien auf diese zu kopieren:</p>
+
+<ul>
+  <li><a name="3355"> </a>Ziehen Sie im Windows-Explorer Dateien durch Ziehen und Ablegen auf den Laufwerksbuchstaben des CD-Recorders (dessen Symbol etwa so aussieht: <img src="images/dcd_bas1.jpg" height="35" width="38" alt="">
+).  <li><a name="3357"> </a>W&auml;hlen Sie im Men&uuml; <strong>Datei</strong> eines Windows-Programms die&nbsp;Option <strong>Speichern unter</strong> und dann den Laufwerksbuchstaben des CD-Recorders.  <li><a name="3359"> </a>Klicken Sie im Windows-Explorer mit der rechten Maustaste auf eine Datei, w&auml;hlen Sie dann die Option <strong>Senden an</strong> und anschlie&#223;end im Kontextmen&uuml; den Laufwerksbuchstaben Ihres CD-Recorders.  <li><a name="3361"> </a>Arbeiten Sie in einem DOS-Fenster mit MS-DOS-Befehlen.</ul>
+
+  <hr>
+  <a name="3365"> </a>  <h3>Auswerfen einer CD</h3>
+
+<p>
+  <a name="3367"> </a>  Um Ihrem CD-Recorder eine CD zu entnehmen, m&uuml;ssen Sie sie auswerfen. Die f&uuml;r das Auswerfen von CDs verf&uuml;gbaren Optionen richten sich nach dem verwendeten CD-Typ. Das Auswerfen von CDs wird in den folgenden Abschnitten beschrieben.</p>
+
+
+  <a name="3371"> </a>  <h4>Auswerfen von CD-Rs</h4>
+
+<p>
+  <a name="3383"> </a>  Beim Auswerfen einer CD-R stehen Ihnen drei Optionen zur Verf&uuml;gung. Die gew&auml;hlte Option richtet sich nach der weiteren Verwendung der CD.</p>
+
+
+<p>
+  <a name="3385"> </a>  So werfen Sie eine CD-R aus:</p>
+
+<ol type="1">
+  <li value="1"><a name="3389"> </a>W&auml;hlen Sie im Hauptfenster von DirectCD aus dem Dropdown-Listenfeld <strong>CD ausw&auml;hlen</strong> den gew&uuml;nschten CD-Recorder.  <li value="2"><a name="3391"> </a>Klicken Sie auf <strong>Auswerfen</strong>, oder klicken Sie im Windows-Explorer mit der rechten Maustaste auf den Laufwerksbuchstaben des CD-Recorders, und w&auml;hlen Sie dann die&nbsp;Option <strong>Auswerfen</strong>.    <dl>
+      <dt><a name="3397"> </a>Wenn die Option <strong>Dialogfeld Auswurfoptionen immer anzeigen</strong> aktiviert ist, wird das Dialogfeld <strong>Auswurfoptionen</strong> angezeigt. </dt>
+      <dt><a name="3405"> </a>Wenn die Option <strong>Dialogfeld Auswurfoptionen immer anzeigen</strong> deaktiviert ist, wirft DirectCD die CD sofort unter Verwendung der Option aus, die unter CD-R-Auswurfoptionen gew&auml;hlt ist. Siehe <a href="directcd.htm#3000">&Auml;ndern der Optionen von DirectCD</a>.</dt>
+    </dl>
+  <li value="3"><a name="3409"> </a>Wenn das Dialogfeld <strong>Auswurfoptionen</strong> angezeigt wird, w&auml;hlen Sie die gew&uuml;nschte Option:  <ul>
+    <li><a name="3413"> </a><strong>Unver&auml;ndert lassen:</strong> CD unver&auml;ndert lassen, damit sie &uuml;ber den Laufwerksbuchstaben gelesen und beschrieben werden kann. Herk&ouml;mmliche CD-ROM-Laufwerke k&ouml;nnen die CD nicht lesen.     <ul>
+      <li><a name="3415"> </a>Die CD kann nur von Computern mit CD-R- oder CD-RW-Laufwerken gelesen werden.      <li><a name="3417"> </a>W&auml;hlen Sie diese Option, wenn Sie der CD weitere Dateien hinzuf&uuml;gen und sie nicht an Dritte weitergeben m&ouml;chten.     </ul>
+    <li><a name="3425"> </a><strong>F&uuml;r UDF, Version 1.5 schlie&#223;en:</strong> Die CD im UDF v. 1.5-Format abschlie&#223;en, damit nach Installation eines UDF&nbsp;v.1.5 Readers Lesezugriffe mit den meisten CD-ROM-Laufwerken m&ouml;glich sind.     <ul>
+      <li><a name="3427"> </a>W&auml;hlen Sie diese Option, wenn Sie die CD an jemanden mit einem Computer weitergeben, auf dem DirectCD&nbsp;5.0 oder ein UDF&nbsp;1.5-kompatibles Leseprogramm installiert ist. Diese Option belegt f&uuml;r jede Session weniger Speicherplatz auf der CD als in dem Hinweis unten zum ISO&nbsp;9660-Standard angegeben ist.      <li><a name="3429"> </a>Wenn Sie eine CD mit Hilfe von DirectCD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die CD kopiert. Wenn Sie die CD in ein CD-ROM-Laufwerk einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten.     </ul>
+    <li><a name="3435"> </a><strong>F&uuml;r Lesezugriff durch jeden Computer schlie&#223;en:</strong> Abschlie&#223;en der CD f&uuml;r Lesezugriffe mit den meisten herk&ouml;mmlichen CD-ROM-Laufwerken.     <ul>
+      <li><a name="3437"> </a>W&auml;hlen Sie diese Option, wenn Sie die CD an jemanden mit einem Computer weitergeben, auf dem ggf. kein UDF&nbsp;1.5-kompatibles Leseprogramm installiert ist. CD-ROM-Laufwerke unter anderen Betriebssystemen, wie z.&nbsp;B. UNIX, Linux oder Macintosh, k&ouml;nnen die CD auch ohne besonderes Leseprogramm lesen. 
+  <a name="3440"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Hiermit wird die CD nach dem ISO&nbsp;9660-Standard geschlossen. Die ISO&nbsp;9660-Daten erfordern f&uuml;r die erste Session etwa 22&nbsp;MB Speicherplatz auf der CD und f&uuml;r jede weitere Session etwa 13&nbsp;MB. </td>
+    </tr>
+  </table>
+
+    </ul>
+  </ul>
+  <li value="4"><a name="3446"> </a>Wenn Sie die Option <strong>F&uuml;r Lesezugriff durch jeden Computer schlie&#223;en</strong> gew&auml;hlt haben, k&ouml;nnen Sie auch die Option <strong>CD sch&uuml;tzen, so da&#223; sie nicht erneut beschrieben werden kann</strong> aktivieren.    <dl>
+      <dt><a name="3448"> </a>Durch Aktivieren dieser Option wird die CD dauerhaft geschlossen, so da&#223; <em>keine</em> weiteren Dateien auf die CD kopiert werden k&ouml;nnen.</dt>
+    </dl>
+  <li value="5"><a name="3450"> </a>Klicken Sie auf <strong>Auswerfen</strong>.    <dl>
+      <dt><a name="3452"> </a>DirectCD wirft die CD unter Verwendung der gew&auml;hlten Option aus. </dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="3458"> </a>  Weitere Informationen zu den Auswurfoptionen finden Sie unter <a href="directcd.htm#3462">Vergleich der CD-R-Auswurfoptionen</a>.</p>
+
+
+  <a name="3462"> </a>  <h4>Vergleich der CD-R-Auswurfoptionen</h4>
+
+<p>
+  <a name="3474"> </a>  F&uuml;r den Auswurf einer CD-R stehen drei Optionen zur Auswahl. Welche Option Sie w&auml;hlen, h&auml;ngt davon ab, wie Sie die CD nutzen m&ouml;chten. In der folgenden Tabelle werden die Hauptmerkmale der einzelnen Optionen vorgestellt.</p>
+
+
+  <a name="1055511"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Die Option <strong>Dialogfeld Auswurfoptionen anzeigen</strong> mu&#223; aktiviert sein, damit beim Auswerfen einer CD folgende Optionen angezeigt werden. Sie k&ouml;nnen auch eine der Optionen als Standardoption w&auml;hlen. Siehe <a href="directcd.htm#3000">&Auml;ndern der Optionen von DirectCD</a>.</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="1059659"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="1055519"> </a>Einstellung</th>
+    <th align="left" valign="top"><a name="1055521"> </a>Speicherplatzbelegung</th>
+    <th align="left" valign="top"><a name="1055523"> </a>Dateiname und Pfadl&auml;nge</th>
+    <th align="left" valign="top"><a name="1055525"> </a>Schreibschutzeinstellung f&uuml;r Dateien</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1055527"> </a>Unver&auml;ndert lassen</td>
+    <td align="left" valign="top"><a name="1055531"> </a>Belegt keinen weiteren Speicherplatz auf&nbsp;der CD.</td>
+    <td align="left" valign="top"><a name="1055533"> </a>Keine Beschr&auml;nkungen au&#223;er denen des Windows-Betriebssystems.</td>
+    <td align="left" valign="top"><a name="1055535"> </a>F&uuml;r die Dateien auf CD wird der Schreibschutz nicht aktiviert.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1055537"> </a>F&uuml;r Lesezugriff durch jeden Computer schlie&#223;en</td>
+    <td align="left" valign="top"><a name="1055541"> </a>Verbraucht f&uuml;r die erste Session etwa 22&nbsp;MB Speicherplatz auf der CD und rund 13&nbsp;MB f&uuml;r jede weitere Session.</td>
+    <td align="left" valign="top"><a name="1055543"> </a>Beschr&auml;nkt Dateinamen auf 64&nbsp;Zeichen und den Pfad auf 8&nbsp;Ordner und Unterordner.</td>
+    <td align="left" valign="top"><a name="1055545"> </a>F&uuml;r Dateien auf der CD wird der Schreibschutz aktiviert. Die Schreibschutzeinstellung k&ouml;nnen Sie nach dem Kopieren der Datei auf einen anderen Computer &auml;ndern, indem Sie im Windows-Explorer mit der rechten Maustaste auf die Datei klicken und die Option <strong>Eigenschaften</strong> w&auml;hlen.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1055547"> </a>F&uuml;r UDF, Version&nbsp;1.5 schlie&#223;en</td>
+    <td align="left" valign="top"><a name="1055552"> </a>Belegt f&uuml;r jede geschlossene Session weniger Speicherplatz als F&uuml;r Lesezugriff durch jeden Computer schlie&#223;en.</td>
+    <td align="left" valign="top"><a name="1055554"> </a>Beschr&auml;nkt Dateinamen auf 64&nbsp;Zeichen und die Pfadl&auml;nge auf 248&nbsp;Zeichen.</td>
+    <td align="left" valign="top"><a name="1055556"> </a>F&uuml;r die Dateien auf der CD wird der Schreibschutz nicht aktiviert.</td>
+</tr>
+</table>
+
+
+
+</p>
+
+
+  <a name="1055569"> </a>  <h4>Auswerfen von CD-RWs oder DVD-Rs</h4>
+
+<p>
+  <a name="1055559"> </a>  Beim Auswerfen einer CD-RW oder DVD-R stehen Ihnen keine Optionen zur Verf&uuml;gung. DirectCD wirft die CD sofort aus. </p>
+
+
+  <hr>
+  <a name="3506"> </a>  <h3>Lesen von CDs</h3>
+
+<p>
+  <a name="3508"> </a>  Wo Sie eine CD verwenden k&ouml;nnen, h&auml;ngt von dem CD-Typ und&nbsp;den ausgew&auml;hlten Auswurfoptionen ab. In den folgenden Abschnitten wird beschrieben, wo Sie die einzelnen CD-Typen lesen&nbsp;k&ouml;nnen.</p>
+
+
+  <a name="3510"> </a>  <h4>Lesen von CD-Rs</h4>
+
+<p>
+  <a name="3528"> </a>  Wo Sie eine CD-R verwenden k&ouml;nnen, richtet sich nach der beim Auswerfen der CD gew&auml;hlten Option. Beim Auswurf von CD-Rs stehen Ihnen drei Optionen zur Verf&uuml;gung. </p>
+
+
+  <a name="3535"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Die Option <strong>Dialogfeld Auswurfoptionen anzeigen</strong> mu&#223; aktiviert sein, damit beim Auswerfen einer CD folgende Auswurfoptionen angezeigt werden. Siehe <a href="directcd.htm#3000">&Auml;ndern der Optionen von DirectCD</a>.</td>
+    </tr>
+  </table>
+
+<ul>  <ul>
+    <li><a name="3539"> </a><strong>Unver&auml;ndert lassen:</strong> Hiermit bleibt die Session ge&ouml;ffnet und&nbsp;im Format UDF (Version&nbsp;1.5). Sie k&ouml;nnen diese CD auf Computern mit einer der folgenden Konfigurationen lesen:    <ul>
+      <li><a name="3541"> </a>CD-R- oder CD-RW-Laufwerk mit installiertem DirectCD&nbsp;5.0.      <li><a name="3545"> </a>CD-R- oder CD-RW-Laufwerk mit installiertem UDF 1.5-kompatiblem Leseprogramm. Wenn Sie eine CD mit Hilfe von DirectCD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die CD kopiert. Wenn Sie die CD in ein Laufwerk einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten.       <li><a name="3549"> </a>MultiRead-CD-ROM-Laufwerk mit installiertem Reader, der mit UDF (Version&nbsp;1.5) kompatibel ist. Wenn Sie eine CD mit Hilfe von DirectCD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die CD kopiert. Wenn Sie die CD in ein Laufwerk einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten.     </ul>
+    <li><a name="3557"> </a><strong>F&uuml;r UDF, Version 1.5 schlie&#223;en:</strong> Schlie&#223;t die Session, bel&auml;&#223;t jedoch die CD im UDF&nbsp;v. 1.5-Format. Sie k&ouml;nnen diese CD auf Computern mit einer der folgenden Konfigurationen lesen:    <ul>
+      <li><a name="3559"> </a>CD-R- oder CD-RW-Laufwerk mit installiertem DirectCD&nbsp;5.0.      <li><a name="3563"> </a>CD-R- oder CD-RW-Laufwerk mit installiertem UDF 1.5-kompatiblem Leseprogramm. Wenn Sie eine CD mit Hilfe von DirectCD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die CD kopiert. Wenn Sie die CD in ein Laufwerk einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten.       <li><a name="3567"> </a>Die meisten CD-ROM-Laufwerke mit installiertem UDF v.1.5-kompatiblem Leseprogramm. Wenn Sie eine CD mit&nbsp;Hilfe von DirectCD erstellen, wird der UDF Reader f&uuml;r Windows automatisch auf die CD kopiert. Wenn Sie die CD in ein CD-ROM-Laufwerk einlegen, werden Sie automatisch gefragt, ob Sie den UDF Reader installieren m&ouml;chten.     </ul>
+    <li><a name="3573"> </a><strong>F&uuml;r Lesezugriff durch jeden Computer schlie&#223;en:</strong> Hiermit wird die CD nach dem ISO&nbsp;9660-Standard geschlossen. CD-ROM-Laufwerke unter Windows und anderen Betriebssystemen, wie z. B. UNIX, Linux oder Macintosh, k&ouml;nnen die CD lesen. F&uuml;r das Lesen der CD ist kein Leseprogramm erforderlich.  </ul>
+  </ul>
+
+<p>
+  <a name="3579"> </a>  Weitere Informationen zu den Auswurfoptionen finden Sie unter <a href="directcd.htm#3462">Vergleich der CD-R-Auswurfoptionen</a>.</p>
+
+
+  <a name="3581"> </a>  <h4>Lesen von CD-RWs</h4>
+
+<p>
+  <a name="3587"> </a>  CD-RWs k&ouml;nnen nur in CD-RW- und MultiRead-CD-ROM-Laufwerken gelesen werden.</p>
+
+
+  <a name="3589"> </a>  <h4>Lesen von DVD-Rs</h4>
+
+<p>
+  <a name="1055882"> </a>  DVD-R-Laufwerke k&ouml;nnen nur DVD-Rs lesen, die speziell f&uuml;r&nbsp;diesen Typ von DVD-R-Laufwerk hergestellt wurden. Beispielsweise k&ouml;nnen DVD-RW-Laufwerke nur DVD-RWs und&nbsp;DVD+RW-Laufwerke nur DVD+RWs lesen.</p>
+
+
+  <hr>
+  <a name="3599"> </a>  <h3>Hinzuf&uuml;gen und L&ouml;schen von Dateien</h3>
+
+<p>
+  <a name="3601"> </a>  Nach dem Kopieren von Dateien auf eine CD k&ouml;nnen Sie der CD weitere Dateien hinzuf&uuml;gen oder die Dateien l&ouml;schen.</p>
+
+
+  <a name="3605"> </a>  <h4>Hinzuf&uuml;gen von weiteren Dateien auf einer mit Easy CD Creator erstellten CD-R</h4>
+
+<p>
+  <a name="3629"> </a>  Bei der Verwendung von CD-Rs, die Sie mit Easy CD Creator und mit der Option <strong>Session schlie&#223;en und CD ge&ouml;ffnet lassen</strong> erstellt haben, m&uuml;ssen Sie die CD zuerst beschreibbar machen, ehe Sie ihr weitere Dateien hinzuf&uuml;gen k&ouml;nnen.</p>
+
+
+<p>
+  <a name="3631"> </a>  So f&uuml;gen Sie einer Easy CD Creator-CD-R weitere Dateien hinzu:</p>
+
+<ol type="1">
+  <li value="1"><a name="3633"> </a>Legen Sie eine CD in den CD-Recorder ein.  <li value="2"><a name="3635"> </a>W&auml;hlen Sie im Hauptfenster von DirectCD aus dem Dropdown-Listenfeld <strong>CD ausw&auml;hlen</strong> den gew&uuml;nschten CD-Recorder.  <li value="3"><a name="3639"> </a>Klicken Sie auf <strong>Schreibschutz aufheben</strong>. Das Dialogfeld <strong>Schreibschutz aufheben</strong> wird angezeigt.  <li value="4"><a name="3641"> </a>Geben Sie bei Bedarf eine neue Bezeichnung ein.    <dl>
+      <dt><a name="3643"> </a>Die CD-Kennung darf bis zu 11&nbsp;Zeichen lang sein. Folgende Zeichen sind in einer Datentr&auml;gerbezeichnung nicht erlaubt: \ / : ; * ? &quot; &lt; &gt; | + = . , [ ].</dt>
+    </dl>
+  <li value="5"><a name="3645"> </a>Klicken Sie auf <strong>Schreibschutz aufheben</strong>, und warten Sie, bis&nbsp;das Dialogfeld <strong>CD bereit</strong> angezeigt wird.</ol>
+
+<p>
+  <a name="3651"> </a>  Sie k&ouml;nnen nun im Windows-Explorer oder anderen Windows-Programmen der CD weitere Dateien hinzuf&uuml;gen. Siehe <a href="directcd.htm#3324">Kopiermethoden</a>.</p>
+
+
+  <a name="3653"> </a>  <h4>Hinzuf&uuml;gen weiterer Daten zu allen anderen CDs</h4>
+
+<p>
+  <a name="3673"> </a>  Wenn Sie eine CD-R, CD-RW oder DVD-R bereits mit DirectCD formatiert haben, k&ouml;nnen Sie dieser solange weitere Dateien hinzuf&uuml;gen, bis sie voll ist. </p>
+
+
+<p>
+  <a name="3679"> </a>  Wenn Sie CD-Rs verwenden, die Sie mit Easy CD Creator und mit der Option <strong>Session schlie&#223;en und CD ge&ouml;ffnet lassen</strong> erstellt haben, finden Sie weitere Informationen dazu im Abschnitt <a href="directcd.htm#3605">Hinzuf&uuml;gen von weiteren Dateien auf einer mit Easy CD Creator erstellten CD-R</a>.</p>
+
+
+<p>
+  <a name="3681"> </a>  So f&uuml;gen Sie einer CD weitere Dateien hinzu:</p>
+
+<ol type="1">
+  <li value="1"><a name="3683"> </a>Legen Sie eine CD in den CD-Recorder ein.  <li value="2"><a name="3689"> </a>Wenn Sie die Option <strong>Meldung CD bereit anzeigen</strong> aktiviert haben, warten Sie, bis das Dialogfeld CD bereit angezeigt wird, und klicken Sie dann auf <strong>OK</strong>. Siehe <a href="directcd.htm#3000">&Auml;ndern der Optionen von DirectCD</a>.  <li value="3"><a name="3695"> </a>Setzen Sie das Kopieren von Dateien auf die CD fort. Siehe&nbsp;<a href="directcd.htm#3324">Kopiermethoden</a>.</ol>
+
+  <a name="3699"> </a>  <h4>L&ouml;schen einer CD</h4>
+
+<p>
+  <a name="3725"> </a>  Mit Hilfe der Funktion <strong>CD l&ouml;schen</strong> k&ouml;nnen Sie auf CD-RWs und DVD-Rs (beschreibbare DVDs) das interne Verzeichnis l&ouml;schen, in dem die auf der CD gespeicherten Dateien aufgef&uuml;hrt sind. Danach kann auf die Dateien nicht mehr zugegriffen werden. Sie m&uuml;ssen die CD erneut formatieren, bevor Sie wieder Dateien darauf kopieren k&ouml;nnen. Siehe <a href="directcd.htm#3132">Erstmaliges Kopieren von Dateien auf eine CD-RW</a> und <a href="directcd.htm#3232">Erstmaliges Kopieren von Dateien auf eine DVD-R</a>.</p>
+
+
+  <a name="3728"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Bei einer CD-R k&ouml;nnen Sie die Funktion CD l&ouml;schen nicht verwenden.</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="3730"> </a>  So l&ouml;schen Sie den Inhalt einer CD:</p>
+
+<ol type="1">
+  <li value="1"><a name="3732"> </a>Legen Sie eine CD in den CD-Recorder ein.  <li value="2"><a name="3734"> </a>W&auml;hlen Sie im Hauptfenster von DirectCD aus dem Dropdown-Listenfeld <strong>CD ausw&auml;hlen</strong> den gew&uuml;nschten CD-Recorder.  <li value="3"><a name="3736"> </a>Klicken Sie auf <strong>CD l&ouml;schen</strong>.    <dl>
+      <dt><a name="3738"> </a>DirectCD best&auml;tigt, da&#223; Sie alle Daten von der CD l&ouml;schen m&ouml;chten, und gibt an, da&#223; der L&ouml;schvorgang mehrere Minuten dauert.</dt>
+    </dl>
+  <li value="4"><a name="3740"> </a>Best&auml;tigen Sie durch Klicken auf <strong>Ja</strong>, da&#223; Sie die CD l&ouml;schen m&ouml;chten. DirectCD l&ouml;scht den gesamten Inhalt der CD.</ol>
+
+  <a name="3744"> </a>  <h4>L&ouml;schen einzelner Dateien</h4>
+
+<p>
+  <a name="3778"> </a>  Im Windows-Explorer k&ouml;nnen Sie einzelne Dateien von einer CD l&ouml;schen. Wenn Sie von CD-RWs oder DVD-Rs Dateien l&ouml;schen, gewinnen Sie Speicherplatz auf der CD bzw. DVD. </p>
+
+
+<p>
+  <a name="3780"> </a>  Beim L&ouml;schen von Dateien von einer CD-R wird nur das interne Verzeichnis gel&ouml;scht, in dem die Dateien aufgef&uuml;hrt sind. Die Dateien werden zwar nicht mehr angezeigt, doch Speicherplatz wird auf der CD nicht tats&auml;chlich freigegeben.</p>
+
+
+<p>
+  <a name="3782"> </a>  So l&ouml;schen Sie einzelne Dateien:</p>
+
+<ol type="1">
+  <li value="1"><a name="3784"> </a>Legen Sie eine CD in den CD-Recorder ein.  <li value="2"><a name="3786"> </a>Klicken Sie im Windows-Explorer mit der rechten Maustaste auf die Datei(en), die Sie l&ouml;schen m&ouml;chten.  <li value="3"><a name="3788"> </a>Klicken Sie im Kontextmen&uuml; auf <strong>L&ouml;schen</strong>. Der Explorer fordert Sie auf, das L&ouml;schen der ausgew&auml;hlten Dateien zu best&auml;tigen.  <li value="4"><a name="3790"> </a>Klicken Sie auf <strong>Ja</strong>, um die ausgew&auml;hlten Dateien zu l&ouml;schen.</ol>
+
+  <hr>
+  <a name="3794"> </a>  <h3>CDs auf Probleme &uuml;berpr&uuml;fen</h3>
+
+<p>
+  <a name="3800"> </a>  Mit Hilfe von ScanDisc k&ouml;nnen Sie Dateien von einer mit DirectCD erstellten CD wiederherstellen, wenn die CD nicht einwandfrei funktioniert. Mit ScanDisc bestehen gute Chancen, verschiedene Arten von Dateien wiederherzustellen, beispielsweise:</p>
+
+<ul>
+  <li><a name="3802"> </a><strong>In Windows-Explorer nicht sichtbare Dateien:</strong> Der Schreibvorgang wurde unterbrochen, ehe die Dateiverzeichnisinformationen vollst&auml;ndig waren, wobei jedoch (nahezu) alle Dateien auf die CD geschrieben wurden. Dies bedeutet, da&#223; die Dateien zwar u.&nbsp;U. auf der CD gespeichert sind, aber der Windows-Explorer sie nicht lesen kann.  <li><a name="3804"> </a><strong>Besch&auml;digte Dateien:</strong> Dateien, die infolge einer Besch&auml;digung der CD nicht lesbare Abschnitte enthalten.  <li><a name="3806"> </a><strong>Verlorene Dateien:</strong> Vollst&auml;ndige Dateien, denen kein Dateiname zugeordnet ist. Hierbei kann es sich auch um Dateien handeln, die Sie von der CD gel&ouml;scht haben.</ul>
+
+<p>
+  <a name="3808"> </a>  Einige Dateien k&ouml;nnen so besch&auml;digt sein, da&#223; ScanDisc sie nicht wiederherstellen kann. ScanDisc versucht, ggf. die Namen solcher Dateien anzuzeigen.</p>
+
+
+<p>
+  <a name="3810"> </a>  Dar&uuml;ber hinaus ist ScanDisc in der Lage, eine besch&auml;digte CD zu&nbsp;reparieren, so da&#223; Teile der CD oder gar die komplette CD wieder verwendet werden k&ouml;nnen. </p>
+
+
+<p>
+  <a name="3816"> </a>  Verwenden Sie ScanDisc, wenn bei einer im CD-Recorder eingelegten CD-R, CD-RW oder DVD-R eines der folgenden Probleme auftritt:</p>
+
+<ul>
+  <li><a name="3818"> </a>Sie k&ouml;nnen bei Verwendung des Windows Explorers einige der&nbsp;Dateien auf der CD nicht sehen, bzw. Sie k&ouml;nnen keine der&nbsp;Dateien sehen.  <li><a name="3820"> </a>Sie k&ouml;nnen eine Datei auf der CD mit der Software, die Sie zum Erstellen der Datei verwendet haben, nicht &ouml;ffnen.  <li><a name="3822"> </a>Der Vorgang des Schreibens von Dateien auf die CD wurde durch einen System- oder Stromausfall unterbrochen.  <li><a name="3824"> </a>DirectCD meldet als CD-Status <code>Nicht erkannte Daten</code>.</ul>
+
+  <a name="3826"> </a>  <h4>Starten von ScanDisc</h4>
+
+<p>
+  <a name="3834"> </a>  So starten Sie ScanDisc:</p>
+
+<ol type="1">
+  <li value="1"><a name="3836"> </a>Legen Sie eine CD in den CD-Recorder ein.  <li value="2"><a name="3842"> </a>Klicken Sie im Hauptfenster von DirectCD auf <strong>CD-Dienstprogramme</strong>. Das Dialogfeld <strong>Dienstprogramme</strong> wird angezeigt.  <li value="3"><a name="3848"> </a>Klicken Sie auf <strong>ScanDisc</strong>. Das Dialogfeld <strong>ScanDisc</strong> wird angezeigt.  <li value="4"><a name="3858"> </a>Klicken Sie auf <strong>Scan,</strong> um den ScanDisc-Proze&#223; zu starten. ScanDisc repariert die CD, und das Dialogfeld <strong>ScanDisc-Status wird </strong>eingeblendet.    <dl>
+      <dt><a name="3862"> </a>Wenn ScanDisc auf der CD Probleme findet, werden Sie gefragt, ob die CD nach den Daten durchsucht werden soll, die&nbsp;zur Wiederherstellung der Dateien und zur Reparatur der&nbsp;CD erforderlich sind.</dt>
+    </dl>
+  <li value="5"><a name="3864"> </a>Klicken Sie auf <strong>Ja</strong>.     <dl>
+      <dt><a name="3874"> </a>ScanDisc beginnt mit der Pr&uuml;fung der CD, und das Dialogfeld ScanDisc-Status wird eingeblendet. Informationen zum Status finden Sie in der Online-Hilfe.</dt>
+      <dt><a name="3882"> </a>Wenn ScanDisc auf der CD wiederherstellbare Dateien findet, werden Sie gefragt, ob diese wiederhergestellt werden sollen. Siehe <a href="directcd.htm#3956">Wiederherstellen von Dateien</a>.</dt>
+      <dt><a name="3888"> </a>Findet ScanDisc keine wiederherzustellenden Dateien, wird der Pr&uuml;fvorgang fortgesetzt.</dt>
+    </dl>
+</ol>
+
+  <a name="3890"> </a>  <h4>Erl&auml;uterungen zum ScanDisc-Vorgang</h4>
+
+<p>
+  <a name="3902"> </a>  Nach dem Start liest ScanDisc Ihre CD, sucht nach bestimmten Problemen und zeigt jeweils den Fortschritt folgender Proze&#223;schritte an:</p>
+
+<ol type="1">
+  <li value="1"><a name="3906"> </a><strong>Pr&uuml;fen der CD:</strong> ScanDisc pr&uuml;ft, ob die CD lesbar ist, d. h. ob die Liste der Dateien und Ordner auf der CD gelesen werden kann.  <li value="2"><a name="3908"> </a><strong>Abrufen der CD-Informationen:</strong> Wenn ScanDisc die Dateien und Ordner auf der CD nicht lesen kann, werden Informationen &uuml;ber die CD gesammelt. Dies kann einige Minuten dauern.  <ol type="a">
+    <li><a name="3914"> </a>Nach dem Sammeln der Informationen fragt ScanDisc, ob&nbsp;Sie die Dateien auf der CD wiederherstellen m&ouml;chten. Es&nbsp;wird <em>dringend empfohlen</em>, diesen Vorgang auszuf&uuml;hren, wenn Sie auf die Dateien zugreifen m&uuml;ssen. Siehe <a href="directcd.htm#3956">Wiederherstellen von Dateien</a>.    <li><a name="3916"> </a>Wenn Sie sich entscheiden, die Dateien wiederherzustellen, erm&ouml;glicht Ihnen ScanDisc, die wiederherzustellenden Ordner und Dateien zu w&auml;hlen und festzulegen, wohin sie kopiert werden sollen.    <li><a name="3924"> </a>Wenn ScanDisc beim Wiederherstellen besch&auml;digte Dateien findet, wird eine Liste der betroffenen Dateien angezeigt. Siehe <a href="directcd.htm#4031">Wiederherstellen von verlorenen Dateien</a>.  </ol>
+  <li value="3"><a name="3932"> </a><strong>Finden von verlorenen Dateien:</strong> ScanDisc sucht nach verlorenen Dateien und erm&ouml;glicht Ihnen, wiedergefundene Dateien an einen anderen Speicherort zu kopieren. Siehe <a href="directcd.htm#4031">Wiederherstellen von verlorenen Dateien</a>.  <li value="4"><a name="3938"> </a><strong>Reparieren der CD: </strong>ScanDisc versucht, die CD zu reparieren, so da&#223; Sie sie wieder verwenden k&ouml;nnen. Nach der Reparatur sind die Dateien, die auf der CD gespeichert waren, u.&nbsp;U. nicht mehr verf&uuml;gbar, und eventuell steht weniger Speicherplatz f&uuml;r neue Dateien zur Verf&uuml;gung. Sehr stark besch&auml;digte CDs k&ouml;nnen von ScanDisc unter Umst&auml;nden nicht repariert werden. Siehe <a href="directcd.htm#4103">Reparieren von CDs</a>.  <li value="5"><a name="3944"> </a><strong>Pr&uuml;fen der Dateiintegrit&auml;t:</strong> ScanDisc sucht nach besch&auml;digten Dateien. Wenn keine gefunden werden, meldet ScanDisc die Beendigung des Pr&uuml;fvorgangs.  <ol type="a">
+    <li><a name="3950"> </a>Wenn ScanDisc besch&auml;digte Dateien findet, werden Sie gefragt, ob diese an einen anderen Speicherort (beispielsweise auf eine Festplatte oder Diskette) kopiert werden sollen. ScanDisc kann besch&auml;digte Dateien nicht reparieren. Daher werden sie jedesmal, wenn die betreffende CD mit ScanDisc gepr&uuml;ft wird, erneut aufgef&uuml;hrt. Siehe <a href="directcd.htm#4138">Wiederherstellen von besch&auml;digten Dateien</a>.    <li><a name="3952"> </a>Nach dem Kopieren der besch&auml;digten Dateien meldet ScanDisc, da&#223; dies geschehen ist.  </ol>
+</ol>
+
+  <a name="3956"> </a>  <h4>Wiederherstellen von Dateien</h4>
+
+<p>
+  <a name="3978"> </a>  Falls ScanDisc auf der CD Probleme feststellt und wiederherstellbare Dateien darauf findet, werden Sie gefragt, ob versucht werden soll, die Dateien von der CD wiederherzustellen. Es wird <em>dringend empfohlen</em>, alle Dateien, die von Ihnen ben&ouml;tigte Daten enthalten, wiederherzustellen. Andernfalls ist sp&auml;ter, nachdem ScanDisc die CD im weiteren Verlauf des Vorgangs repariert hat, u.&nbsp;U. kein Zugriff mehr auf die Dateien m&ouml;glich.</p>
+
+
+<p>
+  <a name="3980"> </a>  So stellen Sie Dateien wieder her:</p>
+
+<ol type="1">
+  <li value="1"><a name="3984"> </a>Klicken Sie auf <strong>Ja,</strong> wenn ScanDisc fragt, ob Sie versuchen m&ouml;chten, Dateien wiederherzustellen. Das Dialogfeld <strong>Wiederherstellen von Dateien</strong> wird angezeigt.  <li value="2"><a name="3988"> </a>W&auml;hlen Sie aus der Liste <strong>Quellordner</strong> einen Ordner, der&nbsp;Dateien enth&auml;lt, die Sie wiederherstellen m&ouml;chten.    <dl>
+      <dt><a name="3990"> </a>Standardm&auml;&#223;ig sind alle aufgef&uuml;hrten Ordner und Dateien markiert.</dt>
+    </dl>
+  <li value="3"><a name="1056701"> </a>Heben Sie in der Liste <strong>Quelldateien</strong> die Markierung der Dateien auf, die Sie <em>nicht</em> wiederherstellen m&ouml;chten.   <li value="4"><a name="1056703"> </a>W&auml;hlen Sie aus dem Dropdown-Listenfeld <strong>Ziellaufwerk</strong> den&nbsp;Ablageort, an den Sie die Dateien kopieren m&ouml;chten.     <dl>
+      <dt><a name="4000"> </a>Sie k&ouml;nnen jedes Laufwerk auf Ihrem Computer ausw&auml;hlen mit Ausnahme des CD-Recorders, von dem Sie die Dateien wiederherstellen. Wenn Sie die Dateien auf einen anderen Computer im Netzwerk kopieren m&ouml;chten, m&uuml;ssen Sie dem Laufwerk erst einen Laufwerksbuchstaben zuordnen. Informationen &uuml;ber das Zuordnen von Laufwerksbuchstaben finden Sie in der Dokumentation des Betriebssystems.</dt>
+    </dl>
+  <li value="5"><a name="4004"> </a>W&auml;hlen Sie aus der Liste <strong>Zielordner</strong> den Ordner, in den Sie die Dateien kopieren m&ouml;chten.    <dl>
+      <dt><a name="4009"> </a>Wenn Sie einen neuen Ordner anlegen m&ouml;chten, klicken Sie auf <strong>Neuer Ordner <img src="images/dcd_bas3.jpg" height="25" width="26" alt="">
+, </strong>und geben Sie einen Namen f&uuml;r den Ordner ein.</dt>
+    </dl>
+  <li value="6"><a name="4011"> </a>Klicken Sie auf <strong>Kopieren</strong>.     <dl>
+      <dt><a name="4013"> </a>ScanDisc kopiert die ausgew&auml;hlten Dateien in das gew&uuml;nschte Verzeichnis, und das Dialogfeld <strong>Dateikopierstatus</strong> wird angezeigt. </dt>
+      <dt><a name="4015"> </a>Wenn ScanDisc besch&auml;digte Dateien findet, listet es die Dateinamen auf.</dt>
+    </dl>
+  <li value="7"><a name="4019"> </a>Klicken Sie auf die Schaltfl&auml;che <strong>Fertig</strong>. Das Dialogfeld <strong>Wiederherstellen von Dateien</strong> wird angezeigt.  <li value="8"><a name="4021"> </a>Wiederholen Sie die Schritte&nbsp;2 bis&nbsp;7 nach Bedarf, um alle erforderlichen Dateien von der CD zu kopieren.  <li value="9"><a name="4025"> </a>Klicken Sie im Dialogfeld <strong>Wiederherstellen von Dateien</strong> auf&nbsp;<strong>Fertig</strong>, um den Reparaturvorgang fortzusetzen.</ol>
+
+  <a name="4031"> </a>  <h4>Wiederherstellen von verlorenen Dateien</h4>
+
+<p>
+  <a name="4051"> </a>  Falls ScanDisc bei der Wiederherstellung verlorene Dateien findet, werden Sie gefragt, ob die Dateien wiederhergestellt werden sollen. </p>
+
+
+<p>
+  <a name="4053"> </a>  Es wird <em>dringend empfohlen</em>, alle Dateien, die von Ihnen ben&ouml;tigte Daten enthalten, wiederherzustellen. Andernfalls ist sp&auml;ter, nachdem ScanDisc die CD im weiteren Verlauf des Vorgangs repariert hat, u.&nbsp;U. kein Zugriff mehr auf die Dateien m&ouml;glich.</p>
+
+
+<p>
+  <a name="4055"> </a>  So stellen Sie verlorene Dateien wieder her:</p>
+
+<ol type="1">
+  <li value="1"><a name="4059"> </a>Klicken Sie auf <strong>Ja</strong>, wenn ScanDisc Ihnen mitteilt, da&#223; Dateien ohne Dateinamen gefunden wurden. Das Dialogfeld <strong>W&auml;hlen Sie einen Zielort </strong>wird angezeigt.  <li value="2"><a name="4063"> </a>W&auml;hlen Sie aus dem Dropdown-Listenfeld <strong>Ziellaufwerk</strong> den&nbsp;Ablageort, an den Sie die Dateien kopieren m&ouml;chten.    <dl>
+      <dt><a name="4065"> </a>Sie k&ouml;nnen jedes Laufwerk auf Ihrem Computer ausw&auml;hlen mit Ausnahme des CD-Recorders, von dem Sie die Dateien wiederherstellen. Wenn Sie die Dateien auf einen anderen Computer im Netzwerk kopieren m&ouml;chten, m&uuml;ssen Sie dem Laufwerk erst einen Laufwerksbuchstaben zuordnen. Informationen &uuml;ber das Zuordnen von Laufwerksbuchstaben finden Sie in der Dokumentation des Betriebssystems.</dt>
+    </dl>
+  <li value="3"><a name="4069"> </a>W&auml;hlen Sie aus der Liste <strong>Zielordner</strong> den Ordner, in den Sie die Dateien kopieren m&ouml;chten.  <li value="4"><a name="4073"> </a>Klicken Sie auf <strong>Kopieren</strong>. Es wird das Dialogfeld <strong>Dateikopierstatus</strong> eingeblendet, in dem der Fortschritt von ScanDisc angezeigt wird.     <dl>
+      <dt><a name="4077"> </a>ScanDisc kopiert die verlorenen Dateien in das von Ihnen ausgew&auml;hlte Verzeichnis. Die verlorenen Dateien erhalten eindeutige, durchgehend numerierte Dateinamen, beginnend mit&nbsp;<em>sd000001.rec</em>.</dt>
+      <dt><a name="4087"> </a>Verlorene Dateien k&ouml;nnen au&#223;erdem besch&auml;digt sein. Wenn&nbsp;ScanDisc besch&auml;digte verlorene Dateien findet, f&uuml;hrt es sie im Dialogfeld <strong>Besch&auml;digte Dateien</strong> mit ihren eindeutigen Namen (<em>sd000001.rec</em>) auf. ScanDisc kopiert die besch&auml;digten verlorenen Dateien in das ausgew&auml;hlte Verzeichnis, f&uuml;gt jedoch an den Stellen, wo die Daten nicht gelesen werden konnten, Leerzeichen ein. Unter Umst&auml;nden k&ouml;nnen Sie diese Dateien mit der Anwendung &ouml;ffnen, in der Sie sie urspr&uuml;nglich erstellt haben. Ansonsten m&uuml;ssen Sie auf andere Weise vorgehen. Siehe <a href="directcd.htm#4103">Reparieren von CDs</a>.</dt>
+    </dl>
+  <li value="5"><a name="4091"> </a>Klicken Sie auf <strong>Fertig</strong>, um den Reparaturvorgang einzuleiten. Es wird eine Meldung angezeigt, in der Sie auf Informationen zu den verlorenen Dateien zugreifen k&ouml;nnen.  <li value="6"><a name="4097"> </a>Klicken Sie auf <strong>Weiter</strong>, um den ScanDisc-Vorgang fortzusetzen. Siehe <a href="directcd.htm#4103">Reparieren von CDs</a>.</ol>
+
+  <a name="4103"> </a>  <h4>Reparieren von CDs</h4>
+
+<p>
+  <a name="4119"> </a>  Nach dem Wiederherstellen von Dateien von einer mit DirectCD erstellten CD werden Sie von ScanDisc gefragt, ob die CD repariert werden soll, so da&#223; sie wieder verwendbar ist. Wenn Sie auf <strong>Ja</strong> klicken, versucht ScanDisc die CD so zu reparieren, da&#223; sie wieder verwendbar ist. </p>
+
+
+  <a name="4124"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="Hinweis"></td>
+      <td valign="top" align="left"><strong>Hinweis:</strong> Nach der Reparatur einer CD sind die darauf gespeicherten Dateien u.&nbsp;U. nicht mehr zug&auml;nglich. ScanDisc ist nicht in der Lage, alle besch&auml;digten CDs zu reparieren.</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="4126"> </a>  So reparieren Sie eine CD: </p>
+
+<ol type="1">
+  <li value="1"><a name="4130"> </a>Klicken Sie auf <strong>Ja</strong>, wenn ScanDisc fragt, ob Sie die CD reparieren m&ouml;chten. ScanDisc repariert die CD, und das Dialogfeld <strong>ScanDisc-Status</strong> wird angezeigt.    <dl>
+      <dt><a name="4132"> </a>Nach dem Abschlu&#223; der Reparatur pr&uuml;ft ScanDisc ggf. die Integrit&auml;t der Dateien auf der CD.</dt>
+    </dl>
+  <li value="2"><a name="4134"> </a>Klicken Sie auf die Schaltfl&auml;che <strong>Fertig</strong>.</ol>
+
+  <a name="4138"> </a>  <h4>Wiederherstellen von besch&auml;digten Dateien</h4>
+
+<p>
+  <a name="4162"> </a>  Nach der Reparatur der CD pr&uuml;ft ScanDisc die Integrit&auml;t der einzelnen Dateien auf der CD und sucht dabei nach besch&auml;digten Dateien. Wenn ScanDisc besch&auml;digte Dateien findet, werden Sie gefragt, ob diese an einen anderen Speicherort (beispielsweise auf eine Festplatte oder Diskette) kopiert werden sollen.</p>
+
+
+<p>
+  <a name="4164"> </a>  So stellen Sie besch&auml;digte Dateien wieder her:</p>
+
+<ol type="1">
+  <li value="1"><a name="4170"> </a>Klicken Sie auf <strong>Ja</strong>, wenn ScanDisc meldet, da&#223; besch&auml;digte Dateien gefunden wurden. Das Dialogfeld <strong>W&auml;hlen Sie einen Zielort</strong> wird angezeigt.  <li value="2"><a name="4174"> </a>W&auml;hlen Sie aus dem Dropdown-Listenfeld <strong>Ziellaufwerk</strong> den&nbsp;Ablageort, an den Sie die Dateien kopieren m&ouml;chten.    <dl>
+      <dt><a name="4176"> </a>Sie k&ouml;nnen jedes Laufwerk auf Ihrem Computer ausw&auml;hlen mit Ausnahme des CD-Recorders, von dem Sie die Dateien wiederherstellen. Wenn Sie die Dateien auf einen anderen Computer im Netzwerk kopieren m&ouml;chten, m&uuml;ssen Sie dem Laufwerk erst einen Laufwerksbuchstaben zuordnen. Informationen &uuml;ber das Zuordnen von Laufwerksbuchstaben finden Sie in der Dokumentation des Betriebssystems.</dt>
+    </dl>
+  <li value="3"><a name="1060307"> </a>W&auml;hlen Sie aus der Liste <strong>Zielordner</strong> den Ordner, in den Sie die&nbsp;Dateien kopieren m&ouml;chten.    <dl>
+      <dt><a name="1060309"> </a>Wenn Sie einen neuen Ordner anlegen m&ouml;chten, klicken Sie auf <strong>Neuer Ordner, </strong><img src="images/dcd_bas7.jpg" height="25" width="26" alt="">
+ und geben Sie dem Ordner einen Namen.</dt>
+    </dl>
+  <li value="4"><a name="1056772"> </a>Klicken Sie auf <strong>Kopieren</strong>. Daraufhin wird das Dialogfeld <strong>Dateikopierstatus</strong> mit dem Fortschritt von ScanDisc angezeigt.   <li value="5"><a name="1056774"> </a>Klicken Sie auf <strong>Fertig</strong>, um den Reparaturvorgang einzuleiten. Daraufhin wird das Dialogfeld <strong>Besch&auml;digte Dateien</strong> mit den kopierten, besch&auml;digten Dateien angezeigt.  <li value="6"><a name="4197"> </a>Klicken Sie auf <strong>Weiter</strong>, um den ScanDisc-Vorgang fortzusetzen.    <dl>
+      <dt><a name="4201"> </a>Wenn ScanDisc nicht alle Dateien wiederherstellen konnte, wird das Dialogfeld <strong>Nicht wiederherstellbar</strong> mit einer Liste der betreffenden Dateien angezeigt.</dt>
+      <dt><a name="1060518"> </a>Das anschlie&#223;end eingeblendete Dialogfeld <strong>ScanDisc-Status</strong> zeigt an, da&#223; der ScanDisc-Vorgang abgeschlossen ist.</dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="4205"> </a>  </p>
+
+<hr>
+
+<p><a href="index.htm">Zur&uuml;ck zur Inhaltsseite</a></p>
+
+</body>
+</html>

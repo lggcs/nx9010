@@ -1,0 +1,582 @@
+**********************************************************************
+**                                                                  **
+**  What's New in the NAV Virus Definitions Files      WHATSNEW.TXT **
+**                                                                  **
+**  Symantec Security Response                    February 27, 2002 **
+**                                                                  **
+**********************************************************************
+This document contains the following topics:
+
+ * Virus Alerts
+ * New Technologies
+ * Changes Incorporated Into This Update
+ * Enabling Scanning Features
+ * Additional Information
+
+**********************************************************************
+** Virus Alerts                                                     **
+**********************************************************************
+The ten most commonly reported viruses, worldwide:
+
+    1  W95.Hybris.worm
+    2  W95.MTX
+    3  Wscript.KakWorm
+    4  W32.HLLW.Bymer
+    5  W32.Magistr.24876@mm
+    6  W32.Badtrans.13312@mm
+    7  W32.Navidad.16896
+    8  Happy99.Worm
+    9  VBS.LoveLetter
+   10  W32.HLLW.Qaz
+
+**********************************************************************
+** New Technologies                                                 **
+**********************************************************************
+
+DATE         Technologies Added
+----         ------------------
+02/18/99   * Detection and repair of macro viruses in Word and Excel
+             2000 documents.
+
+05/15/99   * Added repair for PowerPoint viruses.
+           * Improved heuristics to detect more WORD 97 related
+             viruses.
+
+06/10/99   * Menu repair technology for WORD macro viruses that change
+             command bar customizations in NORMAL.DOT.
+
+07/12/99   * Added support for scanning of Ichitaro 8/9 documents.
+             (Ichitaro is a Japanese word processing program).
+
+08/19/99   * Added detection and repair for embedded documents inside
+             PowerPoint 97.
+
+11/22/99   * Added detection and repair for Trojans embedded in OLE
+             files, such as Windows scrap files and MS Office
+             documents.
+           * Added detection for viruses which infect Microsoft
+             Project documents (P98M.Corner.A, for example).
+
+02/10/00   * Added support for scanning of UNIX executables.
+           * Added detection for infected Visio documents.
+
+12/18/00   * Added heuristics for for 32-bit Windows viruses.
+           * Added a script scanner which increases our capabilities for 
+             detecting script based threats.
+
+08/02/01   * Engine Update 08/02/01
+           * All products that use the NAVEX 1.5 architecture 
+             (in other words, most major Symantec products released over 
+             the last 3 - 4 years) will receive the new functionality.
+           * This enhanced technology provides improved script scanning 
+             as well as more proactive detection of unknown script-based 
+             threats. 
+
+             
+
+**********************************************************************
+** Changes Incorporated Into This Virus Definitions Update          **
+**********************************************************************
+
+DATE
+----
+
+
+New virus definitions (sorted by Virus Name):
+
+        Virus Name                Infection Type          Date added
+        ----------                --------------          ---------        
+        A97M.Hamdam.A             File infector            02/19/02
+        A97M.Loaded               File infector            02/20/02
+        A97M.Walla                File infector            02/20/02
+        Air.2919.ow               File infector            02/26/02
+        Air.2919.ow (2)           File infector            02/26/02
+        Air.2919.ow (3)           File infector            02/26/02
+        Air.2919.ow (4)           File infector            02/26/02
+        Air.2919.ow (5)           File infector            02/26/02
+        BAT.Tuber.trojan          File infector            02/19/02
+        Backdoor.G_Door.Client    File infector            02/27/02
+        Backdoor.IISCrack.dll     File infector            02/13/02
+        Backdoor.Infector         File infector            02/20/02
+        Backdoor.NetDevil         File infector            02/13/02
+        Backdoor.Subwoofer        File infector            02/20/02
+        Backdoor.Systsec          File infector            02/13/02
+        Bat.Mosquito              File infector            02/25/02
+        Bat.RBM                   File infector            02/25/02
+        Boot/HideMBR              Boot infector            02/26/02
+        Boot/Qwerty               Boot infector            02/25/02
+        BootDr.188                File infector            02/25/02
+        BootDr.188 (2)            File infector            02/25/02
+        BootDr.188 (3)            File infector            02/25/02
+        CeydaDemet                File infector            02/19/02
+        Construction.Kit          File infector            02/19/02
+        GoldBug (Gen) (1)         File infector            02/27/02
+        Goldbug (Gen)             File infector            02/27/02
+        HLL.cmp.8001              File infector            02/26/02
+        HLL.cmp.8001 (2)          File infector            02/26/02
+        HLL.cmp.8001 (3)          File infector            02/26/02
+        HLLW.Allamer              File infector            02/19/02
+        IRC.Godog                 File infector            02/26/02
+        IRC.WMVG                  File infector            02/13/02
+        IRC.Worm.Ceyda            File infector            02/15/02
+        Idol.422                  File infector            02/26/02
+        JS.Menger.Worm            File infector            02/13/02
+        JS.Odyssey.602.dr         File infector            02/13/02
+        JS.Radex.mirc             File infector            02/19/02
+        Kalunu.1331               File infector            02/21/02
+        Linux.Nuxbee.1411         File infector            02/19/02
+        Linux.Obsid.gen           File infector            02/19/02
+        Midnight.199              File infector            02/26/02
+        Mown.Demo                 File infector            02/21/02
+        PE.40                     File infector            02/13/02
+        PHP.Qwax                  File infector            02/19/02
+        PWSteal.Intetest          File infector            02/23/02
+        Perl.Rans                 File infector            02/19/02
+        Poss.2160                 File infector            02/21/02
+        UNIX.DirWorm              File infector            02/23/02
+        UNIX.Intender             File infector            02/23/02
+        UNIX.comp                 File infector            02/19/02
+        VBS.Breetnee@mm           File infector            02/19/02
+        VBS.Cidco                 File infector            02/20/02
+        VBS.Duff                  File infector            02/19/02
+        VBS.Gamefor@mm            File infector            02/21/02
+        VBS.Gascript              File infector            02/19/02
+        VBS.Indra                 File infector            02/20/02
+        VBS.MB.b                  File infector            02/23/02
+        VBS.Mbc                   File infector            02/13/02
+        VBS.Msnb.Worm             File infector            02/19/02
+        VBS.Numgame@mm            File infector            02/15/02
+        VBS.Overdoc               File infector            02/19/02
+        VBS.Xxx                   File infector            02/19/02
+        W32.Alcarys.B@mm          File infector            02/23/02
+        W32.Alcarys@mm            File infector            02/15/02
+        W32.Bezilom.Worm          File infector            02/21/02
+        W32.Butter.4914           File infector            02/19/02
+        W32.Fully.3424            File infector            02/27/02
+        W32.Grifout.Worm          File infector            02/27/02
+        W32.HLLO.6144             File infector            02/15/02
+        W32.HLLO.Rozak            File infector            02/19/02
+        W32.HLLP.Sharpei@mm       File infector            02/27/02
+        W32.Kiltro.Worm           File infector            02/19/02
+        W32.Lorie@mm              File infector            02/19/02
+        W32.Maldal.I@mm           File infector            02/21/02
+        W32.Pixo                  File infector            02/13/02
+        W32.Servese               File infector            02/15/02
+        W32.TaiChi                File infector            02/26/02
+        W32.Taripox@mm            File infector            02/20/02
+        W32.Valcard               File infector            02/15/02
+        W32.Wargam.Worm           File infector            02/25/02
+        W32.Yaha@mm               File infector            02/15/02
+        W32.Yarner.A@mm           File infector            02/19/02
+        W32.Yarner.B@mm           File infector            02/19/02
+        W32.Yarner.gen            File infector            02/20/02
+        W97M.Hill.C               File infector            02/26/02
+        W97M.MVCKA.kit            File infector            02/25/02
+        W97M.Nitro                File infector            02/19/02
+        W97M.Papercut             File infector            02/26/02
+        W97M.Venom                File infector            02/13/02
+        W97M.Vibisi               File infector            02/13/02
+        WM.Ice,intd               File infector            02/21/02
+        WM.Twno.BB.gen            File infector            02/13/02
+        Wtfm.300                  File infector            02/23/02
+        X97M.Greedy               File infector            02/21/02
+        X97M.Mspell               File infector            02/20/02
+        X97M.Papercut             File infector            02/26/02
+        X97M.Xchg                 File infector            02/21/02
+        XM.Momac.A                File infector            02/13/02
+        Xexe.271                  File infector            02/26/02
+        Yerk.375                  File infector            02/19/02
+
+New virus definitions (sorted by Date added):
+        
+        Virus Name                Infection Type          Date added
+        ----------                --------------          ----------
+        Backdoor.G_Door.Client    File infector            02/27/02
+        GoldBug (Gen) (1)         File infector            02/27/02
+        Goldbug (Gen)             File infector            02/27/02
+        W32.Fully.3424            File infector            02/27/02
+        W32.Grifout.Worm          File infector            02/27/02
+        W32.HLLP.Sharpei@mm       File infector            02/27/02
+        Air.2919.ow               File infector            02/26/02
+        Air.2919.ow (2)           File infector            02/26/02
+        Air.2919.ow (3)           File infector            02/26/02
+        Air.2919.ow (4)           File infector            02/26/02
+        Air.2919.ow (5)           File infector            02/26/02
+        Boot/HideMBR              Boot infector            02/26/02
+        HLL.cmp.8001              File infector            02/26/02
+        HLL.cmp.8001 (2)          File infector            02/26/02
+        HLL.cmp.8001 (3)          File infector            02/26/02
+        IRC.Godog                 File infector            02/26/02
+        Idol.422                  File infector            02/26/02
+        Midnight.199              File infector            02/26/02
+        W32.TaiChi                File infector            02/26/02
+        W97M.Hill.C               File infector            02/26/02
+        W97M.Papercut             File infector            02/26/02
+        X97M.Papercut             File infector            02/26/02
+        Xexe.271                  File infector            02/26/02
+        Bat.Mosquito              File infector            02/25/02
+        Bat.RBM                   File infector            02/25/02
+        Boot/Qwerty               Boot infector            02/25/02
+        BootDr.188                File infector            02/25/02
+        BootDr.188 (2)            File infector            02/25/02
+        BootDr.188 (3)            File infector            02/25/02
+        W32.Wargam.Worm           File infector            02/25/02
+        W97M.MVCKA.kit            File infector            02/25/02
+        PWSteal.Intetest          File infector            02/23/02
+        UNIX.DirWorm              File infector            02/23/02
+        UNIX.Intender             File infector            02/23/02
+        VBS.MB.b                  File infector            02/23/02
+        W32.Alcarys.B@mm          File infector            02/23/02
+        Wtfm.300                  File infector            02/23/02
+        Kalunu.1331               File infector            02/21/02
+        Mown.Demo                 File infector            02/21/02
+        Poss.2160                 File infector            02/21/02
+        VBS.Gamefor@mm            File infector            02/21/02
+        W32.Bezilom.Worm          File infector            02/21/02
+        W32.Maldal.I@mm           File infector            02/21/02
+        WM.Ice,intd               File infector            02/21/02
+        X97M.Greedy               File infector            02/21/02
+        X97M.Xchg                 File infector            02/21/02
+        A97M.Loaded               File infector            02/20/02
+        A97M.Walla                File infector            02/20/02
+        Backdoor.Infector         File infector            02/20/02
+        Backdoor.Subwoofer        File infector            02/20/02
+        VBS.Cidco                 File infector            02/20/02
+        VBS.Indra                 File infector            02/20/02
+        W32.Taripox@mm            File infector            02/20/02
+        W32.Yarner.gen            File infector            02/20/02
+        X97M.Mspell               File infector            02/20/02
+        A97M.Hamdam.A             File infector            02/19/02
+        BAT.Tuber.trojan          File infector            02/19/02
+        CeydaDemet                File infector            02/19/02
+        Construction.Kit          File infector            02/19/02
+        HLLW.Allamer              File infector            02/19/02
+        JS.Radex.mirc             File infector            02/19/02
+        Linux.Nuxbee.1411         File infector            02/19/02
+        Linux.Obsid.gen           File infector            02/19/02
+        PHP.Qwax                  File infector            02/19/02
+        Perl.Rans                 File infector            02/19/02
+        UNIX.comp                 File infector            02/19/02
+        VBS.Breetnee@mm           File infector            02/19/02
+        VBS.Duff                  File infector            02/19/02
+        VBS.Gascript              File infector            02/19/02
+        VBS.Msnb.Worm             File infector            02/19/02
+        VBS.Overdoc               File infector            02/19/02
+        VBS.Xxx                   File infector            02/19/02
+        W32.Butter.4914           File infector            02/19/02
+        W32.HLLO.Rozak            File infector            02/19/02
+        W32.Kiltro.Worm           File infector            02/19/02
+        W32.Lorie@mm              File infector            02/19/02
+        W32.Yarner.A@mm           File infector            02/19/02
+        W32.Yarner.B@mm           File infector            02/19/02
+        W97M.Nitro                File infector            02/19/02
+        Yerk.375                  File infector            02/19/02
+        IRC.Worm.Ceyda            File infector            02/15/02
+        VBS.Numgame@mm            File infector            02/15/02
+        W32.Alcarys@mm            File infector            02/15/02
+        W32.HLLO.6144             File infector            02/15/02
+        W32.Servese               File infector            02/15/02
+        W32.Valcard               File infector            02/15/02
+        W32.Yaha@mm               File infector            02/15/02
+        Backdoor.IISCrack.dll     File infector            02/13/02
+        Backdoor.NetDevil         File infector            02/13/02
+        Backdoor.Systsec          File infector            02/13/02
+        IRC.WMVG                  File infector            02/13/02
+        JS.Menger.Worm            File infector            02/13/02
+        JS.Odyssey.602.dr         File infector            02/13/02
+        PE.40                     File infector            02/13/02
+        VBS.Mbc                   File infector            02/13/02
+        W32.Pixo                  File infector            02/13/02
+        W97M.Venom                File infector            02/13/02
+        W97M.Vibisi               File infector            02/13/02
+        WM.Twno.BB.gen            File infector            02/13/02
+        XM.Momac.A                File infector            02/13/02
+        
+Name Changes (sorted by Old Virus Name):
+
+        Old Virus Name            New Virus Name          Date changed
+        --------------            --------------          ------------
+        Backdoor.Infector      to Backdoor.Surgeon         02/21/02
+        Bin.Auto.ARP           to  BW.1035                 02/13/02
+        Bin.Auto.ASP           to Crepuscular.325          02/15/02
+        Bin.Auto.ASU           to Dreg.921                 02/15/02
+        Bin.Auto.ASW           to FAT.2510.B               02/15/02
+        Bin.Auto.ASX           to Fitria.779               02/15/02
+        Bin.Auto.ASZ           to F4ff.2089                02/15/02
+        Bin.Auto.ATA           to Chosun.2576              02/15/02
+        Bin.Auto.ATD           to Leealu.360               02/15/02
+        Bin.Auto.ATE           to Febtwo.761               02/15/02
+        Bin.Auto.ATF           to Grob.1970                02/15/02
+        Bin.Auto.ATG           to Gula.575                 02/15/02
+        Bin.Auto.ATH           to Fitria.825               02/15/02
+        Bin.Auto.ATI           to Int62.398                02/15/02
+        Bin.Auto.ATJ           to Khizhnjak.542            02/15/02
+        Bin.Auto.ATK           to Kondrat.666              02/15/02
+        Bin.Auto.ATL           to Letran.723               02/15/02
+        Bin.Auto.ATM           to Kufu.257                 02/15/02
+        Bin.Auto.ATN           to Khizhnjak.797            02/15/02
+        Bin.Auto.ATO           to Anad.725.B               02/15/02
+        Bin.Auto.ATP           to Backsu.1773              02/15/02
+        Bin.Auto.ATQ           to Backsu.1776              02/15/02
+        Bin.Auto.ATR           to Bcurke.928               02/15/02
+        Bin.Auto.AUT           to SillyC.156               02/20/02
+        Bin.Auto.AUU           to Elben.100                02/20/02
+        Bin.Auto.AUV           to Elben.107                02/21/02
+        Bin.Auto.AUW           to Nambul.2297              02/21/02
+        Bin.Auto.AUX           to PFS.5846                 02/21/02
+        Bin.Auto.AUY           to SillyC.312.A             02/21/02
+        Bin.Auto.AUZ           to Ebo.2398                 02/21/02
+        Bin.Auto.AVA           to Excombat.3093            02/21/02
+        Bin.Auto.AVB           to Settlers.1106.A          02/21/02
+        Bin.Auto.AVC           to SillyC.240.D             02/21/02
+        Bin.Auto.AVE           to Pixel.Hydra.343.E        02/21/02
+        Bin.Auto.AVF           to Moskau.838               02/21/02
+        Bin.Auto.AVG           to SillyC.193.B             02/21/02
+        Bin.Auto.AVH           to Trigger.776              02/21/02
+        Bin.Auto.AVI           to Trivial.161.B            02/21/02
+        Bin.Auto.AVJ           to Scull.1035               02/21/02
+        Bin.Auto.AVK           to Elben.103                02/21/02
+        Bin.Auto.AVL           to Gobleen.413.B            02/21/02
+        Bin.Auto.AVM           to  Vnu.530                 02/21/02
+        Bin.Auto.AVN           to Birgit.360               02/21/02
+        Bin.Auto.AVO           to  RPG.158                 02/21/02
+        Bin.Auto.AVP           to VV3.1693                 02/21/02
+        Bin.Auto.AVQ           to Paraguay.851             02/21/02
+        Bin.Auto.AVR           to SillyC.142.B             02/21/02
+        CeydaDemet             to IRC.Worm.Ceyda(2)        02/20/02
+        W32.TaiChi             to W2K.Lamchi               02/27/02
+        WM.Ice,intd            to WM.Ice.intd              02/23/02
+
+Name Changes (sorted by Date changed):
+
+        Old Virus Name            New Virus Name          Date changed
+        --------------            --------------          ------------
+        W32.TaiChi             to W2K.Lamchi               02/27/02
+        WM.Ice,intd            to WM.Ice.intd              02/23/02
+        Backdoor.Infector      to Backdoor.Surgeon         02/21/02
+        Bin.Auto.AUV           to Elben.107                02/21/02
+        Bin.Auto.AUW           to Nambul.2297              02/21/02
+        Bin.Auto.AUX           to PFS.5846                 02/21/02
+        Bin.Auto.AUY           to SillyC.312.A             02/21/02
+        Bin.Auto.AUZ           to Ebo.2398                 02/21/02
+        Bin.Auto.AVA           to Excombat.3093            02/21/02
+        Bin.Auto.AVB           to Settlers.1106.A          02/21/02
+        Bin.Auto.AVC           to SillyC.240.D             02/21/02
+        Bin.Auto.AVE           to Pixel.Hydra.343.E        02/21/02
+        Bin.Auto.AVF           to Moskau.838               02/21/02
+        Bin.Auto.AVG           to SillyC.193.B             02/21/02
+        Bin.Auto.AVH           to Trigger.776              02/21/02
+        Bin.Auto.AVI           to Trivial.161.B            02/21/02
+        Bin.Auto.AVJ           to Scull.1035               02/21/02
+        Bin.Auto.AVK           to Elben.103                02/21/02
+        Bin.Auto.AVL           to Gobleen.413.B            02/21/02
+        Bin.Auto.AVM           to  Vnu.530                 02/21/02
+        Bin.Auto.AVN           to Birgit.360               02/21/02
+        Bin.Auto.AVO           to  RPG.158                 02/21/02
+        Bin.Auto.AVP           to VV3.1693                 02/21/02
+        Bin.Auto.AVQ           to Paraguay.851             02/21/02
+        Bin.Auto.AVR           to SillyC.142.B             02/21/02
+        Bin.Auto.AUT           to SillyC.156               02/20/02
+        Bin.Auto.AUU           to Elben.100                02/20/02
+        CeydaDemet             to IRC.Worm.Ceyda(2)        02/20/02
+        Bin.Auto.ASP           to Crepuscular.325          02/15/02
+        Bin.Auto.ASU           to Dreg.921                 02/15/02
+        Bin.Auto.ASW           to FAT.2510.B               02/15/02
+        Bin.Auto.ASX           to Fitria.779               02/15/02
+        Bin.Auto.ASZ           to F4ff.2089                02/15/02
+        Bin.Auto.ATA           to Chosun.2576              02/15/02
+        Bin.Auto.ATD           to Leealu.360               02/15/02
+        Bin.Auto.ATE           to Febtwo.761               02/15/02
+        Bin.Auto.ATF           to Grob.1970                02/15/02
+        Bin.Auto.ATG           to Gula.575                 02/15/02
+        Bin.Auto.ATH           to Fitria.825               02/15/02
+        Bin.Auto.ATI           to Int62.398                02/15/02
+        Bin.Auto.ATJ           to Khizhnjak.542            02/15/02
+        Bin.Auto.ATK           to Kondrat.666              02/15/02
+        Bin.Auto.ATL           to Letran.723               02/15/02
+        Bin.Auto.ATM           to Kufu.257                 02/15/02
+        Bin.Auto.ATN           to Khizhnjak.797            02/15/02
+        Bin.Auto.ATO           to Anad.725.B               02/15/02
+        Bin.Auto.ATP           to Backsu.1773              02/15/02
+        Bin.Auto.ATQ           to Backsu.1776              02/15/02
+        Bin.Auto.ATR           to Bcurke.928               02/15/02
+        Bin.Auto.ARP           to  BW.1035                 02/13/02
+
+Deletions (sorted by Virus Name):
+
+        Virus Name                Infection Type          Date removed
+        ----------                --------------          ------------	
+        Bin.Auto.AVD              File infector            02/08/02
+        Boot Dropper              Boot infector            01/22/02
+        Ghostmail.Spammer         File infector            12/03/01
+        Gold Bug (1)              File and Boot infector   12/12/01
+        HLLO.Picked.4505          File infector            11/20/01
+        ICQ.Junta.Trojan          File infector            11/20/01
+        JS.Zacker.A               File infector            12/20/01
+        Logon.scr                 File infector            12/10/01
+        Pojer                     File infector            12/13/01
+        Ruw (2)                   File infector            12/10/01
+        StarShip (4)              File and Boot infector   01/11/02           
+        VBS.Zacker.A              File infector            12/20/01
+        Vacsina.Mut.1744 (1)      File infector            01/22/02
+        W32.DlDer.Trojan          File infector            01/04/02
+        W32.Swag@mm               File infector            01/30/02
+        W97M.Galero.A             File infector            11/20/01
+        W97M.Marker.NW            File infector            11/20/01
+        Worm.Automat.AGJ          File infector            12/24/01
+        Wyx.boot                  File infector            12/21/01
+        X97M.Laroux.SI            File infector            02/08/02
+
+Deletions (sorted by Date removed):
+
+        Virus Name                Infection Type          Date removed
+        ----------                --------------          ------------
+        Bin.Auto.AVD              File infector            02/08/02
+        X97M.Laroux.SI            File infector            02/08/02
+        W32.Swag@mm               File infector            01/30/02
+        Boot Dropper              Boot infector            01/22/02
+        Vacsina.Mut.1744 (1)      File infector            01/22/02
+        StarShip (4)              File and Boot infector   01/11/02           
+        W32.DlDer.Trojan          File infector            01/04/02
+        Worm.Automat.AGJ          File infector            12/24/01
+        Wyx.boot                  File infector            12/21/01
+        JS.Zacker.A               File infector            12/20/01
+        VBS.Zacker.A              File infector            12/20/01
+        Pojer                     File infector            12/13/01
+        Gold Bug (1)              File and Boot infector   12/12/01
+        Logon.scr                 File infector            12/10/01
+        Ruw (2)                   File infector            12/10/01
+        Ghostmail.Spammer         File infector            12/03/01
+        HLLO.Picked.4505          File infector            11/20/01
+        ICQ.Junta.Trojan          File infector            11/20/01
+        W97M.Galero.A             File infector            11/20/01
+        W97M.Marker.NW            File infector            11/20/01
+
+
+**********************************************************************
+**  Enabling Scanning Features                                      **
+**********************************************************************
+
+Several scanning features can be enabled through the use of an INF 
+configuration file.  For NAV for Windows 95/NT version 4.x and later, 
+or NAV for OS/2, this configuration file should be called NAVEX15.INF
+and should be placed in the directory where NAV is installed (i.e.,
+C:\Program Files\Norton AntiVirus).  For NAV for Netware version 4.x,
+the file should be called NAVEX15.INF and should be placed in the 
+directory where NAV 4.x is installed (i.e., sys:system\navnlm). For
+NAV for Windows 95/NT version 2.0, NAV 4.x for Windows 3.1/DOS,
+NAVIEG 1.x, or NAVFW 1.x, the file should be named NAVEX.INF and
+should be placed in the directory where NAV is installed (i.e., C:\NAV).
+If this configuration file does not exist, create one in the appropriate
+directory if you want to change the default settings.
+
+To enable a scanning feature for a particular component, one or more 
+entries need to be added to the configuration file under the correct
+section.  For each platform there is a corresponding section that is used 
+in the INF file.  Below is a table of section names and platforms.
+
+Section Name    Platform
+------------    --------
+NAVW32          Windows 95/98/NT
+NAVAP           Windows 95/98/NT Auto-Protect
+NAVDX           DOS
+NAVNLM          Netware
+NAVWIN          Windows 3.1
+NAVOS2          OS/2
+NAVAIX          AIX
+NAVSOL          Solaris
+
+Entries are case insensitive.  Below is a description of possible 
+entries.
+
+1. Files can be excluded from scans by the NAVEX engine.  To exclude a
+specific file from the NAVEX engine scan, add an entry with the full
+path and file name.  This is case insensitive.  No wildcards are allowed.
+To exclude multiple files, add a separate entry for each file.  To exclude
+a file, add an entry like the one below where <PATH> is the full path
+and file name.
+        ExcludeFile = <PATH>
+
+2. Files within a directory can be excluded from scans by the NAVEX engine.
+To exclude all files within a directory, add an entry with the full 
+directory path.  This is case insensitive.  No wildcards are allowed.  This
+does not exclude files located in subdirectories of the specified 
+directory.  To exclude multiple directories, add a separate entry for each
+directory. To exclude a directory, add an entry like the one below where
+<DIRECTORY> is the full path.
+        ExcludeDirectory = <DIRECTORY>
+
+The following example of an INF configuration file excludes two files, 
+NOSCAN.EXE and BIGFILE.DOC, from NAVEX scans for the Windows 95/98/NT 
+scanner.  It excludes the D:\PRIVATE directory from Windows 95/98/NT 
+Auto-Protect.
+
+[NAVW32]
+ExcludeFile = C:\PROGRAM FILES\NOSCAN.EXE
+ExcludeFile = C:\TEMP\BIGFILE.DOC
+
+[NAVAP]
+ExcludeDirectory = D:\PRIVATE
+
+**********************************************************************
+**    Additional Information                                        **
+**********************************************************************
+
+Additional information regarding this virus definitions update can be
+found in UPDATE.TXT and TECHNOTE.TXT.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,15 @@
+Version: Release V1.6.8
+Date:	01/30/2003
+
+Kertakosketus on sovellus joka mahdollistaa erikoispainikkeiden 
+käytön kannettavallasi.
+
+Nämä painikkeet ovat käyttäjän ohjelmoitavissa sovelluksen käynistämiseksi, 
+tiedoston avaamiseksi tai nettisivun avaamiseksi. Jokaisen painikkeen 
+toimintoa voidaan konfiguroida.
+
+Kertakosketus on esiasennettuna kannettavallasi.
+
+Asentaaksesi Kertakosketuksen uudelleen, suorita ohjelma 
+c:\HP\Programs\Onetouch\setup.exe.
+

@@ -1,0 +1,206 @@
+[CVA File Information]
+CVA Version=2
+CVASyntaxVersion=1.6A4
+
+[Software Title]
+US=Adobe Acrobat Reader 5.1
+FR=Adobe Acrobat Reader 5.1
+GR=Adobe Acrobat Reader 5.1
+NL=Adobe Acrobat Reader 5.1
+SP=Adobe Acrobat Reader 5.1
+JP=Adobe Acrobat Reader 5.1
+IT=Adobe Acrobat Reader 5.1
+BR=
+PT=Adobe Acrobat Reader 5.1
+DK=Adobe Acrobat Reader 5.1
+FI=Adobe Acrobat Reader 5.1
+SE=Adobe Acrobat Reader 5.1
+NO=Adobe Acrobat Reader 5.1
+CS=
+HU=
+PL=
+RU=
+KR=Adobe Acrobat Reader 5.1
+CH=Adobe Acrobat Reader 5.1
+TW=Adobe Acrobat Reader 5.1
+AR=
+IL=
+TR=
+GK=
+SK=
+SL=
+TZ=
+TH=
+
+[US.Software Description]
+Adobe Acrobat Reader 5.1
+
+[FR.Software Description]
+Adobe Acrobat Reader 5.1
+
+[GR.Software Description]
+Adobe Acrobat Reader 5.1
+
+[NL.Software Description]
+Adobe Acrobat Reader 5.1
+
+[SP.Software Description]
+Adobe Acrobat Reader 5.1
+
+[JP.Software Description]
+Adobe Acrobat Reader 5.1
+
+[IT.Software Description]
+Adobe Acrobat Reader 5.1
+
+[BR.Software Description]
+
+
+[PT.Software Description]
+Adobe Acrobat Reader 5.1
+
+[DK.Software Description]
+Adobe Acrobat Reader 5.1
+
+[FI.Software Description]
+Adobe Acrobat Reader 5.1
+
+[SE.Software Description]
+Adobe Acrobat Reader 5.1
+
+[NO.Software Description]
+Adobe Acrobat Reader 5.1
+
+[CS.Software Description]
+
+
+[HU.Software Description]
+
+
+[PL.Software Description]
+
+
+[RU.Software Description]
+
+
+[KR.Software Description]
+Adobe Acrobat Reader 5.1
+
+[CH.Software Description]
+Adobe Acrobat Reader 5.1
+
+[TW.Software Description]
+Adobe Acrobat Reader 5.1
+
+[AR.Software Description]
+
+
+[IL.Software Description]
+
+
+[TR.Software Description]
+
+
+[GK.Software Description]
+
+
+[SK.Software Description]
+
+
+[SL.Software Description]
+
+
+[TZ.Software Description]
+
+
+[TH.Software Description]
+
+
+
+[General]
+PN=303700-B2G
+Type=Application
+Category=Applications - Preinstall
+TargetPartition=Primary
+PACKAGETYPE=PreinstallFull
+Version=5.10
+Revision=A
+Pass=2
+MaxEncryptionLevel=     
+RequiresAdminPriviledges=0
+SystemMustBeRebooted=0
+InstallableUpdate=0
+VendorVersion=5.1.0.216
+DistributionMethod=Pre Install
+
+[Softpaq]
+SoftpaqNumber=
+SupersededSoftpaqNumber=
+
+[DetailFileInformation]
+AcroRd32.exe=<programfilesdir>\adobe\acrobat 5.0\reader, 0x0005,0x0001,0x0000,0x00D8
+[System Information]
+SysID1=0x00KA
+SysName1=Torando 2.1
+SysID2=0x00KE
+SysName2=Tornado 4.6
+SysID3=0x850h
+SysName3=Torando 5.5
+SysID4=0x07D8
+SysName4=Compaq EVO N800
+SysID5=0x07D8
+SysName5=Compaq Presario 2800
+SysID6=0x07F8
+SysName6=Compaq EVO N1000
+SysID7=0x07F8
+SysName7=Compaq Presario 1500
+SysID8=0x07D4
+SysName8=Compaq EVO N1005
+SysID9=0x07D4
+SysName9=Compaq Presario 900
+[SupportedLanguages]
+Languages=CH,CS,DK,FI,FR,GK,GR,HU,IT,JP,KR,NL,NO,PL,PT,SE,SP,TW,US
+Countries=
+Default_UI=US_UI
+
+[Operating Systems]
+WIN9X=OEM
+WINME=OEM
+WIN2K=OEM
+WINXP32C=OEM
+WINXP32P=OEM
+
+[US.Enhancements]
+Enh1=Adobe Acrobat Reader 5.1
+
+[Install Execution]
+Install=Setup.exe
+SilentInstall=Setup.exe 
+ARCDInstall=
+
+[End-user installation instructions]
+
+
+[Silent installation instructions]
+
+
+[Devices]
+
+[Software Dependencies]
+
+[Private]
+Private_SSMCompliant=0
+Private_ReleaseType=Routine Release
+Private_ProductType=
+
+[Private_Fixes]
+
+
+[Private_SoftpaqInstall]
+
+
+[CVAToolDocumentStamp]
+Copyright (c) 2002 Hewlett-Packard Company. All Rights Reserved.
+Compaq and the Compaq logo are trademarks of the Hewlett-Packard Company in the U.S. and other countries.
+All other product names mentioned herein may be trademarks of their respective companies. 
+

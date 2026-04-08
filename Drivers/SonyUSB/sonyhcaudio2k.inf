@@ -1,0 +1,110 @@
+;--------------------------------------------------------------------------------------------------
+;
+;       sonyhcaudio2k.inf
+;       Copyright 2001,2002 Sony Corp.
+;
+;--------------------------------------------------------------------------------------------------
+[Version]
+;LayoutFile      =Layout.inf, Layout1.inf, Layout2.inf
+Signature       ="$CHICAGO$"
+Class           =MEDIA
+ClassGUID       ={4d36e96c-e325-11ce-bfc1-08002be10318}
+Provider        =%DriverProvider%
+DriverVer       =09/13/2002,1.0.0.54
+CatalogFile.nt  =sonyhc.cat
+
+[ControlFlags]
+; All PnP devices should be excluded from manual AddDevice Applet list
+ExcludeFromSelect=*
+
+[Manufacturer]
+%TheMfg%=Models
+
+[SourceDisksNames.x86]
+[SourceDisksFiles.x86]
+
+[DestinationDirs]
+;SONYHC_A.CopyFiles     = 10,system32\drivers ; %SystemRoot%\system32\drivers
+
+
+[Models]
+; DisplayName                              Section    DeviceID
+;---------------------------------------   ---------  -------------------------
+%USB\VID_054C&PID_0045&MI_01.DeviceDesc% = SONYHC_A,  USB\VID_054C&PID_0045&MI_01
+
+
+
+;------------------------------------------------------------------------------
+;
+;	INF DDInstall Section
+;
+;------------------------------------------------------------------------------
+[SONYHC_A.NT]
+;Include=ks.inf, wdmaudio.inf, wdma_usb.inf
+;Needs=KS.Registration, WDMAUDIO.Registration, USBAudio
+Include=wdma_usb.inf
+Needs=USBAudio
+AddReg=SONYHC_A.AddReg.NT
+
+;------------------------------------------------------------------------------
+;
+;       INF AddReg Directive
+;
+;------------------------------------------------------------------------------
+[SONYHC_A.AddReg.NT]
+HKR,,SetupPreferredAudioDevices,3,00,00,00,00
+
+;------------------------------------------------------------------------------
+;
+;	INF DDInstall.Interfaces Section
+;
+;------------------------------------------------------------------------------
+[SONYHC_A.NT.Interfaces]
+AddInterface=%KSCATEGORY_AUDIO%,"GLOBAL",SONYHC_A.Interface,
+AddInterface=%KSCATEGORY_RENDER%,"GLOBAL",SONYHC_A.Interface,
+AddInterface=%KSCATEGORY_CAPTURE%,"GLOBAL",SONYHC_A.Interface,
+
+[SONYHC_A.Interface]
+AddReg=SONYHC_A.Interface.AddReg
+
+[SONYHC_A.Interface.AddReg]
+HKR,,FriendlyName,,%AudioDriverName%
+HKR,,CurveType,1,01,00,00,00
+HKR,,CLSID,,%Proxy.CLSID%
+
+
+;------------------------------------------------------------------------------
+;
+;	INF AddService Directive
+;
+;------------------------------------------------------------------------------
+[SONYHC_A.NT.Services]
+Include=wdma_usb.inf
+Needs=USBAudio.NT.Services
+
+
+[Strings]
+
+;------------------------------------------------------------------------------
+;
+; Non-Localizable
+;
+;------------------------------------------------------------------------------
+Proxy.CLSID             ="{17CCA71B-ECD7-11D0-B908-00A0C9223196}"
+KSCATEGORY_AUDIO        ="{6994ad04-93ef-11d0-a3cc-00a0c9223196}"
+KSCATEGORY_RENDER       ="{65E8773E-8F56-11D0-A3B9-00A0C9223196}"
+KSCATEGORY_CAPTURE      ="{65E8773D-8F56-11D0-A3B9-00A0C9223196}"
+
+
+;------------------------------------------------------------------------------
+;
+; Localizable
+;
+;------------------------------------------------------------------------------
+DriverProvider  ="SONY PVC"
+DriverName      ="Sony Digital Imaging"
+TheMfg          ="SONY PVC"
+
+AudioDriverName ="Sony Digital Imaging Audio"
+
+USB\VID_054C&PID_0045&MI_01.DeviceDesc="Sony Digital Imaging Audio"

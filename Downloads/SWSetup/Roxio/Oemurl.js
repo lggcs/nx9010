@@ -1,0 +1,1 @@
+document.write('<a href="http://www.roxio.com/compaq/qd9ci8f.jhtml"');

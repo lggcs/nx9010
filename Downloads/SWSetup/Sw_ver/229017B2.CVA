@@ -1,0 +1,192 @@
+[CVA File Information]
+CVA Version=5
+CVASyntaxVersion=1.6A4
+
+[Software Title]
+US=Application Installer
+FR=
+GR=
+NL=
+SP=
+JP=
+IT=
+BR=
+PT=
+DK=
+FI=
+SE=
+NO=
+CS=
+HU=
+PL=
+RU=
+KR=
+CH=
+TW=
+AR=
+IL=
+TR=
+GK=
+SK=
+SL=
+TZ=
+TH=
+
+[US.Software Description]
+This packages pre-loaded application software into one central location for installation using a common engine.
+
+[FR.Software Description]
+Permet de rassembler les logiciels préchargés à un emplacement central pour les installer à l'aide d'un moteur commun.
+
+[GR.Software Description]
+Stellt bereits geladene Anwendungssoftware zur Installation mithilfe einer gemeinsamen Engine an einem zentralen Speicherort bereit.
+
+[NL.Software Description]
+Hiermee wordt vooraf geladen applicatiesoftware op één centrale locatie verzameld voor installatie met een gemeenschappelijke engine.
+
+[SP.Software Description]
+Compacta aplicaciones precargadas en una localización central para instalación usando un programa de tratamiento de datos común.
+
+[JP.Software Description]
+‚±‚ê‚ÍAƒvƒŠƒ[ƒh‚³‚ê‚Ä‚¢‚éƒAƒvƒŠƒP[ƒVƒ‡ƒ“ ƒ\ƒtƒgƒEƒFƒA‚ğA‹¤’Ê‚ÌƒGƒ“ƒWƒ“‚ğg—p‚µ‚ÄƒCƒ“ƒXƒg[ƒ‹‚·‚é‚½‚ß‚É1‰ÓŠ‚É”z’u‚·‚é‚à‚Ì‚Å‚·B
+
+[IT.Software Description]
+Archivia il software applicativo precaricato in un percorso centrale per eseguire installazioni mediante una procedura comune.
+
+[BR.Software Description]
+Compacta aplicativos de software pré-carregados em um local central para a instalação usando um mecanismo comum.
+
+[PT.Software Description]
+Estes pacotes efectuam o carregamento prévio da aplicação em um local central para que seja possível efectuar a instalação com um mecanismo comum.
+
+[DK.Software Description]
+Denne pakker forudindlæst applikationssoftware til en central placering for installation med en almindelig maksine.
+
+[FI.Software Description]
+Tämä pakkaa valmiiksi ladatut ohjelmat yhteen keskeiseen paikkaan, josta ne voidaan asentaa yleisellä asennusohjelmalla.
+
+[SE.Software Description]
+Detta paket läser in programvara till en central plats för senare installation med en gemensam motor.
+
+[NO.Software Description]
+Dette pakker forhåndslastede programmer på ett sentralt sted slik at de kan installeres med en felles motor.
+
+[CS.Software Description]
+Tento pøíkaz sbalí software pøedem nainstalovanıch aplikací na jedno centrální umístìní pro instalaci pomocí spoleèného nástroje.
+
+[HU.Software Description]
+E szoftvercsomag alkalmazásszoftvereket töltött be egy központi helyre, ahonnan azok közös keretprogram segítségével telepíthetõk.
+
+[PL.Software Description]
+Pakuje fabrycznie za³adowane oprogramowanie do jednej centralnej lokalizacji w celu instalacji za pomoc¹ zwyk³ego mechanizmu.
+
+[RU.Software Description]
+Ğàçìåùåíèå ïğåäâàğèòåëüíî çàãğóæåííûõ ôàéëîâ ïğèëîæåíèé â åäèíîì öåíòğàëèçîâàííîì êàòàëîãå äëÿ óñòàíîâêè ñ ïîìîùüş îáùåé ïğîöåäóğû.
+
+[KR.Software Description]
+°ø¿ë ¿£ÁøÀ» »ç¿ëÇÏ¿© ¼³Ä¡ÇÒ ¼ö ÀÖµµ·Ï »çÀü ·ÎµåµÈ ÀÀ¿ë ÇÁ·Î±×·¥ ¼ÒÇÁÆ®¿ş¾î¸¦ ÇÑ À§Ä¡·Î º¸³» Áİ´Ï´Ù.
+
+[CH.Software Description]
+½«Ô¤×°µÄÓ¦ÓÃ³ÌĞòÈí¼ş´ò°üµ½Ò»¸öÖĞĞÄÎ»ÖÃ£¬ÒÔ±ãÊ¹ÓÃÍ¨ÓÃµÄÒıÇæ°²×°¡£
+
+[TW.Software Description]
+³o®M³nÅé¹w¥ı¸ü¤J¤F¨Ï¥Î¤@¯ë¤ŞÀº°õ¦æ¦w¸Ëµ{¦¡ªºÀ³¥Î³nÅé¨ì¤¤¤ß¦aÂI¡C
+
+[AR.Software Description]
+íÍÒã åĞÇ ÈÑÇãÌ ÇáÊØÈíŞÇÊ ÇáãÍãáÉ ãÓÈŞÇğ İí ãæŞÚ ãÑßÒí æÇÍÏ ãä ÃÌá ÇáÊËÈíÊ ÈÇÓÊÎÏÇã ãÔÛøá ÚÇã.
+
+[IL.Software Description]
+àøéæú úåëğåú îåú÷ğåú îøàù áîé÷åí àçã ìöåøê äú÷ğä áàîöòåú îğåò îùåúó.
+
+[TR.Software Description]
+Bu, kurulumun ortak bir motor kullanılarak yapılabilmesi için önceden yüklenmiş uygulama yazılımını tek bir merkezi konumda paketler.
+
+[GK.Software Description]
+Óõãêåíôñşíåé ôï ğñïöïñôùìİíï ëïãéóìéêü åöáñìïãŞò óå ìéá êåíôñéêŞ èİóç ãéá åãêáôÜóôáóç ìå ÷ñŞóç åíüò êïéíïı ìç÷áíéóìïı.
+
+[SK.Software Description]
+Tieto balíky predbene zaviedli softvér do jedného centrálneho miesta pre potreby inštalácie pomocou spoloèného inštalaèného mechanizmu.
+
+[SL.Software Description]
+Omogoèa shranjevanje vnaprej naloene aplikacijske programske opreme na enem osrednjem mestu za namestitev s skupnim mehanizmom.
+
+[TZ.Software Description]
+³o®M³nÅé¹w¥ı¸ü¤J¤F¨Ï¥Î¤@¯ë¤ŞÀº°õ¦æ¦w¸Ëµ{¦¡ªºÀ³¥Î³nÅé¨ì¤¤¤ß¦aÂI¡C
+
+[TH.Software Description]
+â»Ãá¡ÃÁªØ´¹Õé¨ĞâËÅ´«Í¿·ìáÇÃìáÍ»¾ÅÔà¤ªÑ¹·ÕèãªéÊÓËÃÑº¡ÒÃµÔ´µÑé§à¾×èÍ¡ÒÃãªé§Ò¹áºº¾×é¹°Ò¹
+
+
+[General]
+PN=229017-B2L
+Type=Application
+Category=Preinstall Tools
+TargetPartition=Primary
+PACKAGETYPE=PreinstallFull
+Version=2.00
+Revision=B
+Pass=4
+MaxEncryptionLevel=     
+RequiresAdminPriviledges=0
+SystemMustBeRebooted=0
+InstallableUpdate=0
+VendorVersion=
+DistributionMethod=Pre Install,Restore CD
+
+[Softpaq]
+SoftpaqNumber=
+SupersededSoftpaqNumber=
+
+[DetailFileInformation]
+SETUP.EXE=<cpqapps>,0x0002,0x0000,0x0001,0x0003
+ 
+[System Information]
+ 
+[SupportedLanguages]
+Languages=AR,BR,CH,CS,DK,FI,FR,GK,GR,HU,IL,IT,JP,KR,NL,NO,PL,RU,SE,SK,SL,TH,TR,TW,US
+Countries=GBL
+Default_UI=US_UI
+
+[Operating Systems]
+WIN95=OEM
+WIN98=OEM
+WINME=OEM
+NT40=OEM
+WIN2000=OEM
+WINXP32C=OEM
+WINXP32P=OEM
+
+[US.Enhancements]
+
+[Install Execution]
+Install="setup.exe" preload
+SilentInstall="Setup.exe" preload -s
+ARCDInstall=
+
+[End-user installation instructions]
+
+
+[Silent installation instructions]
+
+
+[Devices]
+
+[Software Dependencies]
+PN=
+SP=
+
+[Private]
+Private_SSMCompliant=0
+Private_ReleaseType=Routine Release
+Private_ProductType=
+
+[Private_Fixes]
+
+
+[Private_SoftpaqInstall]
+
+
+[CVAToolDocumentStamp]
+Generated by CVA Tool Version 2.8.3.17 using Syntax Version 1.6A4 on 4/4/2002
+Copyright (C)1999 Compaq Computer Corporation
+189 lines, 2379 bytes, not including this section.

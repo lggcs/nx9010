@@ -1,0 +1,62 @@
+[CVA File Information]
+CVA Version=24
+CVASyntaxVersion=1.6A4
+
+[Software Title]
+US=Fast IR
+FR=
+GR=
+NL=
+SP=
+JP=
+IT=
+BR=
+PT=
+DK=
+FI=
+SE=
+NO=
+CS=
+HU=
+PL=
+RU=
+KR=
+CH=
+TW=
+AR=
+IL=
+TR=
+GK=
+SK=
+SL=
+TZ=
+TH=
+
+[US.Software Description]
+The driver provides Fast IR Support
+
+[General]
+PN=309673-B2A
+Type=Driver
+Category=Input Devices
+TargetPartition=Primary
+PACKAGETYPE=PreinstallFull
+Version=1.00
+Revision=A
+Pass=1
+MaxEncryptionLevel=     
+RequiresAdminPriviledges=1
+SystemMustBeRebooted=1
+InstallableUpdate=0
+VendorVersion=6.6.0
+DistributionMethod=Internet,Pre Install,Support Software CD
+
+[DetailFileInformation]
+File.doesnotexist=<WINDIR>\system32\drivers,0x0006,0x0000,0x0006,0x0000
+ 
+
+
+[Install Execution]
+SilentInstall="setup.exe" -s -SMS
+
+

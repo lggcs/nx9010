@@ -1,0 +1,20 @@
+:Base rescue32.hlp>maintwo
+:Title Rescue Disk Help
+1 Rescue Disk
+2 Introducing Rescue Disk=RESCUEW_TOPIC_ABOUT@RESCUE32.hlp>maintwo
+2 How To...
+3 Open Rescue Disk=RESCUEW_TASK_OPEN@RESCUE32.hlp>task
+3 Add or remove rescue items=RESCUEW_TASK_ITEM_ADD@RESCUE32.hlp>task
+3 Create a rescue disk set=RESCUEW_TASK_CREATING_DISK@RESCUE32.hlp>task
+3 Test your rescue disks=RESCUEW_TASK_TEST_DISK@RESCUE32.hlp>task
+3 Use a rescue disk set for recovery=RESCUEW_TASK_USING_DISK@RESCUE32.hlp>task
+3 To update a rescue disk set=RESCUEW_TASK_UPDATE_DISK@RESCUE32.hlp>task
+2 Details
+3 About rescue disk sets=RESCUEW_TOPIC_ABOUT_DISKS@RESCUE32.hlp>maintwo
+3 When to use a rescue disk set=RESCUEW_TOPIC_WHEN_TO_USE_DISK_FOLDER@RESCUE32.hlp>maintwo
+3 Types of rescue items=RESCUEW_TOPIC_TYPES_RESCUE_ITEMS@RESCUE32.hlp>maintwo
+3 About startup data=RESCUEW_TOPIC_ABOUT_STARTUP_DATA@RESCUE32.hlp>maintwo
+3 About startup files=RESCUEW_TOPIC_ABOUT_STARTUP_FILES@RESCUE32.hlp>maintwo
+3 About DOS-based rescue programs=RESCUEW_TOPIC_ABOUT_DOS_BASED_PROGRAMS@RESCUE32.hlp>maintwo
+3 About user-selected files=RESCUEW_TOPIC_ABOUT_USER_FILES@RESCUE32.hlp>maintwo
+3 About Norton AntiVirus program files=RESCUEW_TOPIC_ABOUT_ANTIVIRUS_PROGRAMS@RESCUE32.hlp>maintwo

@@ -1,0 +1,13 @@
+Version: Release V1.6.8
+Date:	01/30/2003
+
+A Gyorsbillentyû (One-Touch) egy program, ami engedélyezi az Ön számítógépén
+a speciális gombok használatát.
+
+Ezeket a gombokat a felhasználók úgy programozhatják, hogy elindítson egy
+alkalmazást, vagy egy dokumentumot nyisson meg, vagy egy honlapot. A
+gombokhoz hozzárendelt parancsokat a billentyûzet beállításoknál állíthatjuk be. 
+
+Gyorsbillentyû (One-Touch) elõtelepítve van az Ön számítógépén.
+
+Az újratelepítéshez indítsa el a következõ programot: c:\HP\Programs\Onetouch\setup.exe 

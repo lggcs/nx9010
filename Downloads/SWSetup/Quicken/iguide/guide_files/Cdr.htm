@@ -1,0 +1,116 @@
+<html>
+
+<head>
+
+<title>Quicken 2003 - What if my computer cannot read the Quicken CD?</title>
+
+<link rel="stylesheet" href="guide.css" type="text/css">
+
+</head>
+
+<body>
+
+<div>
+
+<!--prepared by Quicken Technical Support A. Lamm & D. Rich-->
+
+<H1>What if my computer cannot read the Quicken CD?</H1>
+
+<P>
+
+If you are having trouble installing Quicken and it seems as if the CD-ROM is not working correctly, the following information and instructions will enable you to pinpoint the problem. Some examples of common CD-ROM issues are: 
+
+<ul>
+
+<li>    A message states that the CD-ROM drive is not accessible. 
+
+<li>    A message states that Autorun.exe can't be found. 
+
+<li>    A message states that Install.exe or Setup.exe can't be found. 
+
+<li>    When you try to view the contents of the Quicken 2003 CD-ROM in Windows Explorer or My Computer, folders are displayed but contain no files. 
+
+<li>    No CD-ROM or CD-ROM driver is listed in Device Manager. 
+
+</ul>
+
+<P>
+
+<h2>Technical Details</h2>
+
+<p class="fp">Windows 95/98/2000/Me all use a 32-bit file access system that allows the use of
+long filenames. To properly access data on any CD that
+contains long filenames,
+Windows requires a 32-bit
+CD-ROM driver.</p>
+
+
+
+<p>If the 32-bit CD-ROM driver software isn't available or isn't installed properly,
+Windows 95/98/2000/Me may allow you to view CD's contents, but only in 16-bit
+file access mode (also called MS-DOS compatibility mode). In 16-bit
+mode, a 32-bit CD is practically useless because the CD's contents cannot be
+accessed reliably.
+
+<p>
+
+<h2>Determining the Problem</h2>
+
+<p class="fp">First, try cleaning the CD-ROM with a light dry cloth to remove any lint or dust, which may interfere with the installation. Then attempt the installation again; this may resolve the issue. Otherwise, use the following procedure to make sure that 32-bit file access is the true problem.</p>
+
+<p><b>To determine if your computer has 32-bit file access:</b>
+
+
+<ol>
+
+<li>Right click the <b>My Computer</b> icon on your desktop.
+
+<li>From the context menu that appears, choose <b>Properties</b>.
+
+
+
+<li>In the System Properties box, click the <b>Performance</b>
+tab.
+
+
+<li>Look for a number to the right of 'File System' in
+the Performance status group.
+
+<ul>
+<li>If both hard drive and CD-ROM drive are using the
+32-bit file system, "32-bit" appears after File System. 
+<li>If 32-bit file system access is not used for all drives, the File System message
+will say "Some drives are using MS-DOS compatibility", and below that
+will list details.
+</ul>
+
+</ol>
+
+
+If MS-DOS compatibility mode is listed here, it indicates 16-bit drivers are installed and you will need to contact the manufacturer of your computer or CD-ROM drive for information on how to obtain the proper 32-bit drivers.  You may also need assistance with editing your system files to remove references to outdated 16-bit drivers. If you remove these references,  your system will be able to use the updated manufacturer's driver or the CD-ROM
+driver installed with your Windows operating system. Be sure to ask for instructions on installing the drivers and ask
+if you will need to make changes to any other system files (such as the
+AUTOEXEC.BAT or CONFIG.SYS files) to complete the change.
+
+<p>
+
+<hr>
+
+<p class="ll"><a href="../guide.htm">Quicken 2003 Installation Guide</a>
+
+<p class="ll"><a href="Req.htm">What software and hardware do I need to run Quicken 2003?
+</a>
+
+<p class="ll"><a href="hws.htm">How can I determine my hardware configurations?</a>
+
+<p class="ll"><a href="iq.htm">Complete Installation Guidelines
+</a>
+
+
+
+</div>
+
+
+</body>
+
+</html>

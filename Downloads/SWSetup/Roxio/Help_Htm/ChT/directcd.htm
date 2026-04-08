@@ -1,0 +1,731 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Big5">
+<meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 6.0.5">
+<meta name="TEMPLATEBASE" content="Roxio Generic HTML 1.0">
+<meta name="TEMPLATEVERSION" content="5.2.2">
+<meta name="LASTUPDATED" content="02/20/02 13:42:39">
+<meta name="SUBJECT" content="Software">
+<meta name="REVISION" content="A01">
+<link rel="stylesheet" type="text/css" href="roxio.css">
+<title>使用 DirectCD 製作資料光碟</title>
+</head>
+
+<body bgcolor="#FFFFFF">
+
+<p><a href="index.htm">返回內容頁</a></p>
+
+
+<p><br clear="all"></p>
+
+<a name="1056883"> </a><h2>使用 DirectCD 製作資料光碟</h2>
+
+<p> <a href="directcd.htm#90671">開始使用 DirectCD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#90713">瞭解 CD-R 和 CD-RW 技術</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#90754">DirectCD 的用途</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#90784">起始 DirectCD</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#90803">瞭解 DirectCD 主視窗</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#90910">變更 DirectCD 的選項</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#90971">複製檔案至光碟</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#91275">跳出光碟</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#91416">讀取光碟</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#91509">新增和消除檔案</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#91704">檢查光碟問題</a>
+
+
+</p>
+
+  <hr>
+  <a name="90671"> </a>  <h3>開始使用 DirectCD</h3>
+
+<p>
+  <a name="90675"> </a>  DirectCD 格式化可燒錄光碟 (CD-R)、可重複寫入光碟的 (CDRW) 或 DVD-R 光碟，因此您幾乎可以和複製檔案至軟碟或抽取式磁碟機相同的方法來直接複製檔案至光碟中。然後您可以使用 Windows 檔案總管，或任何其他可以從光碟機代號讀取或寫入的程式，複製檔案至光碟。</p>
+
+
+<p>
+  <a name="90677"> </a>  DirectCD 提供基於 UDF v.1.5 的檔案系統，以及使用封包寫入技術將資料寫入光碟。這種檔案系統給予您光碟機代號來存取您的光碟燒錄器。</p>
+
+
+<p>
+  <a name="90709"> </a>  一旦您的光碟已經格式化，您可在 Windows 檔案總管以拖曳和其他方法來複製資料至光碟中。請參閱<a href="directcd.htm#91234">複製方法</a>。</p>
+
+
+  <hr>
+  <a name="90713"> </a>  <h3>瞭解 CD-R 和 CD-RW 技術</h3>
+
+<p>
+  <a name="90715"> </a>  若您是製作屬於您自己資料光碟的新手，以下的部分將幫助您瞭解一些相關術語和技術。</p>
+
+
+  <a name="90717"> </a>  <h4>關於可重複寫入光碟技術</h4>
+
+<p>
+  <a name="90723"> </a>  如果您有可重複寫入光碟機，您可使用兩種類型的光碟來製作屬於您自己的光碟：</p>
+
+<ul>
+  <li><a name="90725"> </a>可燒錄 (CD-R) 光碟  <li><a name="90727"> </a>可重複寫入 (CD-RW) 光碟</ul>
+
+<p>
+  <a name="90729"> </a>  CD-RW 是一種類似 CD-R 可以讓您燒錄資訊至光碟的技術。所不同的是使用 CD-RW 您也可以消除光碟的內容並重複寫入新的資訊。視您要如何使用您的光碟而定，每個光碟類型提供您獨一無二的優點。</p>
+
+
+  <a name="90732"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 僅有 CD-RW 和 MultiRead CD-ROM 光碟機可讀取 CD-RW 光碟，而且僅有 CD-RW 光碟機可將資料寫入 CDRW 光碟。</td>
+    </tr>
+  </table>
+
+
+  <a name="90734"> </a>  <h4>關於 UDF v.1.5</h4>
+
+<p>
+  <a name="90742"> </a>  通用磁碟格式 (Universal Disk Format) 1.5 版本是一種檔案系統標準，可使光碟燒錄器在電腦系統上像邏輯磁碟機一樣使用。換句話說，UDF 讓您從光碟燒錄器讀取和寫入檔案，就像從軟碟或硬碟讀取和寫入檔案一樣。 </p>
+
+
+<p>
+  <a name="1058613"> </a>  若您已安裝 DirectCD 5.0，您已自動取得需要讀取 UDF v.1.5格式化光碟的 UDF Reader。當您使用 DirectCD 製作光碟時，它會自動複製 Windows 適用的 UDF Reader至光碟。當您插入光碟至光碟機時，讀取程式將自動詢問您是否要安裝。 </p>
+
+
+<p>
+  <a name="90752"> </a>  UDF v.1.5 相容讀取程式可用於一般作業系統且一定為光碟燒錄器讀取 UDF v.1.5 格式化光碟而安裝。</p>
+
+
+  <hr>
+  <a name="90754"> </a>  <h3>DirectCD 的用途</h3>
+
+<p>
+  <a name="90758"> </a>  DirectCD 是直接複製檔案到光碟最簡易的方式。一些關於 DirectCD 的用途包括：</p>
+
+<ul>
+  <li><a name="90760"> </a>保存資料  <li><a name="90762"> </a>備份硬碟  <li><a name="90764"> </a>宣傳資訊至域辦公室  <li><a name="90766"> </a>傳送並分配資料至其他的 Windows 系統。  <li><a name="90768"> </a>散佈資料庫</ul>
+
+<p>
+  <a name="90772"> </a>  您應該使用如 Easy CD Creator 這種主要的光碟製作軟體，在您想要製作光碟時用來製作：</p>
+
+<ul>
+  <li><a name="90774"> </a>正式複製前的光碟測試副本  <li><a name="90776"> </a>要在不同作業系統上讀取的光碟，像是 DOS 或 Windows 3.x  <li><a name="90778"> </a>音樂光碟  <li><a name="90780"> </a>特殊資料光碟，如強化光碟 </ul>
+
+<p>
+  <a name="90782"> </a>  參照您的光碟製作母片軟體的「線上說明」以取得更多資訊。</p>
+
+
+  <hr>
+  <a name="90784"> </a>  <h3>起始 DirectCD</h3>
+
+<p>
+  <a name="90790"> </a>  選擇這些方法中的一種來起始 DirectCD，如此您就可開始複製檔案至您的光碟：</p>
+
+<ul>
+  <li><a name="90792"> </a>從「Easy CD Creator Project Selector」視窗中，按一下<strong>製作資料光碟</strong>， 然後按一下 <strong>DirectCD</strong>。  <li><a name="90794"> </a>在視窗作業系統工作列上，按一下<strong>開始</strong>，指向<strong>程式集</strong>，指向 <strong>Roxio Easy CD Creator 5</strong>，指向<strong>應用程式</strong>，然後選取 <strong>DirectCD 格式化公用程式</strong>。   <li><a name="1056141"> </a>在 Windows 的工作列上按兩下 DirectCD 圖示 <img src="images/dcd_bas7.jpg" height="42" width="38" alt="">
+。  <li><a name="1056142"> </a>插入已使用 DirectCD 或其他 UDF v.1.5 相容程式格式化的 CD-R、CD-RW 或 DVD-R 光碟至您的光碟燒錄器。幾秒鐘之後，「光碟就緒」對話框會出現。這表示您現在可以使用能讀取與寫入光碟機代號的程式來讀取及寫入您的檔案。</ul>
+
+<p>
+  <a name="90801"> </a>  DirectCD 主視窗出現，在那裡您可為拖曳檔案複製來格式化光碟。</p>
+
+
+  <hr>
+  <a name="90803"> </a>  <h3>瞭解 DirectCD 主視窗</h3>
+
+<p>
+  <a name="90826"> </a>  DirectCD 主視窗讓您進入 DirectCD 的功能並顯示關於選取的光碟燒錄器與光碟的資訊。從此處您可以為光碟製作格式來為檔案複製預先準備好光碟。在您為光碟製作格式後，您就可使用視窗作業系統的 Windows 檔案總管或其他程式來複製檔案到光碟。請參閱<a href="directcd.htm#91234">複製方法</a>。</p>
+
+
+<p>
+  <a name="1057758"> </a>  <img src="images/dcd_bas5.jpg" height="289" width="401" alt="">
+</p>
+
+<ul>
+  <li><a name="90828"> </a><strong>選取光碟：</strong>選取包含您要執行光碟的光碟燒錄器。若您僅安裝一台光碟燒錄器，會自動為您選取光碟燒錄器。若您想使用的光碟燒錄器未在清單中，請確定它有適當地安裝好或檢查 Roxio Website 是否有光碟機支援更新。  <li><a name="90830"> </a><strong>光碟資訊：</strong>在選取的光碟燒錄器中顯示以下關於光碟的資訊：   <ul>
+    <li><a name="90834"> </a><strong>狀態：</strong>光碟目前的狀態。參考關於「狀態和類型」的「線上說明」。     <li><a name="90836"> </a><strong>標籤：</strong>鍵入您的名稱來識別光碟。    <li><a name="90838"> </a><strong>自由空間：</strong>在光碟上的可用空間 (單位為 MB) 總數。    <li><a name="90840"> </a><strong>總空間：</strong>光碟可儲存的資料 (單位為 MB) 總數。    <li><a name="90844"> </a><strong>類型：</strong>光碟的類型。參考關於「狀態和類型」資訊的「線上說明」。     <li><a name="90846"> </a><strong>已壓縮：</strong>光碟的壓縮狀態：「是」或「否」。    <li><a name="90848"> </a><strong>使用者：</strong>目前使用光碟的程式。  </ul>
+  <li><a name="90864"> </a><strong>格式化光碟：</strong>顯示「格式」對話框，在那裡您可格式化一個新的、未使用過的光碟。格式化光碟準備接受檔案。您亦可為先前使用過的 CD-RW 或 DVD-R 光碟格式化，這樣將使得光碟上現存的檔案不可用。請參閱<a href="directcd.htm#90977">第一次複製檔案至 CD-R 光碟</a>，<a href="directcd.htm#91042">第一次複製檔案到 CD-RW 光碟</a>，<a href="directcd.htm#91142">第一次複製檔案至 DVD-R 光碟</a>。  <li><a name="90876"> </a><strong>跳出：</strong>從目前選取的光碟燒錄器跳出光碟。視光碟類型及您所選取的選項而定，「跳出選項」對話框會出現。請參閱<a href="directcd.htm#91281">跳出 CD-R 光碟</a>，<a href="directcd.htm#91402">跳出 CD-RW 或 DVD-R 光碟</a>。  <li><a name="90884"> </a><strong>光碟公用程式：</strong>「顯示公用程式」對話框，在那裡您可存取 ScanDisc。請參閱<a href="directcd.htm#91704">檢查光碟問題</a>。  <li><a name="90890"> </a><strong>消除光碟：</strong> 讓您消除 CD-RW 或 DVD-R 光碟的內容來釋放空間。請參閱<a href="directcd.htm#91609">消除光碟</a>。  <li><a name="90896"> </a><strong>製作可寫入：</strong> 讓您新增檔案到使用 Easy CD Creator 的「關閉階段作業」和「保留光碟開啟」選項所製作的 CD-R 光碟片。您必須在可以新增更多檔案至光碟前製作可寫入光碟。請參閱<a href="directcd.htm#91515">新增更多檔案至 Easy CD Creator CD-R 光碟</a>。  <li><a name="90898"> </a><strong>Web-CheckUp：</strong>啟動您電腦中的「網際網路」瀏覽器並自動至軟體昇級「網站」。   <li><a name="90904"> </a><strong>選項：</strong>顯示「選項」對話框，您可以變更 DirectCD 的選項。請參閱<a href="directcd.htm#90910">變更 DirectCD 的選項</a>。</ul>
+
+  <hr>
+  <a name="90910"> </a>  <h3>變更 DirectCD 的選項</h3>
+
+<p>
+  <a name="90936"> </a>  DirectCD 讓您自訂幾個選項。 </p>
+
+
+<p>
+  <a name="90938"> </a>  要變更選項：</p>
+
+<ol type="1">
+  <li value="1"><a name="90942"> </a>從「選取光碟」下拉清單框，在 DirectCD 主視窗中，選取您要的光碟燒錄器。  <li value="2"><a name="90947"> </a>按一下<strong>選項</strong>。「選項」對話框 會出現。</ol>
+
+<p>
+  <a name="1057762"> </a>  <img src="images/dcd_bas2.jpg" height="358" width="398" alt="">
+</p>
+
+<ol type="1">
+  <li value="3"><a name="90949"> </a>若需要請變更選項。    <dl>
+      <dt><a name="90952"> </a>無論何時當您在電腦中使用 DirectCD，套用選取的選項。</dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="1057766"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="90022"> </a>設定</th>
+    <th align="left" valign="top"><a name="90024"> </a>說明</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90030"> </a>顯示光碟就緒通知</td>
+    <td align="left" valign="top"><a name="90034"> </a>若您要「光碟就緒」對話框通知您光碟已就緒，請選取此選項。當您插入已使用 DirectCD 格式化的光碟至光碟燒錄器時，系統將通知您光碟已就緒可直接讀取和寫入存取。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90040"> </a>顯示跳出光碟通知</td>
+    <td align="left" valign="top"><a name="90042"> </a>若您要「光碟跳出」對話框在您每次使用 DirectCD 跳出光碟時通知您，請選取此選項。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90050"> </a>在工作列中顯示圖示</td>
+    <td align="left" valign="top"><a name="90053"> </a>若您要 DirectCD 圖示<img src="images/dcd_bas4.jpg" height="35" width="38" alt="">
+出現在 Windows 工作列中，請選取此選項。在圖示上按兩下或按一下右鍵進入 DirectCD 的功能。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90061"> </a>CD-R 跳出選項</td>
+    <td align="left" valign="top"><a name="90071"> </a>要取得更多資訊，請參閱<a href="directcd.htm#91281">跳出 CD-R 光碟</a>和<a href="directcd.htm#91372">比較 CD-R 跳出選項</a>。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90079"> </a>永遠允許為是</td>
+    <td align="left" valign="top"><a name="90081"> </a>若您要 DirectCD 自動將光碟留在原本狀態，以便當您按一下「跳出」後依然可以透過光碟機代號讀取和寫入，請選取此選項。僅使用 CD-R 或 CD-RW 光碟機的電腦可讀取光碟。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90089"> </a>永遠顯示跳出選項對話框</td>
+    <td align="left" valign="top"><a name="90095"> </a>若您要在當您按一下跳出時，DirectCD 自動顯示「跳出選項」對話框，請選擇此選項，讓您選擇您要每次都使用的跳出選項。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90101"> </a>永遠關閉</td>
+    <td align="left" valign="top"><a name="90103"> </a><br></td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90113"> </a>關閉成 UDF v.1.5</td>
+    <td align="left" valign="top"><a name="90115"> </a>當您按一下「跳出」時，若您要 DirectCD 自動關閉光碟至 UDF v.1.5 格式，請選取此選項。在安裝 UDF 讀取程式後，此光碟便可在大部分的 CD-ROM 光碟機中讀取。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="90125"> </a>關閉以在任何電腦讀取</td>
+    <td align="left" valign="top"><a name="90127"> </a>若您要在當您按一下「跳出」時，DirectCD 會自動關閉光碟成 ISO 9660 標準，請選取此選項。在 Windows 下，光碟可自動在大部分標準 CD-ROM 光碟機中讀取。</td>
+</tr>
+</table>
+
+
+
+</p>
+
+<ol type="1">
+  <li value="4"><a name="90954"> </a>若需要，請變更光碟機（代號）的「可用選項」。    <dl>
+      <dt><a name="90956"> </a>這些選項只會套用到您在 DirectCD 主視窗上所選取的光碟燒錄器中。</dt>
+    </dl>
+  <ul>
+    <li><a name="90958"> </a><strong>標籤：</strong>鍵入新的名稱來辨識您的光碟或保留相同名稱。光碟標籤最多可到 11 字元。您無法在標籤中使用下列字元：\ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。
+  <a name="90961"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 您應該要確定所使用的光碟在您的光碟機速度下使用。您並未正常地需要變更讀取或寫入速度。</td>
+    </tr>
+  </table>
+
+    <li><a name="90963"> </a><strong>讀取速度：</strong>顯示光碟機目前的讀取速度。若您正寫入大量資料至光碟，您可能需要將讀取速度變更為較接近寫入的速度。請參考線上說明以取得關於變更讀取速度的附加資訊。    <li><a name="90965"> </a><strong>寫入速度：</strong>顯示光碟機目前的寫入速度。您可能要變更寫入速度以符合光碟的速率。若您製作光碟卻無法在同樣的光碟機中讀取，請試著減低寫入速度並重新寫入資料。請參考「線上說明」以取得關於寫入速度的附加資訊。  </ul>
+  <li value="5"><a name="90967"> </a>按一下<strong>確定</strong>。</ol>
+
+  <hr>
+  <a name="90971"> </a>  <h3>複製檔案至光碟</h3>
+
+<p>
+  <a name="90973"> </a>  在您複製檔案到空白光碟前，您必須先將其格式化。可用的格式選項是根據您使用的光碟類型而有所不同。以下的章節描述第一次複製檔案以及您可使用的多種檔案複製方式。</p>
+
+
+  <a name="90977"> </a>  <h4>第一次複製檔案至 CD-R 光碟</h4>
+
+<p>
+  <a name="90995"> </a>  在您可以複製檔案到 CD-R 光碟前，您必須先將其格式化。 </p>
+
+
+  <a name="90998"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 對先前已格式化的 CD-R 光碟，「格式化光碟」按鈕無法使用。</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="91000"> </a>  要格式化 CD-R 光碟：</p>
+
+<ol type="1">
+  <li value="1"><a name="91002"> </a>插入一片空白 CD-R 光碟至您的光碟燒錄器。  <li value="2"><a name="91006"> </a>從在 DirectCD 主視窗上的「選取光碟」下拉清單框，選取裡面具有您要格式化光碟的光碟燒錄器。  <li value="3"><a name="91012"> </a>按一下<strong>格式化光碟</strong>。「格式化」對話框會出現。  <li value="4"><a name="91016"> </a>在「標籤」文字框中，鍵入識別光碟的名稱。    <dl>
+      <dt><a name="91018"> </a>光碟標籤最多可到 11 字元。您無法在標籤中使用下列字元： \ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+      <dt><a name="91024"> </a>若您正要格式化一張 CD-R 光碟，則您沒有可用格式類型選項且格式化要耗時 15 到 30 秒鐘。</dt>
+    </dl>
+  <li value="5"><a name="91028"> </a>按一下<strong>開始格式化</strong>。光碟格式化開始進度對話框會出現。    <dl>
+      <dt><a name="91032"> </a>您可以在光碟格式化期間在電腦中作其他的工作。當格式化完成時，「光碟就緒」對話框會出現</dt>
+    </dl>
+  <li value="6"><a name="91038"> </a>按一下<strong>確定</strong>。光碟已就緒可複製檔案進去。請參閱<a href="directcd.htm#91234">複製方法</a>。</ol>
+
+  <a name="91042"> </a>  <h4>第一次複製檔案到 CD-RW 光碟</h4>
+
+<p>
+  <a name="91074"> </a>  在您可複製檔案到 CD-RW 光碟前，您必須將之格式化。 </p>
+
+
+<p>
+  <a name="91076"> </a>  您也可以格式化光碟以消除資料。為此目的使用「快速格式化」僅刪除檔案列示所在的內部目錄區。您再也無法檢視或存取檔案，但是檔案仍儲存在光碟中。</p>
+
+
+<p>
+  <a name="91078"> </a>  要格式化或消除 CD-RW 光碟：</p>
+
+<ol type="1">
+  <li value="1"><a name="91080"> </a>插入空白 CD-RW 光碟至您的光碟燒錄器。  <li value="2"><a name="91084"> </a>從「選取光碟」下拉清單框，在 DirectCD 主視窗中，選取您要的光碟燒錄器。  <li value="3"><a name="91090"> </a>按一下<strong>格式化光碟</strong>。「格式化」對話框會出現。  <li value="4"><a name="91094"> </a>在「標籤」文字框中，鍵入識別光碟的名稱。    <dl>
+      <dt><a name="91096"> </a>光碟標籤最多可到 11 字元。您無法在標籤中使用下列字元：\ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+    </dl>
+  <li value="5"><a name="91102"> </a>若您想在光碟上啟用資料壓縮，請選取<strong>啟用壓縮</strong>選項。    <dl>
+      <dt><a name="91104"> </a>壓縮可使您的檔案在光碟中佔較少的空間。一旦使用壓縮將光碟格式化，所有資料將壓縮於光碟中。根據您複製到光碟的檔案類型，壓縮比例大約從 1.5:1 到 3:1。 </dt>
+      <dt><a name="91106"> </a>要讀取光碟，您必須已安裝 DirectCD 5.0 或 UDF Reader。當您使用 DirectCD 製作光碟時，會自動複製 Windows 使用的 UDF Reader 到光碟上。當您插入光碟到光碟燒錄器，讀取程式將自動詢問您是否要安裝它。要在其他電腦使用不同的燒錄器寫入光碟，您必須使用 DirectCD 5.0。</dt>
+    </dl>
+  <li value="6"><a name="91108"> </a>選取您要使用的「格式化類型」。    <dl>
+      <dt><a name="91112"> </a>若需格式化一張空白 CD-RW 光碟，您可用下列選項：</dt>
+    </dl>
+  <ul>
+    <li><a name="1058651"> </a><strong>快速格式化：</strong>快速格式化是一種特殊的格式化類型，僅支援一些 CD-RW 光碟機。此選項僅在您的光碟機支援時可使用。快速格式化讓您在 3 到 7 分內可以使用光碟，而剩下的格式化會在背景執行。根據光碟燒錄器的速度和同時電腦所執行的工作量，背景格式化要耗時 90 分鐘來完成。您可以藉由跳出光碟安全地中斷快速格式化。當您插入光碟到不支援快速格式化的 CD-RW 光碟機，您可以讀取光碟，但不能寫入資料直到格式化完成。當您重新插入光碟到支援快速格式化的光碟機，格式化會從之前停止處繼續而且您可寫入資料到光碟。    <li><a name="91118"> </a><strong>完整格式化：</strong>完整格式化在 2 倍速光碟機需耗時約 60 分鐘，而在 8 倍速光碟機需耗時約 15 分鐘。它會驗證光碟表面的完整性，將光碟準備好以燒錄資料，並在光碟上寫入 UDF 檔案系統。     <li><a name="91124"> </a><strong>快捷格式化：</strong>如果您有此選項，則可在數分鐘內完成光碟的格式化。  </ul>
+  <li value="7"><a name="91130"> </a>按一下<strong>開始格式化</strong>。光碟格式化開始且進度對話框會出現。    <dl>
+      <dt><a name="91132"> </a>您可以在光碟格式化期間在電腦中作其他的工作。當完成時，會出現「光碟就緒」對話框。</dt>
+    </dl>
+  <li value="8"><a name="91138"> </a>按一下<strong>確定</strong>。光碟已就緒可寫入資訊。請參閱<a href="directcd.htm#91234">複製方法</a>。</ol>
+
+  <a name="91142"> </a>  <h4>第一次複製檔案至 DVD-R 光碟</h4>
+
+<p>
+  <a name="91166"> </a>  在您複製檔案至 DVD-R 光碟前，您必須先格式化。 </p>
+
+
+<p>
+  <a name="91168"> </a>  您也可以格式化光碟以消除資料。為此目的使用「快速格式化」僅刪除檔案列示所在的內部目錄區。您無法再看到檔案，但檔案仍存在。</p>
+
+
+<p>
+  <a name="91170"> </a>  要格式化 DVD-R 光碟：</p>
+
+<ol type="1">
+  <li value="1"><a name="91172"> </a>插入空白 DVD-R 光碟至光碟燒錄器。  <li value="2"><a name="91176"> </a>從「選取光碟」下拉清單框，在 DirectCD 主視窗中，選取您要的光碟。  <li value="3"><a name="91182"> </a>按一下<strong>格式化光碟</strong>。「格式化」對話框會出現。  <li value="4"><a name="91186"> </a>在「標籤」文字框中，鍵入識別光碟的名稱。    <dl>
+      <dt><a name="91188"> </a>光碟標籤最多可到 11 字元。您無法在標籤中使用下列字元：\ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+    </dl>
+  <li value="5"><a name="91194"> </a>若您想在光碟上啟用資料壓縮，請選取<strong>啟用壓縮</strong>選項。    <dl>
+      <dt><a name="91196"> </a>壓縮可使您的檔案在光碟中佔較少的空間。一旦使用壓縮將光碟格式化，所有資料將壓縮於光碟中。根據您複製到光碟的檔案類型，壓縮比例大約從 1.5:1 到 3:1。 </dt>
+      <dt><a name="91198"> </a>要讀取光碟，您必須已安裝 DirectCD 5.0 或 UDF Reader。當您使用 DirectCD 製作光碟時，會自動複製 Windows 使用的 UDF Reader 到光碟上。當您插入光碟到光碟燒錄器，讀取程式將自動詢問您是否要安裝它。要在其他電腦使用不同的燒錄器寫入光碟，您必須使用 DirectCD 5.0。</dt>
+    </dl>
+  <li value="6"><a name="1056194"> </a>選取您要使用的「格式化類型」：  <ul>
+    <li><a name="1056196"> </a>若您正要格式化空白 DVD-R 或 DVD+RW光碟，則您僅有一個選項：    <ul>
+      <li><a name="1056197"> </a><strong>完整格式化：</strong>完整格式化在 1 倍速光碟機將約耗時一個小時。它會驗證光碟表面的完整性，將光碟準備好燒錄資料，並在光碟上寫入 UDF 檔案系統。     </ul>
+    <li><a name="91210"> </a>若您格式化一張先前使用過的 DVD-R 光碟或空白的 DVD-RAM 光碟，則您有兩個選項：    <ul>
+      <li><a name="91212"> </a><strong>快速格式化：</strong>快速格式僅耗時數分鐘。它會將 DirectCD 檔案系統寫入至光碟，但不會驗證光碟的實體狀況。任何光碟中的檔案將無法存取，但仍存在於光碟中。      <li><a name="91216"> </a><strong>完整格式化：</strong>對「完整格式化」選項同上述。任何光碟中的資料將完全消除。    </ul>
+  </ul>
+  <li value="7"><a name="91220"> </a>按一下<strong>開始格式化</strong>。光碟格式化開始進度對話框會出現。    <dl>
+      <dt><a name="91224"> </a>您可以在光碟格式化期間在電腦中作其他的工作。當格式化完成時，「光碟就緒」對話框會出現</dt>
+    </dl>
+  <li value="8"><a name="91230"> </a>按一下<strong>確定</strong>。光碟已就緒可複製檔案進去。請參閱<a href="directcd.htm#91234">複製方法</a>。</ol>
+
+  <a name="91234"> </a>  <h4>複製方法</h4>
+
+<p>
+  <a name="91262"> </a>  一旦您的光碟已格式化且資料已就緒，您就可以以數個方式複製檔案至光碟：</p>
+
+<ul>
+  <li><a name="91265"> </a>在 Windows 檔案總管中，拖曳檔案到光碟燒錄器光碟機代號 (它擁有一個圖示如 <img src="images/dcd_bas1.jpg" height="40" width="38" alt="">
+)。  <li><a name="91267"> </a>從任何 Windows 程式的「檔案」功能表中選取<strong>另存新檔</strong>且選取您光碟燒錄器的光碟機代號。  <li><a name="91269"> </a>在 Windows 檔案總管中檔案上按一下右鍵使用<strong>傳送至</strong>然後從蹦現功能表中選取您光碟燒錄器的光碟機代號。  <li><a name="91271"> </a>從 DOS 視窗中使用 MS-DOS 指令。</ul>
+
+  <hr>
+  <a name="91275"> </a>  <h3>跳出光碟</h3>
+
+<p>
+  <a name="91277"> </a>  您必須從您的光碟燒錄器跳出光碟來移除它。跳出光碟選項是根據您使用的光碟類型才可用。以下章節描述跳出光碟。</p>
+
+
+  <a name="91281"> </a>  <h4>跳出 CD-R 光碟</h4>
+
+<p>
+  <a name="91293"> </a>  當您跳出 CD-R 光碟時，您有三個選項。您選取的選項視您計劃如何使用光碟而定。</p>
+
+
+<p>
+  <a name="91295"> </a>  要跳出 CD-R 光碟：</p>
+
+<ol type="1">
+  <li value="1"><a name="91299"> </a>從「選取光碟」下拉清單框，在 DirectCD 主視窗中，選取您要的光碟燒錄器。  <li value="2"><a name="91301"> </a>按一下<strong>跳出</strong>， 或從 Windows 檔案總管在光碟燒錄器光碟機代號上按一下右鍵並選取<strong>跳出</strong>。    <dl>
+      <dt><a name="91307"> </a>若顯示「跳出選項對話框」選項打開，則「跳出選項」對話框出現。 </dt>
+      <dt><a name="91315"> </a>若「顯示跳出選項對話框」選項關閉，使用在「CD-R 跳出選項」選取的選項 DirectCD 會立即跳出光碟。請參閱<a href="directcd.htm#90910">變更 DirectCD 的選項</a>。</dt>
+    </dl>
+  <li value="3"><a name="91319"> </a>若「跳出選項」對話框出現，請選取您要的選項：  <ul>
+    <li><a name="91323"> </a><strong>允許為是：</strong>將光碟保留為原狀，這樣它仍可以光碟機代號讀取和寫入。標準 CD-ROM 光碟機將無法讀取光碟。     <ul>
+      <li><a name="91325"> </a>僅使用 CD-R 或 CD-RW 光碟機的電腦可讀取光碟。      <li><a name="91327"> </a>當您計劃保留新增檔案至光碟中且您不需要將光碟給其他人使用時，請使用此選項。     </ul>
+    <li><a name="91335"> </a><strong>關閉成 UDF v.1.5：</strong>關閉光碟成 UDF v.1.5 格式，以便在安裝 UDF v.1.5 讀取程式後此光碟就可讓大多數的 CD-ROM 光碟機讀取。     <ul>
+      <li><a name="91337"> </a>當您需要將光碟給沒有安裝 UDF v.1.5 相容讀取程式的其他人使用，請使用此選項。此選項在光碟上的每一個階段作業會比下面描述的 ISO 9660 使用更少的空間。      <li><a name="91339"> </a>當您使用 DirectCD 製作光碟時，會自動複製 Windows 使用的 UDF Reader 到光碟上。當您插入光碟到 CD-ROM 光碟機時，讀取程式會自動問您是否要安裝。     </ul>
+    <li><a name="91345"> </a><strong>關閉成在任何電腦中讀取：</strong>關閉光碟，這樣可自動在大多數標準 CD-ROM 光碟機中讀取。     <ul>
+      <li><a name="1058680"> </a>當您需要將光碟給沒有安裝 UDF v.1.5 相容讀取程式的其他人使用，請使用此選項。在其他作業系統的 CD-ROM 光碟機，像是 Unix、Linux、和 Macintosh，不需使用任何特別的讀取程式也可以讀取該光碟。 
+  <a name="91350"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 這會按照 ISO 9660 標準關閉光碟。為第一階段作業 ISO 9660 資訊在光碟上需要約 22 MB 的空間，以及其他額外階段作業約需 13 MB。 </td>
+    </tr>
+  </table>
+
+    </ul>
+  </ul>
+  <li value="4"><a name="91356"> </a>若您選取「關閉以在任何電腦中讀取」選項，您亦可選取「保護光碟如此光碟就無法再次寫入」選項。    <dl>
+      <dt><a name="91358"> </a>選取此選項永久的關閉光碟如此您<em>永遠無法</em>再複製更多檔案到光碟中。</dt>
+    </dl>
+  <li value="5"><a name="91360"> </a>按一下<strong>跳出</strong>。    <dl>
+      <dt><a name="91362"> </a>DirectCD 會使用您選取的選項跳出光碟。 </dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="91368"> </a>  關於跳出選項的更多資訊，請參閱<a href="directcd.htm#91372">比較 CD-R 跳出選項</a>。</p>
+
+
+  <a name="91372"> </a>  <h4>比較 CD-R 跳出選項</h4>
+
+<p>
+  <a name="91384"> </a>  當您跳出 CD-R 光碟，您有三個不同的選項可使用。根據您計畫要如何使用光碟決定您要使用哪個選項。下列表格總結每個選項的主字元。</p>
+
+
+  <a name="91396"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 您必須已選取「顯示跳出選項對話框」選項來檢視以下選項，在您跳出光碟時，或您可選取一個作為預設選項。請參閱<a href="directcd.htm#90910">變更 DirectCD 的選項</a>。</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="1056705"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="1056709"> </a>設定</th>
+    <th align="left" valign="top"><a name="1056711"> </a>空間使用</th>
+    <th align="left" valign="top"><a name="1056713"> </a>檔案名稱和路徑長度</th>
+    <th align="left" valign="top"><a name="1056715"> </a>檔案中的唯讀設定</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1056719"> </a>允許為是</td>
+    <td align="left" valign="top"><a name="1056721"> </a>不額外使用光碟空間</td>
+    <td align="left" valign="top"><a name="1056723"> </a>除了 Windows 作業系統限制外，沒有其他限制。</td>
+    <td align="left" valign="top"><a name="1056725"> </a>不將光碟中的檔案變更成唯讀。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1056727"> </a>關閉以在任何電腦中讀取</td>
+    <td align="left" valign="top"><a name="1056731"> </a>為第一個階段作業使用光碟大約 22 MB 的空間，而 13 MB 使用於每個附加階段作業。</td>
+    <td align="left" valign="top"><a name="1056733"> </a>檔案名稱限制為 64 個字元而路徑限制為 8 個資料夾和子資料夾。</td>
+    <td align="left" valign="top"><a name="1056735"> </a>將光碟中的檔案變更成唯讀。您可以在 Windows 檔案總管裡按一下右鍵將檔案複製到另一個電腦之後，變更唯讀設定並選取 <strong>內容</strong>。</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1056737"> </a>關閉成 UDF v.1.5</td>
+    <td align="left" valign="top"><a name="1056742"> </a>為關閉的階段作業使用較「關閉以在任何電腦中讀取」更少的空間。</td>
+    <td align="left" valign="top"><a name="1056744"> </a>將檔案名稱限制為 64 個字元而路徑長度最多為 248 個字元。</td>
+    <td align="left" valign="top"><a name="1056746"> </a>不將光碟中的檔案變更成唯讀。</td>
+</tr>
+</table>
+
+
+
+</p>
+
+
+  <a name="91402"> </a>  <h4>跳出 CD-RW 或 DVD-R 光碟</h4>
+
+<p>
+  <a name="91412"> </a>  當您跳出 CD-RW 或 DVD-R 光碟，您將沒有選項可以選取。DirectCD 立即跳出光碟。 </p>
+
+
+  <hr>
+  <a name="91416"> </a>  <h3>讀取光碟</h3>
+
+<p>
+  <a name="91418"> </a>  您可以使用光碟的位置視光碟類型和您選擇的跳出選項而定。下列區段說明您可以讀取每個光碟類型的位置。</p>
+
+
+  <a name="91420"> </a>  <h4>讀取 CD-R 光碟</h4>
+
+<p>
+  <a name="91438"> </a>  您可以使用 CD-R 光碟的位置視您跳出光碟時選取的選項而定。當您跳出 CD-R 光碟時，您有三個可用的選項。 </p>
+
+
+  <a name="91445"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 您必須選取「顯示跳出選項對話框」選項，來查看當您跳出光碟時顯示出的下列跳出選項。請參閱<a href="directcd.htm#90910">變更 DirectCD 的選項</a>。</td>
+    </tr>
+  </table>
+
+<ul>  <ul>
+    <li><a name="91449"> </a><strong>允許為是：</strong>此選項將保留階段作業為 UDF v.1.5 格式開啟狀態。您可以在具備以下配置的電腦中讀取此光碟：    <ul>
+      <li><a name="91451"> </a>安裝 DirectCD 5.0 的 CD-R 或 CD-RW 光碟機。      <li><a name="91455"> </a>安裝與 UDF v.1.5 相容的 CD-R 或 CD-RW 光碟機。當您使用 DirectCD 製作光碟時，它會自動複製 Windows 適用的 UDF Reader 至光碟。當您插入光碟至光碟機時，讀取程式將自動詢問您是否要安裝。       <li><a name="91459"> </a>安裝 UDF v.1.5 相容的 MultiRead CD-ROM 光碟機。當您使用 DirectCD 製作光碟時，它會自動複製 Windows 適用的 UDF Reader 至光碟。當您插入光碟至光碟機時，讀取程式將自動詢問您是否要安裝。     </ul>
+    <li><a name="91467"> </a><strong>關閉成 UDF v.1.5：</strong>此選項將關閉階段作業，但將光碟保留為 UDF v.1.5 格式。您可以在具備以下配置的電腦中讀取此光碟：    <ul>
+      <li><a name="91469"> </a>安裝 DirectCD 5.0 的 CD-R 或 CD-RW 光碟機。      <li><a name="91473"> </a>安裝與 UDF v.1.5 相容的 CD-R 或 CD-RW 光碟機。當您使用 DirectCD 製作光碟時，它會自動複製 Windows 適用的 UDF Reader 至光碟。當您插入光碟至光碟機時，讀取程式將自動詢問您是否要安裝。       <li><a name="91477"> </a>大部分  CD-ROM 光碟機是和 UDF v.1.5 相容的。當您使用 DirectCD 製作光碟時，它會自動複製 Windows 適用的 UDF Reader 至光碟。當您插入光碟到光碟機時，讀取程式將自動詢問您是否要安裝它。     </ul>
+    <li><a name="1058717"> </a><strong>關閉成在任何電腦中讀取:</strong>此選項將關閉光碟為 ISO 9660 標準。在 Windows 和其他作業系統，像是 Unix、Linux、和 Macintosh，的 CD-ROM 光碟機可以讀取該光碟。不需要讀取程式讀取光碟。  </ul>
+  </ul>
+
+<p>
+  <a name="1058721"> </a>  關於跳出選項的更多資訊，請參閱<a href="directcd.htm#91372">比較 CD-R 跳出選項</a>。</p>
+
+
+  <a name="91491"> </a>  <h4>讀取 CD-RW 光碟</h4>
+
+<p>
+  <a name="91497"> </a>  只有 CD-RW 光碟機和 MultiRead CD-ROM 光碟機可以讀取 CDRW 光碟。</p>
+
+
+  <a name="91499"> </a>  <h4>讀取 DVD-R 光碟</h4>
+
+<p>
+  <a name="91505"> </a>  DVD-R 光碟機有不同的類型，因此各種類型的 DVD-R 光碟機只能讀取專門為其製造的 DVD-R 光碟。例如，僅 DVD-RW 光碟機能讀取 DVD-RW 光碟，同時僅 DVD+RW 光碟機能夠讀取 DVD+RW 光碟。</p>
+
+
+  <hr>
+  <a name="91509"> </a>  <h3>新增和消除檔案</h3>
+
+<p>
+  <a name="91511"> </a>  當您將檔案複製到光碟之後，您可以新增更多的檔案或清除檔案。</p>
+
+
+  <a name="91515"> </a>  <h4>新增更多檔案至 Easy CD Creator CD-R 光碟</h4>
+
+<p>
+  <a name="91539"> </a>  若您正使用以「關閉階段作業」和「保留光碟開啟」選項的 Easy CD Creator 製作的 CD-R 光碟，在可以將更多檔案新增到光碟之前，您必須讓光碟成為可寫入的。</p>
+
+
+<p>
+  <a name="91541"> </a>  要新增更多檔案到 Easy CD Creator CD-R 光碟：</p>
+
+<ol type="1">
+  <li value="1"><a name="91543"> </a>請將光碟插入您的光碟燒錄器中。  <li value="2"><a name="91545"> </a>請在 DirectCD 主要視窗上的「選取光碟」下拉清單框，選取您要的光碟燒錄器。  <li value="3"><a name="91549"> </a>按一下<strong>製作可寫入</strong>。「製作可寫入」對話框會出現。  <li value="4"><a name="91551"> </a>若需要，請鍵入新「標籤」。    <dl>
+      <dt><a name="91553"> </a>光碟標籤最多可到 11 字元。您無法在標籤中使用下列字元： \ / : ; * ? &quot; &lt; &gt; | + = . , [ ]。</dt>
+    </dl>
+  <li value="5"><a name="91555"> </a>按一下<strong>「製作可寫入」</strong>並等待直到「光碟就緒」對話框出現。</ol>
+
+<p>
+  <a name="91561"> </a>  現在您可以使用 Windows 檔案總管或其他的 Windows 程式來新增更多的檔案。請參閱<a href="directcd.htm#91234">複製方法</a>。</p>
+
+
+  <a name="91563"> </a>  <h4>新增更多檔案至所有其他光碟</h4>
+
+<p>
+  <a name="91583"> </a>  若您之前使用 DirectCD 將 CD-R、CD-R 或 DVD-R 光碟格式化，您可以新增更多檔案直到光碟已滿。 </p>
+
+
+<p>
+  <a name="91589"> </a>  若您正使用以「關閉階段作業」和「保留光碟開啟」選項的 Easy CD Creator 製作的 CD-R 光碟，請參閱 <a href="directcd.htm#91515">新增更多檔案至 Easy CD Creator CD-R 光碟</a>。</p>
+
+
+<p>
+  <a name="91591"> </a>  要新增更多檔案至光碟：</p>
+
+<ol type="1">
+  <li value="1"><a name="91593"> </a>請將光碟插入您的光碟燒錄器中。  <li value="2"><a name="91599"> </a>若您選取「顯示光碟就緒通知」選項，請等待「光碟就緒」對話框顯示並按一下<strong>確定</strong>。請參閱<a href="directcd.htm#90910">變更 DirectCD 的選項</a>。  <li value="3"><a name="91605"> </a>繼續複製檔案至光碟。請參閱<a href="directcd.htm#91234">複製方法</a>。</ol>
+
+  <a name="91609"> </a>  <h4>消除光碟</h4>
+
+<p>
+  <a name="91635"> </a>  您可以使用 CD-RW 和 DVD-R 光碟上的「消除光碟」功能將檔案列示在光碟的內部目錄消除，讓檔案無法存取。在可以複製檔案至光碟前，您必須再次格式化光碟。請參閱<a href="directcd.htm#91042">第一次複製檔案到 CD-RW 光碟</a>和<a href="directcd.htm#91142">第一次複製檔案至 DVD-R 光碟</a>。</p>
+
+
+  <a name="91638"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 您無法使用在 CD-R 光碟的「消除光碟」功能。 </td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="91640"> </a>  要消除光碟的內容：</p>
+
+<ol type="1">
+  <li value="1"><a name="91642"> </a>請將光碟插入您的光碟燒錄器中。  <li value="2"><a name="91644"> </a>請在 DirectCD 主要視窗上的「選取光碟」下拉清單框，選取您要的光碟燒錄器。  <li value="3"><a name="91646"> </a>按一下<strong>消除光碟</strong>。    <dl>
+      <dt><a name="91648"> </a>DirectCD 會確認您是否要刪除所有光碟上的資料而消除作業要耗時數分鐘來完成。</dt>
+    </dl>
+  <li value="4"><a name="91650"> </a>請按一下<strong>是</strong>確認您要清除光碟。DirectCD 會消除整個光碟的內容。</ol>
+
+  <a name="91654"> </a>  <h4>刪除個別的檔案</h4>
+
+<p>
+  <a name="91688"> </a>  您可以使用 Windows 檔案總管從光碟中刪除個別的檔案。當您從 CD-RW 或 DVD-R 光碟刪除檔案時，您可以在光碟上釋放空間。 </p>
+
+
+<p>
+  <a name="91690"> </a>  當您從 CD-R 光碟刪除檔案時，您僅能刪除檔案列示所在的內部目錄。您無法再看見光碟中的檔案，但您未實際地釋放光碟空間。</p>
+
+
+<p>
+  <a name="91692"> </a>  要刪除個別檔案：</p>
+
+<ol type="1">
+  <li value="1"><a name="91694"> </a>請將光碟插入您的光碟燒錄器中。  <li value="2"><a name="91696"> </a>在 Windows 檔案總管中，在您要刪除的檔案上按一下右鍵。  <li value="3"><a name="91698"> </a>請從快顯功能表選取<strong>刪除</strong>。檔案總管會確認您要刪除選取的檔案。  <li value="4"><a name="91700"> </a>按一下<strong>是</strong>刪除選取的檔案。</ol>
+
+  <hr>
+  <a name="91704"> </a>  <h3>檢查光碟問題</h3>
+
+<p>
+  <a name="91710"> </a>  若光碟運作不正常，ScanDisc 可讓您從與 DirectCD 建立的光碟恢復檔案若光碟運作不正常。ScanDisc 讓您有機會恢復數種檔案類型，包括：</p>
+
+<ul>
+  <li><a name="91712"> </a><strong>在 Windows 檔案總管無法見到的檔案：</strong>檔案目錄資訊完成前，寫入程序會中斷，但大部分的檔案或全部檔案會寫入至光碟。這表示檔案可能在光碟，但 Windows 檔案總管無法看見它們。  <li><a name="91714"> </a><strong>受損檔案：</strong>因為光碟損壞，檔案有無法讀取的區段。  <li><a name="91716"> </a><strong>遺失檔案：</strong>完成的檔案沒有與它們相關的檔名。它們可能是您從光碟刪除的檔案。</ul>
+
+<p>
+  <a name="91718"> </a>  某些檔案可能受損嚴重以致於 ScanDisc 無法將它們恢復。ScanDisc 嘗試報告此類檔案的名稱。</p>
+
+
+<p>
+  <a name="91720"> </a>  ScanDisc 可以修復一個受損的光碟，讓它們可以再度使用。 </p>
+
+
+<p>
+  <a name="91726"> </a>  請使用 ScanDisc，當下列情形與在燒錄器中的 CD-R、CDRW，或 DVD-R 光碟發生時：</p>
+
+<ul>
+  <li><a name="91728"> </a>您無法使用 Windows 檔案總管查閱某些或任何在光碟上的檔案。  <li><a name="91730"> </a>您無法利用用來建立檔案的軟體來開啟光碟中的檔案。  <li><a name="91732"> </a>將檔案寫入到光碟的程序將因系統或電源失敗而中斷。  <li><a name="91734"> </a>DirectCD 報告「<code>無法辨識資料」</code>的光碟狀態。</ul>
+
+  <a name="91736"> </a>  <h4>起始 ScanDisc</h4>
+
+<p>
+  <a name="91744"> </a>  要起始 ScanDisc：</p>
+
+<ol type="1">
+  <li value="1"><a name="91746"> </a>請將光碟插入您的光碟燒錄器中。  <li value="2"><a name="91752"> </a>從 DirectCD 主要視窗，請按一下<strong>光碟公用程式</strong>。「公用程式」對話框會出現。  <li value="3"><a name="91758"> </a>請按一下<strong>ScanDisc</strong>。ScanDisc 對話框會出現。  <li value="4"><a name="91768"> </a>按一下<strong>掃描</strong> 以起始 ScanDisc 流程。ScanDisc 開始檢查光碟且 ScanDisc 進度對話框出現。    <dl>
+      <dt><a name="91772"> </a>若 ScanDisc 在光碟上找到問題，它將詢問您是否要掃瞄光碟作為所需的資訊將檔案恢復並修復光碟。</dt>
+    </dl>
+  <li value="5"><a name="91774"> </a>請按一下<strong>是</strong>。     <dl>
+      <dt><a name="91784"> </a>ScanDisc 開始掃瞄光碟且 ScanDisc 進度對話框會出現。要取得「狀態」的資訊，請參照「線上說明」。</dt>
+      <dt><a name="91792"> </a>若 ScanDisc 在光碟找到您可以恢復的檔案，它將詢問您是否要恢復它們。請參閱<a href="directcd.htm#91866">恢復檔案</a>。</dt>
+      <dt><a name="91798"> </a>若 ScanDisc 無法找到要恢復檔案，將繼續掃描流程。</dt>
+    </dl>
+</ol>
+
+  <a name="91800"> </a>  <h4>瞭解 ScanDisc 流程</h4>
+
+<p>
+  <a name="91812"> </a>  在起始 ScanDisc 之後，將讀取您的光碟、查閱特定問題並顯示下列程序步驟中的進度：</p>
+
+<ol type="1">
+  <li value="1"><a name="91816"> </a><strong>檢查光碟：</strong>ScanDisc 檢查是否可以讀取光碟，也就是說，是否可以查看到在光碟上的檔案和資料夾清單。  <li value="2"><a name="91818"> </a><strong>取得光碟資訊：</strong>若 ScanDisc 無法看見光碟上的檔案和資料夾，將收集關於光碟的資訊。這將耗時數分鐘或更多。  <ol type="a">
+    <li><a name="91824"> </a>收集資訊之後，ScanDisc 將詢問您是否恢復光碟上的檔案。若您需要存取檔案，<em>強烈建議</em>您要做此動作。請參閱<a href="directcd.htm#91866">恢復檔案</a>。    <li><a name="91826"> </a>若您決定要恢復檔案，ScanDisc 可讓您選取要恢復的資料夾和檔案及您要複製它們的位置。    <li><a name="91834"> </a>若 ScanDisc 在恢復過程時找到受損的檔案，將顯示已恢復的受損檔案清單。請參閱<a href="directcd.htm#91941">恢復遺失檔案</a>。  </ol>
+  <li value="3"><a name="91842"> </a><strong>尋找遺失檔案：</strong>ScanDisc 將尋找遺失的檔案並讓您將它找到的任何遺失檔複製到另一個位置。請參閱<a href="directcd.htm#91941">恢復遺失檔案</a>。  <li value="4"><a name="91848"> </a><strong>修復光碟：</strong>ScanDisc 嘗試修復光碟讓您可再使用它。修復之後，曾在光碟上的檔案可能無法再使用，且光碟可能只會提供較少的空間讓新檔案使用。ScanDisc 可能無法修復嚴重損壞的光碟。請參閱<a href="directcd.htm#1056297">修復光碟</a>。  <li value="5"><a name="91854"> </a><strong>檢查檔案完整性：</strong>ScanDisc 尋找受損的檔案。若找不到，ScanDisc 會報告已完成。  <ol type="a">
+    <li><a name="1058727"> </a>若找到受損的檔案，將詢問您是否將受損檔案複製到另一個位置 (如硬碟或軟碟)。ScanDisc 無法修復受損檔案，每次您在光碟上執行 ScanDisc 時都會報告這些檔案。請參閱<a href="directcd.htm#92048">修復受損檔案</a>。    <li><a name="1058731"> </a>複製受損檔案之後，ScanDisc 會報告已完成。  </ol>
+</ol>
+
+  <a name="91866"> </a>  <h4>恢復檔案</h4>
+
+<p>
+  <a name="91888"> </a>  若 ScanDisc 發現光碟有問題且在光碟上有可恢復的檔案，它將詢問您是否要嘗試從光碟恢復檔案。<em>強烈建議</em>將您需要的資料檔案恢復。若沒有，在 ScanDisc 程序中將光碟修復之後，檔案可能無法存取。</p>
+
+
+<p>
+  <a name="91890"> </a>  要恢復檔案：</p>
+
+<ol type="1">
+  <li value="1"><a name="91894"> </a>當 ScanDisc 詢問您是否嘗試恢復檔案，請按一下<strong>是</strong> 。「檔案恢復」對話框會出現。  <li value="2"><a name="91898"> </a>從「來源資料夾」清單中，選取您要恢復的檔案資料夾。    <dl>
+      <dt><a name="91900"> </a>依預設值，會選取列示的所有檔案和資料夾。</dt>
+    </dl>
+  <li value="3"><a name="91904"> </a>從「來源檔案」清單中，取消選取您<em>不要</em>恢復的檔案。   <li value="4"><a name="91908"> </a>從「目的地光碟機」下拉清單框，選取您要複製檔案的位置。     <dl>
+      <dt><a name="91910"> </a>您可以選取電腦上的任何光碟機，除了您正在恢復檔案的光碟燒錄器。若您要將檔案複製到另一個您網路上的電腦，您必須先對映光碟機。請參照您作業系統關於對映光碟機的文件。</dt>
+    </dl>
+  <li value="5"><a name="91914"> </a>從「目的地資料夾」清單，選取您要複製檔案的資料夾。    <dl>
+      <dt><a name="91919"> </a>若您要建立一個新資料夾，請按一下<strong>新資料夾</strong><img src="images/dcd_bas3.jpg" height="26" width="29" alt="">
+ 並<strong>鍵</strong>入資料夾的名稱。</dt>
+    </dl>
+  <li value="6"><a name="91921"> </a>按一下<strong>複製</strong>。     <dl>
+      <dt><a name="91923"> </a>ScanDisc 複製選取檔案到您選取的位置且「檔案複製進度」對話框會出現。 </dt>
+      <dt><a name="91925"> </a>若 ScanDisc 找到受損檔案，將列示出檔案名稱。</dt>
+    </dl>
+  <li value="7"><a name="91929"> </a>按一下<strong>完成</strong>。「檔案恢復」對話框會出現。  <li value="8"><a name="91931"> </a>依需要重複步驟 2-7 多次，來複製光碟中您所需的所有檔案。  <li value="9"><a name="91935"> </a>從檔案恢復對話框，按一下<strong>完成</strong>以進行修復流程。</ol>
+
+  <a name="91941"> </a>  <h4>恢復遺失檔案</h4>
+
+<p>
+  <a name="91961"> </a>  若 ScanDisc 在恢復程序時找到遺失的檔案，將詢問您是否要恢復檔案。 </p>
+
+
+<p>
+  <a name="91963"> </a>  <em>強烈建議</em>恢復您需要資料的所有檔案。若沒有，在 ScanDisc 程序中將光碟修復之後，檔案可能無法存取。</p>
+
+
+<p>
+  <a name="91965"> </a>  要恢復遺失檔案：</p>
+
+<ol type="1">
+  <li value="1"><a name="91969"> </a>按一下<strong>是</strong>當 ScanDisc 告知您找到沒有檔名的檔案。「選取目的地」對話框會出現。  <li value="2"><a name="91973"> </a>從「目的地光碟機」下拉清單框，選取您要複製檔案的位置。    <dl>
+      <dt><a name="91975"> </a>您可以選取電腦上的任何光碟機，除了您正在恢復檔案的光碟燒錄器。若您要將檔案複製到另一個您網路上的電腦，您必須先對映光碟機。請參照您作業系統關於對映光碟機的文件。</dt>
+    </dl>
+  <li value="3"><a name="91979"> </a>從「目的地資料夾」清單，選取您要複製檔案的資料夾。  <li value="4"><a name="91983"> </a>按一下<strong>複製</strong>。「檔案複製進度」對話框會出現並顯示 ScanDisc 的進度。     <dl>
+      <dt><a name="91987"> </a>ScanDisc 將遺失檔案複製到您選取的位置。遺失檔案是給定唯一的，依序將檔名編號開始為<em>sd000001.rec</em>。</dt>
+      <dt><a name="91997"> </a>遺失檔案可能已損壞。若 ScanDisc 找到受損的檔案將它們以特定的名稱列示在 (<em>sd000001.rec</em>)「受損檔案」對話框。ScanDisc 將受損的遺失檔案複製到您選取的位置，但資料無法讀取的地方將新增空白空間。您用來建立原始應用程式的這些檔案您仍然可以開啟，或您可以嘗試別的方法。請參閱<a href="directcd.htm#1056297">修復光碟</a>。</dt>
+    </dl>
+  <li value="5"><a name="92001"> </a>按一下<strong>完成</strong>以進行修復流程。訊息會出現讓您存取關於遺失檔案的存取資訊。  <li value="6"><a name="92007"> </a>按一下<strong>繼續</strong>以繼續 ScanDisc 流程。請參閱<a href="directcd.htm#1056297">修復光碟</a>。</ol>
+
+  <a name="1056297"> </a>  <h4>修復光碟</h4>
+
+<p>
+  <a name="1056305"> </a>  讓您修復使用 DirectCD 製作的受損光碟中的檔案，ScanDisc 將詢問您是否要修復光碟讓它成為可用。若您按一下「是」，ScanDisc 會嘗試將光碟變為可用。 </p>
+
+
+  <a name="92034"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="注意"></td>
+      <td valign="top" align="left"><strong>注意﹕</strong> 修復光碟之後，光碟上的檔案將無法再存取。ScanDisc 無法修復所有受損光碟。</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="92036"> </a>  要修復光碟： </p>
+
+<ol type="1">
+  <li value="1"><a name="92040"> </a>按一下<strong>是</strong>，當 ScanDisc 詢問您是否要修復光碟。ScanDisc 修復光碟且「ScanDisc 進度」對話框會出現。    <dl>
+      <dt><a name="92042"> </a>完成修復之後，ScanDisc 將檢查光碟上檔案的完整性。</dt>
+    </dl>
+  <li value="2"><a name="92044"> </a>按一下<strong>完成</strong>。</ol>
+
+  <a name="92048"> </a>  <h4>修復受損檔案</h4>
+
+<p>
+  <a name="92072"> </a>  ScanDisc 修復光碟之後，將為受損檔案檢查光碟上每個檔案的完整性。若找到受損的檔案，將詢問您是否將受損檔案複製至另一個位置 (如硬碟或軟碟)。</p>
+
+
+<p>
+  <a name="92074"> </a>  要恢復受損檔案：</p>
+
+<ol type="1">
+  <li value="1"><a name="92080"> </a>按一下<strong>是</strong>，當 ScanDisc 告知您已找到受損的檔案。「選取目的地」對話框會出現。  <li value="2"><a name="92084"> </a>從「目的地光碟機」下拉清單框，選取您要複製檔案的位置。    <dl>
+      <dt><a name="92086"> </a>您可以選取電腦上的任何光碟機，除了您正在恢復檔案的光碟燒錄器。若您要將檔案複製到另一個您網路上的電腦，您必須先對映光碟機。請參照您作業系統關於對映光碟機的文件。</dt>
+    </dl>
+  <li value="3"><a name="92090"> </a>從「目的地資料夾」清單，選取您要複製檔案的資料夾。    <dl>
+      <dt><a name="92095"> </a>若您要建立一個新資料夾，請按一下<strong>新資料夾</strong> <img src="images/dcd_bas6.jpg" height="27" width="26" alt="">
+ 並鍵入資料夾名稱。</dt>
+    </dl>
+  <li value="4"><a name="92099"> </a>按一下<strong>複製</strong>。「檔案複製進度」對話框會出現並顯示 ScanDisc 的進度。   <li value="5"><a name="92105"> </a>按一下<strong>完成</strong>以進行修復流程。受損檔案對話框顯示列示出複製的受損檔案。  <li value="6"><a name="92107"> </a>請按一下<strong>繼續</strong>，以繼續 ScanDisc 流程。    <dl>
+      <dt><a name="92111"> </a>若還有 ScanDisc 無法恢復的任何檔案，「無法恢復」對話框將與檔案清單一同出現。</dt>
+      <dt><a name="92115"> </a>「ScanDisc 進度」對話框會出現顯示 ScanDisc 流程已完成。</dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="1057894"> </a>  </p>
+
+<hr>
+
+<p><a href="index.htm">返回內容頁</a></p>
+
+</body>
+</html>

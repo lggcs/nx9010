@@ -1,0 +1,13 @@
+body{font-family: Verdana,sans-serif; color: #000000; background-color:#FFFFFF; font-size: 8.5pt; margin-left: 5.0em}
+h1{font-size: 11pt; margin: 0em}
+h2{font-size: 9pt; margin-top: 3em; margin-bottom: 0em; margin-right: 0em; margin-left: 0em;}
+p{margin-top: 1em; margin-bottom: 0em}
+ol{line-height: 1.0em; margin-top: 1em}
+ul{margin-top: 1.0em; list-style: disc}
+li{margin-bottom: 1.0em}
+div{width: 50.0em}
+table{font-family: Verdana,sans-serif; color: #000000; background-color:#FFFFFF; font-size: 8.5pt; border-width: 5px; border-color: #000000}
+p.fp{margin-top: 0em} /* For first paragraphs after <h2> */
+p.ip{margin-top: 1em} /* For internal paragraphs in ordered lists <ol> */
+p.ll{margin-top: 0em; margin-bottom: 0em} /*For link lists*/
+hr{height: 1px}

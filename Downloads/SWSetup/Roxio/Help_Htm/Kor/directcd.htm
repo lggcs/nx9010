@@ -1,0 +1,731 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=EUC-KR">
+<meta name="GENERATOR" content="Quadralay WebWorks Publisher Professional Edition 6.0.5">
+<meta name="TEMPLATEBASE" content="Roxio Generic HTML 1.0">
+<meta name="TEMPLATEVERSION" content="5.2.2">
+<meta name="LASTUPDATED" content="02/22/02 13:45:03">
+<meta name="SUBJECT" content="Software">
+<meta name="REVISION" content="A01">
+<link rel="stylesheet" type="text/css" href="roxio.css">
+<title>DirectCD 사용하여 데이터 디스크 만들기</title>
+</head>
+
+<body bgcolor="#FFFFFF">
+
+<p><a href="index.htm">목차 페이지로 돌아가기</a></p>
+
+
+<p><br clear="all"></p>
+
+<a name="575338"> </a><h2>DirectCD 사용하여 데이터 디스크 만들기</h2>
+
+<p> <a href="directcd.htm#575345">DirectCD 시작하기</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#575387">CD-R 및 CD-RW 기술 이해하기</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#575428">DirectCD 용도</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#575458">DirectCD 시작</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#575477">DirectCD 주 창 이해하기</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#575584">DirectCD 옵션 변경</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#575645">CD에 파일 복사하기</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#575949">CD 꺼내기</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#576090">CD 읽기</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#1058008">파일 추가 및 지우기</a>
+
+
+<strong>&middot;</strong>  <a href="directcd.htm#576378">문제 확인을 위한 CD 검사</a>
+
+
+</p>
+
+  <hr>
+  <a name="575345"> </a>  <h3>DirectCD 시작하기</h3>
+
+<p>
+  <a name="575349"> </a>  DirectCD는 플로피 디스크나 이동식 드라이브에 파일을 복사하는 방식과 거의 동일하게 파일을 직접 복사할 수 있도록 기록 가능한 CD(CD-R), 재기록 가능한 CD(CD-RW) 또는 기록 가능한 DVD 디스크를 포맷합니다. 그런 다음 사용자는 Windows 탐색기나 드라이브 문자로부터 읽거나 드라이브 문자에 기록할 수 있는 다른 프로그램을 사용하여 파일을 CD에 복사할 수 있습니다. </p>
+
+
+<p>
+  <a name="575351"> </a>  DirectCD는 UDF v.1.5 기반 파일 시스템을 제공하고 패킷 쓰기 기술을 사용하여 데이터를 CD에 기록합니다. 이러한 파일 시스템은 CD 레코더에 대한 드라이브 문자 액세스를 제공합니다. </p>
+
+
+<p>
+  <a name="575383"> </a>  CD가 포맷된 후 Windows 탐색기에서 끌어다 놓기 및 다른 방법을 사용하여 파일을 CD에 복사할 수 있습니다. <a href="directcd.htm#575908">복사 방법</a>을 참조하십시오.</p>
+
+
+  <hr>
+  <a name="575387"> </a>  <h3>CD-R 및 CD-RW 기술 이해하기</h3>
+
+<p>
+  <a name="575389"> </a>  데이터 CD를 처음 만드는 사용자의 이해를 돕기 위한 관련 용어와 기술이 다음 세션에 나옵니다.</p>
+
+
+  <a name="575391"> </a>  <h4>재기록 가능한 CD 기술에 대한 정보</h4>
+
+<p>
+  <a name="575397"> </a>  재기록 가능한 CD 드라이브가 있는 경우에는 다음과 같은 두 가지 유형의 CD를 사용하여 원하는 CD를 만들 수 있습니다. </p>
+
+<ul>
+  <li><a name="575399"> </a>기록 가능한 CD (CD-R) 디스크  <li><a name="575401"> </a>재기록 가능한 CD (CD-RW) 디스크</ul>
+
+<p>
+  <a name="575403"> </a>  CD-RW는 CD-R과 마찬가지로 CD에 정보를 기록할 수 있는 기술입니다. 차이점은 CD-RW의 경우 CD 내용을 지우고 새 정보를 다시 기록할 수 있다는 점입니다. CD 용도에 따라 각 종류의 CD는 서로 다른 장점을 제공합니다. </p>
+
+
+  <a name="575406"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong>  CD-RW 및 MultiRead CD-ROM 드라이브만 CD-RW 디스크를 읽을 수 있고 CD-RW 드라이브만 CD-RW 디스크에 데이터를 기록할 수 있습니다.</td>
+    </tr>
+  </table>
+
+
+  <a name="575408"> </a>  <h4>UDF v.1.5에 대한 정보</h4>
+
+<p>
+  <a name="575416"> </a>  Universal Disk Format 버전 1.5는 컴퓨터 시스템에서 CD 레코더를 논리 장치처럼 사용할 수 있게 해주는 파일 시스템 표준입니다. 즉, UDF를 사용하면 플로피 디스크나 하드 디스크로부터 파일을 읽거나 기록하는 것처럼 CD 레코더에 들어 있는 CD로부터 파일을 읽거나 기록할 수 있습니다. </p>
+
+
+<p>
+  <a name="1065737"> </a>  DirectCD 5.0이 설치된 경우, UDF v.1.5 형식 CD를 읽으려면 UDF Reader를 설치해야 합니다. DirectCD를 사용하여 CD를 만들면 Windows용 UDF Reader가 CD에 자동으로 복사됩니다. CD를 드라이브에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다. </p>
+
+
+<p>
+  <a name="1065741"> </a>  UDF v.1.5 호환 리더는 일반적으로 사용되는 운영 체제에서 사용할 수 있으며 CD 레코더에서 UDF v.1.5 형식 CD를 읽으려면 이러한 UDF v.1.5 호환 리더를 설치해야 합니다. </p>
+
+
+  <hr>
+  <a name="575428"> </a>  <h3>DirectCD 용도</h3>
+
+<p>
+  <a name="575432"> </a>  DirectCD를 사용하면 가장 간단하게 데이터 파일을 CD에 직접 복사할 수 있습니다. 다음은 DirectCD가 사용되는 몇 가지 예제입니다.</p>
+
+<ul>
+  <li><a name="575434"> </a>데이터 압축 보관  <li><a name="575436"> </a>하드 디스크 백업  <li><a name="575438"> </a>지역 사무소에 정보 분산  <li><a name="575440"> </a>다른 Windows 시스템으로 데이터 전송 및 배포  <li><a name="575442"> </a>데이터베이스 배포</ul>
+
+<p>
+  <a name="575446"> </a>  다음과 같은 CD를 만들려면 Easy CD Creator와 같은 CD 마스터링 소프트웨어를 사용해야 합니다. </p>
+
+<ul>
+  <li><a name="575448"> </a>공장에서 대량으로 복제하기 이전의 CD 테스트 복사  <li><a name="575450"> </a>DOS 또는 Windows 3.x와 같이 서로 다른 운영 체제에서 읽을 수 있는 CD  <li><a name="575452"> </a>음악 CD  <li><a name="575454"> </a>특수 데이터 CD (예: 향상된 CD)</ul>
+
+<p>
+  <a name="575456"> </a>  자세한 내용은 CD 마스터링 소프트웨어의 온라인 도움말을 참조하십시오. </p>
+
+
+  <hr>
+  <a name="575458"> </a>  <h3>DirectCD 시작</h3>
+
+<p>
+  <a name="575464"> </a>  파일을 CD에 복사할 수 있도록 다음 방법 중 하나를 선택하여 DirectCD를 시작하십시오.</p>
+
+<ul>
+  <li><a name="575466"> </a>Easy CD Creator Project Selector 창에서 <strong>데이터 CD 만들기</strong>를 누른 후 <strong>DirectCD</strong>를 누릅니다.  <li><a name="575468"> </a>Windows의 작업 표시줄에서<strong>시작</strong>을 선택한 후 <strong>프로그램</strong>을 가리킵니다. 그 다음 <strong>Roxio Easy CD Creator 5</strong>, <strong>Applications</strong>을 차례대로 가리킨 후 <strong>DirectCD Format Utility</strong>를 선택합니다.   <li><a name="575471"> </a>Windows 작업 표시줄에서 DirectCD 아이콘 <img src="images/dcd_bas4.jpg" height="35" width="38" alt="">
+을 두 번 누릅니다.   <li><a name="575473"> </a>DirectCD나 다른 UDF v.1.5 호환 프로그램으로 포맷된 CD-R, CD-RW 또는 기록 가능한 DVD 디스크를 CD 레코더에 넣습니다. 잠시 후 CD 준비됨 대화 상자가 나타나면 드라이브 문자로부터 읽거나 드라이브 문자에 기록할 수 있는 프로그램을 사용하여 파일을 읽거나 기록할 수 있습니다. </ul>
+
+<p>
+  <a name="575475"> </a>  끌어서 놓기 파일 복사에 사용할 CD를 준비할 수 있는 DirectCD 주 창이 나타납니다. </p>
+
+
+  <hr>
+  <a name="575477"> </a>  <h3>DirectCD 주 창 이해하기</h3>
+
+<p>
+  <a name="575500"> </a>  DirectCD 주 창에서는 DirectCD 기능에 액세스할 수 있으며 선택한 CD 레코더와 CD에 대한 정보가 표시됩니다. 여기서 파일 복사를 위한 CD를 포맷할 수 있습니다. CD를 포맷한 후 Windows 탐색기나 다른 Windows 프로그램을 사용하여 파일을 CD에 복사할 수 있습니다. <a href="directcd.htm#575908">복사 방법</a>을 참조하십시오.</p>
+
+
+<p>
+  <a name="1064410"> </a>  <img src="images/dcd_bas5.jpg" height="285" width="401" alt="">
+</p>
+
+<ul>
+  <li><a name="575502"> </a><strong>CD 선택:</strong> 사용할 CD가 들어 있는 CD 레코더를 선택합니다. 한 개의 CD 레코더만 설치되어 있는 경우에는 그 CD 레코더가 자동으로 선택됩니다. 사용하려는 CD 레코더가 목록에 없는 경우 레코더가 제대로 설치되었는지 확인하거나 Roxio 웹 사이트를 방문하여 드라이브 지원 업데이트를 확인하십시오.  <li><a name="575504"> </a><strong>CD 정보:</strong> 선택한 CD 레코더에 들어 있는 CD에 대한 다음과 같은 정보를 표시합니다.   <ul>
+    <li><a name="575508"> </a><strong>상태:</strong> 현재 CD 상태. 상태와 유형에 관한 정보는 온라인 도움말을 참조하십시오.     <li><a name="575510"> </a><strong>라벨:</strong> CD 식별 이름    <li><a name="575512"> </a><strong>사용 가능한 공간:</strong> CD에서 사용할 수 있는 공간의 크기(MB 단위)    <li><a name="575514"> </a><strong>전체 공간:</strong> CD에 저장할 수 있는 데이터의 크기(MB 단위)    <li><a name="575518"> </a><strong>종류:</strong> CD 유형상태와 종류에 관한 정보는 온라인 도움말을 참조하십시오.     <li><a name="575520"> </a><strong>압축됨:</strong> CD 압축 상태(예 또는 아니오)    <li><a name="575522"> </a><strong>사용됨:</strong> 현재 CD를 사용 중인 프로그램  </ul>
+  <li><a name="575538"> </a><strong>CD 포맷:</strong> 사용하지 않은 새 CD를 포맷할 수 있는 포맷 대화 상자를 표시합니다. CD 포맷은 파일을 CD에 기록할 수 있게 준비하는 프로세스입니다. 또한 이미 사용한 CD-RW 또는 기록 가능한 DVD 디스크도 포맷할 수 있는데, 이 경우 CD에 들어 있는 기존 파일은 사용할 수 없게 됩니다. <a href="directcd.htm#575651">CD-R 디스크에 처음으로 파일 복사</a>, <a href="directcd.htm#575716">CD-RW 디스크에 처음으로 파일 복사</a>, <a href="directcd.htm#1066010">기록 가능한 DVD 디스크에 처음으로 파일 복사</a>를 참조하십시오.  <li><a name="575550"> </a><strong>꺼내기:</strong> 현재 선택되어 있는 CD 레코더에서 CD를 꺼냅니다. CD 유형과 선택한 옵션에 따라 꺼내기 옵션 대화 상자가 나타날 수도 있습니다. <a href="directcd.htm#575955">CD-R 디스크 꺼내기</a>, <a href="directcd.htm#1066181">CD-RW 또는 기록 가능한 DVD 디스크 꺼내기</a>를 참조하십시오.  <li><a name="575558"> </a><strong>CD 유틸리티:</strong> ScanDisc 유틸리티에 액세스할 수 있는 유틸리티 대화 상자를 표시합니다. <a href="directcd.htm#576378">문제 확인을 위한 CD 검사</a>를 참조하십시오.  <li><a name="575564"> </a><strong>CD 지우기:</strong> CD-RW 또는 기록 가능한 DVD 디스크의 내용을 지워서 사용 가능한 빈 공간을 늘릴 수 있게 합니다. <a href="directcd.htm#576283">CD 지우기</a>를 참조하십시오.  <li><a name="575570"> </a><strong>기록 가능하도록 만들기:</strong> Easy CD Creator 및 세션 닫고 CD 연 상태로 옵션을 사용하여 만든 CD-R 디스크에 파일을 추가할 수 있습니다. 파일을 추가하기 전에 먼저 CD를 기록 가능하도록 만들어야 합니다. <a href="directcd.htm#576189">Easy CD Creator CD-R 디스크에 파일 추가</a>를 참조하십시오.  <li><a name="575572"> </a><strong>웹 검사:</strong> 컴퓨터의 인터넷 브라우저를 시작하여 자동으로 소프트웨어 업데이트 웹 사이트로 이동합니다.   <li><a name="575578"> </a><strong>옵션:</strong> DirectCD 옵션을 변경할 수 있는 옵션 대화 상자를 표시합니다. <a href="directcd.htm#575584">DirectCD 옵션 변경</a>을 참조하십시오.</ul>
+
+  <hr>
+  <a name="575584"> </a>  <h3>DirectCD 옵션 변경</h3>
+
+<p>
+  <a name="575610"> </a>  DirectCD에서는 다양한 옵션들을 사용자 정의할 수 있습니다. </p>
+
+
+<p>
+  <a name="575612"> </a>  옵션을 변경하려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="575616"> </a>DirectCD 창의 CD 선택 드롭다운 목록 상자에서 사용할 CD 레코더를 선택합니다.   <li value="2"><a name="575621"> </a><strong>옵션</strong>을 누릅니다. 그러면 옵션 대화 상자가 나타납니다.</ol>
+
+<p>
+  <a name="1064414"> </a>  <img src="images/dcd_bas2.jpg" height="372" width="543" alt="">
+ </p>
+
+<ol type="1">
+  <li value="3"><a name="1064419"> </a>필요한 만큼 옵션을 변경합니다.     <dl>
+      <dt><a name="1064480"> </a>다음 옵션들은 이 컴퓨터에서 DirectCD를 사용할 때마다 적용됩니다.</dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="1064484"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="1064422"> </a>설정</th>
+    <th align="left" valign="top"><a name="1064424"> </a>설명</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064426"> </a>CD 준비 알림 표시</td>
+    <td align="left" valign="top"><a name="1064428"> </a>이 옵션을 선택하면 CD를 사용할 준비가 완료되었음을 알려주는 CD 준비됨 대화 상자가 나타납니다. 따라서 DirectCD를 사용하여 포맷한 CD를 CD 레코더에 넣을 때 해당 CD에 대한 직접 읽기 및 쓰기 액세스가 가능하다는 것을 알 수 있습니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064430"> </a>꺼낸 CD 알림 표시</td>
+    <td align="left" valign="top"><a name="1064432"> </a>이 옵션을 선택하면 DirectCD를 사용하여 CD를 꺼낼 때마다 CD 꺼냄 대화 상자가 나타납니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064434"> </a>작업 표시줄에 아이콘 표시</td>
+    <td align="left" valign="top"><a name="1064440"> </a>이 옵션을 선택하면 DirectCD 아이콘 <img src="images/dcd_bas7.jpg" height="35" width="38" alt="">
+이 Windows 작업 표시줄에 나타납니다. 이 아이콘을 두 번 누르거나 마우스 오른쪽 버튼으로 누르면 DirectCD 기능에 액세스할 수 있습니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064442"> </a>CD-R 꺼내기 옵션</td>
+    <td align="left" valign="top"><a name="1064450"> </a>자세한 내용은 <a href="directcd.htm#575955">CD-R 디스크 꺼내기</a> 및 <a href="directcd.htm#576046">CD-R 꺼내기 옵션 비교</a>를 참조하십시오.</td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064453"> </a>항상 그대로</td>
+    <td align="left" valign="top"><a name="1064456"> </a>이 옵션을 선택하면 DirectCD가 CD를 자동으로 남겨두기 때문에 나중에 꺼내기를 누를 때 드라이브 문자 액세스를 통해 CD로부터 읽거나 CD에 기록할 수 있습니다. CD-R 또는 CD-RW 드라이브가 설치된 컴퓨터에서만 CD를 읽을 수 있습니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064458"> </a>항상 꺼내기 옵션 대화 상자 표시</td>
+    <td align="left" valign="top"><a name="1064462"> </a>이 옵션을 선택하면 꺼내기를 누를 때 DirectCD가 꺼내기 옵션 대화 상자를 자동으로 표시하기 때문에 매번 사용할 꺼내기 옵션을 선택할 수 있습니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064465"> </a>항상 닫기</td>
+    <td align="left" valign="top"><a name="1064467"> </a><br></td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064469"> </a>UDF v.1.5로 닫기</td>
+    <td align="left" valign="top"><a name="1064473"> </a>이 옵션을 선택하면 꺼내기를 누를 때 DirectCD가 UDF v.1.5 형식으로 CD를 자동으로 닫습니다. 그런 다음 UDF Reader를 설치한 후 대부분의 CD-ROM 드라이브에서 CD를 읽을 수 있습니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="1064475"> </a>모든 컴퓨터에서 읽도록 닫기</td>
+    <td align="left" valign="top"><a name="1064479"> </a>이 옵션을 선택하면 꺼내기를 누를 때 DirectCD가 ISO 9660 표준으로 CD를 자동으로 닫습니다. 그런 다음 Windows를 사용하는 대부분의 표준 CD-ROM 드라이브에서 CD를 자동으로 읽을 수 있습니다. </td>
+</tr>
+</table>
+
+
+
+</p>
+
+<ol type="1">
+  <li value="4"><a name="1064481"> </a>필요하면 드라이브[문자]에서 사용 가능한 옵션을 변경합니다.     <dl>
+      <dt><a name="575630"> </a>다음 옵션들은 DirectCD 주 창에서 선택한 CD 레코더에만 적용됩니다. </dt>
+    </dl>
+  <ul>
+    <li><a name="575632"> </a><strong>라벨:</strong> CD를 식별할 수 있는 새 이름을 입력하거나 원래 이름을 그대로 사용합니다. CD 라벨의 최대 길이는 11자입니다. \ / : ; * ? &quot; &lt; &gt; | + = . , [ ] 문자는 라벨에 사용할 수 없습니다. 
+  <a name="575635"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong> 현재 사용 중인 CD가 드라이브 정격 속도에 맞는지 확인해야 합니다. 일반적으로 읽기 또는 쓰기 속도를 변경할 필요는 없습니다. </td>
+    </tr>
+  </table>
+
+    <li><a name="575637"> </a><strong>읽기 속도:</strong> 드라이브의 현재 읽기 속도를 표시합니다. 많은 양의 데이터를 CD에 기록하고 있는 경우에는 쓰기 속도에 가깝게 읽기 속도를 변경해야 할 수도 있습니다. 읽기 속도 변경에 관한 추가 정보는 온라인 도움말을 참조하십시오.    <li><a name="575639"> </a><strong>쓰기 속도:</strong> 드라이브의 현재 쓰기 속도를 표시합니다. CD의 정격 속도에 일치하게 쓰기 속도를 변경해야 할 수도 있습니다. CD를 만든 후 그와 동일한 드라이브에서 CD를 읽을 수 없으면 쓰기 속도를 낮추고 데이터 쓰기를 다시 시도하십시오. 쓰기 속도 변경에 관한 추가 정보는 온라인 도움말을 참조하십시오.  </ul>
+  <li value="5"><a name="575641"> </a><strong>확인</strong>을 누릅니다.</ol>
+
+  <hr>
+  <a name="575645"> </a>  <h3>CD에 파일 복사하기</h3>
+
+<p>
+  <a name="575647"> </a>  CD-RW 디스크에 파일을 복사하기 전에 해당 CD를 포맷해야 합니다. 사용 가능한 옵션은 사용 중인 CD의 유형에 따라 달라집니다. 다음 섹션에서는 처음으로 파일 복사하기와 다양한 파일 복사하기 방법에 관하여 설명합니다.</p>
+
+
+  <a name="575651"> </a>  <h4>CD-R 디스크에 처음으로 파일 복사</h4>
+
+<p>
+  <a name="575669"> </a>  CD-R 디스크에 파일을 복사하기 전에 해당 CD를 포맷해야 합니다. </p>
+
+
+  <a name="575672"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong> 이미 포맷한 CD-R 디스크에 대해서는 CD 포맷 버튼을 사용할 수 없습니다. </td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="575674"> </a>  CD-R 디스크를 포맷하려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="575676"> </a>CD 레코더에 CD-R 디스크를 넣으십시오.   <li value="2"><a name="575680"> </a>DirectCD 창의 CD 선택 드롭다운 목록 상자에서 사용할 CD 레코더를 선택합니다.   <li value="3"><a name="575686"> </a><strong>CD 포맷</strong>을 누릅니다. 그러면 Format 대화 상자가 나타납니다.   <li value="4"><a name="575690"> </a>라벨 입력란에서 CD 식별 이름을 입력합니다.     <dl>
+      <dt><a name="575692"> </a>CD 라벨의 최대 길이는 11자입니다. \ / : ; * ? &quot; &lt; &gt; | + = . , [ ] 문자는 라벨에 사용할 수 없습니다. </dt>
+      <dt><a name="575698"> </a>CD-R 디스크를 포맷하고 있는 경우, 포맷 형식 옵션은 사용할 수 없으며 디스크 포맷에 걸리는 시간은 15~30초입니다. </dt>
+    </dl>
+  <li value="5"><a name="575702"> </a><strong>포맷 시작</strong>을 누릅니다. 그러면 CD 포맷이 시작되고 포맷 진행률을 보여주는 대화 상자가 나타납니다.     <dl>
+      <dt><a name="575706"> </a>CD를 포맷하는 동안에도 다른 컴퓨터 작업을 수행할 수 있습니다. 포맷이 완료되면 CD 준비됨 대화 상자가 나타납니다. </dt>
+    </dl>
+  <li value="6"><a name="575712"> </a><strong>확인</strong>을 누르십시오. 이제, CD에 파일을 복사할 수 있습니다. <a href="directcd.htm#575908">복사 방법</a>을 참조하십시오.</ol>
+
+  <a name="575716"> </a>  <h4>CD-RW 디스크에 처음으로 파일 복사</h4>
+
+<p>
+  <a name="575748"> </a>  CD-RW 디스크에 파일을 복사하기 전에 해당 CD를 포맷해야 합니다. </p>
+
+
+<p>
+  <a name="575750"> </a>  또한 CD에 들어 있는 데이터를 지우기 위해 CD를 포맷할 수도 있습니다. 이러한 목적으로 빠른 포맷을 사용하면 파일이 나열된 내부 디렉토리만 삭제됩니다. 파일에 액세스하거나 볼 수는 없지만 CD에 여전히 저장되어 있습니다.</p>
+
+
+<p>
+  <a name="575752"> </a>  CD-RW 디스크를 포맷하거나 지우려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="575754"> </a>CD 레코더에 빈 CD-RW 디스크를 삽입합니다.  <li value="2"><a name="575758"> </a>DirectCD 창의 CD 선택 드롭다운 목록 상자에서 사용할 CD 레코더를 선택합니다.   <li value="3"><a name="575764"> </a><strong>CD 포맷</strong>을 누릅니다. 그러면 Format 대화 상자가 나타납니다.   <li value="4"><a name="575768"> </a>라벨 입력란에서 CD 식별 이름을 입력합니다.     <dl>
+      <dt><a name="575770"> </a>CD 라벨의 최대 길이는 11자입니다. \ / : ; * ? &quot; &lt; &gt; | + = . , [ ] 문자는 라벨에 사용할 수 없습니다. </dt>
+    </dl>
+  <li value="5"><a name="575776"> </a>CD에서 데이터 압축 기능을 사용하려면 <strong>압축 사용</strong> 옵션을 선택합니다.     <dl>
+      <dt><a name="575778"> </a>압축 기능을 사용하면 CD에서 파일이 차지하는 공간이 줄어듭니다. 압축 기능을 사용하여 CD를 포맷한 이후에는 모든 데이터가 CD에 압축됩니다. 압축률은 CD에 복사할 파일의 형식에 따라 약 1.5:1에서 3:1까지 달라집니다. </dt>
+      <dt><a name="575780"> </a>CD를 읽으려면 DirectCD 5.0이나 UDF Reader를 설치해야 합니다. DirectCD를 사용하여 CD를 만들면 Windows용 UDF Reader가 CD에 자동으로 복사됩니다. CD를 CD 레코더에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다. 다른 컴퓨터에 있는 다른 CD 레코더를 사용하여 CD에 기록하려면 DirectCD&nbsp;5.0을 설치해야 합니다. </dt>
+    </dl>
+  <li value="6"><a name="575782"> </a>사용할 포맷 형식을 선택합니다.     <dl>
+      <dt><a name="575786"> </a>빈 CD-RW 디스크를 포맷하고 있는 경우에는 다음과 같은 옵션을 사용할 수 있습니다. </dt>
+    </dl>
+  <ul>
+    <li><a name="1066440"> </a><strong>고속 포맷:</strong> 고속 포맷은 일부 CD-RW 드라이브에서만 지원되는 특수한 포맷 형식입니다. 이 옵션은 드라이브에서 고속 포맷을 지원하는 경우에만 사용할 수 있습니다. 고속 포맷을 사용하면 포맷 프로세스를 시작한 후 3~7분 이내에 CD 사용을 시작할 수 있으며 나머지 포맷 프로세스는 백그라운드에서 수행됩니다. 백그라운드에서 수행되는 포맷 프로세스에 걸리는 시간은 CD 레코더의 속도와 컴퓨터에서 동시에 수행 중인 다른 작업에 따라 결정되며 최대 90분까지 소요됩니다. 빠른 포맷을 안전하게 중단하는 방법은 CD를 꺼내는 것입니다. 고속 포맷을 지원하지 않는 CD-RW 드라이브에 CD를 다시 넣으면 CD를 읽을 수는 있으나 포맷이 완료될 때까지 데이터를 기록할 수는 없습니다. 고속 포맷을 지원하는 드라이브에 CD를 다시 넣으면 중단되었던 지점부터 포맷 프로세스가 계속됩니다.     <li><a name="1065816"> </a><strong>전체 포맷:</strong> 전체 포맷에 걸리는 시간은 2배속 드라이브의 경우 약 60분이며 8배속 드라이브의 경우 약 15분입니다. 이 옵션을 선택하면 CD 표면의 무결성이 확인되고 데이터를 기록하거나 읽을 수 있게 CD가 준비되고 UDF 파일 시스템이 CD에 기록됩니다.     <li><a name="575802"> </a><strong>빠른 포맷:</strong> 이 옵션이 있으면 빠른 포맷을 사용하여 단지 몇 분만에 CD를 포맷할 수 있습니다.   </ul>
+  <li value="7"><a name="575804"> </a><strong>포맷 시작</strong>을 누릅니다. 그러면 CD 포맷이 시작되고 포맷 진행률을 보여주는 대화 상자가 나타납니다.     <dl>
+      <dt><a name="575806"> </a>CD를 포맷하는 동안에도 다른 컴퓨터 작업을 수행할 수 있습니다. 포맷이 완료되면 CD 준비됨 대화 상자가 나타납니다. </dt>
+    </dl>
+  <li value="8"><a name="575812"> </a><strong>확인을 누르십시오.</strong> 이제, CD에 정보를 기록할 수 있습니다. <a href="directcd.htm#575908">복사 방법</a>을 참조하십시오.</ol>
+
+  <a name="1066010"> </a>  <h4>기록 가능한 DVD 디스크에 처음으로 파일 복사</h4>
+
+<p>
+  <a name="1066022"> </a>  기록 가능한 DVD 디스크에 파일을 복사하기 전에 해당 CD를 포맷해야 합니다. </p>
+
+
+<p>
+  <a name="1066023"> </a>  또한 CD에 들어 있는 데이터를 지우기 위해 디스크를 포맷할 수도 있습니다. 이러한 목적으로 빠른 포맷을 사용하면 파일이 나열된 내부 디렉토리만 삭제됩니다. 파일은 더 이상 볼 수 없지만 원래 그대로 남아 있습니다. </p>
+
+
+<p>
+  <a name="575844"> </a>  기록 가능한 DVD 디스크를 포맷하려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="575846"> </a>기록 가능한 DVD 드라이브에 빈 기록 가능한 DVD 디스크를 삽입합니다.   <li value="2"><a name="575850"> </a>DirectCD 창의 CD 선택 드롭다운 목록 상자에서 사용할 CD 레코더를 선택합니다.   <li value="3"><a name="575856"> </a><strong>CD 포맷</strong>을 누릅니다. 그러면 Format 대화 상자가 나타납니다.   <li value="4"><a name="575860"> </a>라벨 입력란에서 CD 식별 이름을 입력합니다.     <dl>
+      <dt><a name="575862"> </a>CD 라벨의 최대 길이는 11자입니다. \ / : ; * ? &quot; &lt; &gt; | + = . , [ ] 문자는 라벨에 사용할 수 없습니다. </dt>
+    </dl>
+  <li value="5"><a name="575868"> </a>CD에서 데이터 압축 기능을 사용하려면 <strong>압축 사용</strong> 옵션을 선택합니다.     <dl>
+      <dt><a name="575870"> </a>압축 기능을 사용하면 CD에서 파일이 차지하는 공간이 줄어듭니다. 압축 기능을 사용하여 CD를 포맷한 이후에는 모든 데이터가 CD에 압축됩니다. 압축률은 CD에 복사할 파일의 형식에 따라 약 1.5:1에서 3:1까지 달라집니다. </dt>
+      <dt><a name="575872"> </a>CD를 읽으려면 DirectCD 5.0이나 UDF Reader를 설치해야 합니다. DirectCD를 사용하여 디스크를 만들면 Windows용 UDF Reader가 CD디스크에 자동으로 복사됩니다. 디스크를 기록 가능한 드라이브에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다. 다른 컴퓨터에 있는 다른 기록 가능한 DVD 드라이브를 사용하여 디스크에 기록하려면 DirectCD 5.0을 설치해야 합니다. </dt>
+    </dl>
+  <li value="6"><a name="575874"> </a>다음 중에서 사용할 포맷 형식을 선택합니다.   <ul>
+    <li><a name="575878"> </a>빈 DVD-RW 또는 DVD+RW 디스크를 포맷하고 있는 경우에는 다음 한 가지 옵션만 사용할 수 있습니다.     <ul>
+      <li><a name="1065822"> </a><strong>전체 포맷:</strong> 전체 포맷에 걸리는 시간은 1x 드라이브의 경우 약 1시간입니다. 이 옵션을 선택하면 CD 표면의 무결성이 확인되고 데이터를 기록하거나 읽을 수 있게 CD가 준비되고 UDF 파일 시스템이 CD에 기록됩니다. DVD+RW는 백그라운트 포맷을 수행할 것입니다. 이는 이 과정이 백그라운드에서 실시되고 있는 도중 사용자로 하여금 디스크를 사용할 수 있도록 해줍니다.    </ul>
+    <li><a name="1066059"> </a>이미 사용한 기록 가능한 DVD 또는 빈 DVD-RAM 디스크를 포맷하고 있는 경우에는 다음과 같은 두 가지 옵션을 사용할 수 있습니다.     <ul>
+      <li><a name="1066060"> </a><strong>빠른 포맷:</strong> 빠른 포맷은 단 몇 분만 소요됩니다. 이 옵션을 선택하면 DirectCD 파일 시스템이 CD에 기록되지만 CD의 물리적 상태가 확인되지는 않습니다. CD에 들어 있던 파일은 액세스할 수 없지만 CD에 그대로 남아 있습니다.       <li><a name="1065827"> </a><strong>전체 포맷:</strong> 위에 나와 있는 전체 포맷 옵션에 대한 설명과 동일합니다. CD에 들어 있던 모든 데이터는 <em>완전히</em> 지워집니다.     </ul>
+  </ul>
+  <li value="7"><a name="575894"> </a><strong>포맷 시작</strong>을 누릅니다. 그러면 CD 포맷이 시작되고 포맷 진행률을 보여주는 대화 상자가 나타납니다.     <dl>
+      <dt><a name="575898"> </a>CD를 포맷하는 동안에도 다른 컴퓨터 작업을 수행할 수 있습니다. 포맷이 완료되면 CD 준비됨 대화 상자가 나타납니다. </dt>
+    </dl>
+  <li value="8"><a name="575904"> </a> <strong>확인</strong>을 누릅니다. 이제, 디스크에 파일을 복사할 수 있습니다. <a href="directcd.htm#575908">복사 방법</a>을 참조하십시오.</ol>
+
+  <a name="575908"> </a>  <h4>복사 방법</h4>
+
+<p>
+  <a name="575936"> </a>  CD를 포맷하여 데이터를 읽거나 기록할 준비가 완료되면 다음과 같이 다양한 방법을 통해 CD에 파일을 복사할 수 있습니다.</p>
+
+<ul>
+  <li><a name="575939"> </a>Windows 탐색기에서 <img src="images/dcd_bas1.jpg" height="35" width="38" alt="">
+과 같은 아이콘을 가지는 CD 레코더 드라이브 문자로 파일을 끌어서 놓습니다.   <li><a name="575941"> </a>Windows 프로그램의 파일 메뉴에서 <strong>다른 이름으로 저장</strong>을 선택하고 CD 레코더의 드라이브 문자를 선택합니다.   <li><a name="575943"> </a>Windows 탐색기에서 마우스 오른쪽 버튼으로 파일을 누른 후 팝업 메뉴에서 CD 레코더의 드라이브 문자를 선택하여 <strong>보내기</strong> 명령을 사용합니다.   <li><a name="575945"> </a>DOS 창에서 MS-DOS 명령을 사용합니다. </ul>
+
+  <hr>
+  <a name="575949"> </a>  <h3>CD 꺼내기</h3>
+
+<p>
+  <a name="575951"> </a>  CD 레코더에서 CD를 꺼내려면 CD 꺼내기를 실행해야 합니다.사용할 CD 유형에 따라 CD 꺼내기 옵션을 선택합니다. 다음 섹션에서 CD 꺼내기에 관해 설명합니다.</p>
+
+
+  <a name="575955"> </a>  <h4>CD-R 디스크 꺼내기</h4>
+
+<p>
+  <a name="575967"> </a>  CD-R 디스크를 꺼낼 때는 세 가지 옵션 중 하나를 사용할 수 있습니다. 선택할 옵션은 CD 용도에 따라 결정됩니다. </p>
+
+
+<p>
+  <a name="575969"> </a>  CD-R 디스크를 꺼내려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="575973"> </a>DirectCD 창의 CD 선택 드롭다운 목록 상자에서 사용할 CD 레코더를 선택합니다.   <li value="2"><a name="575975"> </a><strong>꺼내기</strong>를 누르거나, Windows 탐색기에서 마우스 오른쪽 버튼으로 CD 레코더 드라이브 문자를 누르고 <strong>꺼내기</strong>를 선택합니다.     <dl>
+      <dt><a name="575981"> </a>꺼내기 옵션 대화 상자 표시 옵션이 켜져 있는 경우, 꺼내기 옵션 대화 상자가 나타납니다. </dt>
+      <dt><a name="575989"> </a>꺼내기 옵션 대화 상자 표시 옵션이 꺼져 있는 경우, DirectCD는 CD-R 꺼내기 옵션 대화 상자에서 선택한 옵션을 사용하여 CD를 즉시 꺼냅니다. <a href="directcd.htm#575584">DirectCD 옵션 변경</a>을 참조하십시오.</dt>
+    </dl>
+  <li value="3"><a name="575993"> </a>꺼내기 옵션 대화 상자가 나타나면 다음 중에서 사용할 옵션을 선택합니다.  <ul>
+    <li><a name="575997"> </a><strong>항상 그대로:</strong> 드라이브 문자를 사용하여 CD로부터 읽거나 CD에 기록할 수 있게 CD를 남겨둡니다. 표준 CD-ROM 드라이브에서는 CD를 읽을 수 없게 됩니다.     <ul>
+      <li><a name="575999"> </a>CD-R 또는 CD-RW 드라이브가 설치된 컴퓨터에서만 CD를 읽을 수 있습니다.       <li><a name="576001"> </a>이 옵션은 CD에 파일을 계속 추가할 예정이고 다른 사용자에게 CD를 제공할 필요가 없을 때 사용하십시오.     </ul>
+    <li><a name="576009"> </a><strong>UDF v.1.5로 닫기:</strong> UDF v.1.5 리더를 설치한 후 대부분의 CD-ROM 드라이브에서 읽을 수 있게 CD를 UDF v.1.5 형식으로 닫습니다.     <ul>
+      <li><a name="576011"> </a>DirectCD 5.0을 설치한 사람이나 UDF v.1.5 호환 리더를 설치한 사람에게 CD를 제공하는 경우, 이 옵션을 사용합니다. 이 옵션은 ISO 9660에 대해 아래의 참고에서 설명된 것보다 적은 CD 공간을 각각의 세션에 사용합니다.       <li><a name="576013"> </a>DirectCD를 사용하여 CD를 만들면 Windows용 UDF Reader가 CD에 자동으로 복사됩니다. CD를 CD-ROM 드라이브에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다.     </ul>
+    <li><a name="576019"> </a><strong>모든 컴퓨터에서 읽도록 닫기:</strong> 대부분의 표준 CD-ROM 드라이브에서 자동으로 읽도록 CD를 닫습니다.     <ul>
+      <li><a name="1065848"> </a>이 옵션은 UDF v.1.5 호환 리더를 설치하지 않은 다른 사용자에게 CD를 제공할 필요가 있을 때 사용하십시오. 또한 Unix, Linux 및 Macintosh와 같은 다른 운영 체제에 설치된 CD-ROM 드라이브에서도 별도의 리더 없이 CD를 읽을 수 있습니다. 
+  <a name="576024"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong> 이 옵션은 ISO 9660 표준으로 CD를 닫습니다. ISO 9660 정보의 첫번째 세션에는 약 22MB의 CD 공간이 필요하고 두번째 세션부터는 각 세션이 추가될 때마다 약 13MB의 CD 공간이 필요합니다. </td>
+    </tr>
+  </table>
+
+    </ul>
+  </ul>
+  <li value="4"><a name="576030"> </a>또한 모든 컴퓨터에서 읽도록 닫기 옵션을 선택한 경우에는 다시 기록하지 못하도록 CD 보호 옵션도 선택할 수 있습니다.     <dl>
+      <dt><a name="576032"> </a>이 옵션을 선택하면 CD가 영구적으로 닫히므로 파일을 더 이상 복사하지 <em>못합니다</em>. </dt>
+    </dl>
+  <li value="5"><a name="576034"> </a><strong>꺼내기</strong>를 누릅니다.     <dl>
+      <dt><a name="576036"> </a>그러면 DirectCD가 선택된 옵션을 사용하여 CD를 꺼냅니다. </dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="576042"> </a>  꺼내기 옵션에 관한 자세한 내용은 <a href="directcd.htm#576046">CD-R 꺼내기 옵션 비교</a>를 참조하십시오.</p>
+
+
+  <a name="576046"> </a>  <h4>CD-R 꺼내기 옵션 비교</h4>
+
+<p>
+  <a name="576058"> </a>  CD-R 디스크를 꺼낼 때는 세 가지 옵션을 사용할 수 있습니다. 사용 가능한 옵션은 CD 용도에 따라 결정됩니다. 다음 표에서는 각 옵션의 주요 특징을 간략히 보여줍니다. </p>
+
+
+  <a name="576070"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong> CD를 꺼낼 때 아래에 나와 있는 옵션들을 보려면 꺼내기 옵션 대화 상자 표시 옵션을 미리 선택해 두어야 합니다. 또한 아래에 나와 있는 옵션들 중 하나를 기본 옵션으로 선택할 수도 있습니다. <a href="directcd.htm#575584">DirectCD 옵션 변경</a>을 참조하십시오.</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="1064488"> </a>  
+
+<table border="1" cellpadding="4" cellspacing="2" width="100%">
+  <caption><strong><em></em></strong></caption>
+    <tr>    <th align="left" valign="top"><a name="574879"> </a>설정</th>
+    <th align="left" valign="top"><a name="574881"> </a>공간 사용</th>
+    <th align="left" valign="top"><a name="574883"> </a>파일 이름 및 <a name="1060858"> </a>경로 길이 제한</th>
+    <th align="left" valign="top"><a name="574885"> </a>파일의 읽기 전용 설정</th>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="574899"> </a>항상 그대로</td>
+    <td align="left" valign="top"><a name="574901"> </a>추가 CD 공간을 사용하지 않습니다. </td>
+    <td align="left" valign="top"><a name="574903"> </a>Windows 운영 체제의 파일 이름 및 경로 길이 제한만 적용됩니다. </td>
+    <td align="left" valign="top"><a name="574905"> </a>CD에 들어 있는 파일을 읽기 전용 파일로 변경하지 않습니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="574919"> </a>모든 컴퓨터에서 읽도록 닫기</td>
+    <td align="left" valign="top"><a name="574921"> </a>첫번째 세션에는 약 22MB의 CD 공간을 사용하고 두번째 세션부터는 각 세션이 추가될 때마다 13MB의 CD 공간을 사용합니다. </td>
+    <td align="left" valign="top"><a name="574923"> </a>파일 이름의 최대 길이를 64자로 제한하고 최대 경로 길이를 8개의 폴더 및 하위 폴더로 제한합니다. </td>
+    <td align="left" valign="top"><a name="574925"> </a>CD에 들어 있는 파일을 읽기 전용 파일로 변경합니다. 파일을 다른 컴퓨터에 복사한 후, Windows 탐색기에서 마우스 오른쪽 버튼으로 파일을 누르고 <strong>등록 정보</strong>를 선택하여 읽기 전용 설정을 변경할 수 있습니다. </td>
+</tr>
+  <tr>    <td align="left" valign="top"><a name="574941"> </a>UDF v.1.5로 닫기</td>
+    <td align="left" valign="top"><a name="574943"> </a>모든 컴퓨터에서 읽도록 닫기 설정의 두번째 세션부터 각 세션이 추가될 때마다 사용되는 것보다 적은 CD 공간을 사용합니다. </td>
+    <td align="left" valign="top"><a name="574945"> </a>파일 이름의 최대 길이를 64자로 제한하고 최대 경로 길이를 248자로 제한합니다. </td>
+    <td align="left" valign="top"><a name="574947"> </a>CD에 들어 있는 파일을 읽기 전용 파일로 변경하지 않습니다. </td>
+</tr>
+</table>
+
+
+
+</p>
+
+
+  <a name="1066181"> </a>  <h4>CD-RW 또는 기록 가능한 DVD 디스크 꺼내기</h4>
+
+<p>
+  <a name="1066186"> </a>  CD-RW 디스크 또는 기록 가능한 DVD 디스크를 꺼낼 때는 선택할 옵션이 없습니다. 그러면 DirectCD가 CD를 즉시 꺼냅니다. </p>
+
+
+  <hr>
+  <a name="576090"> </a>  <h3>CD 읽기</h3>
+
+<p>
+  <a name="576092"> </a>  CD를 사용할 수 있는 위치는 선택한 꺼내기 옵션과 CD 유형에 따라 결정됩니다. 다음 섹션에서 각 CD 유형을 읽을 수 있는 위치에 관해 설명합니다.</p>
+
+
+  <a name="576094"> </a>  <h4>CD-R 디스크 읽기</h4>
+
+<p>
+  <a name="576112"> </a>  CD-R 디스크를 사용할 수 있는 위치는 CD를 꺼낼 때 선택하는 옵션에 따라 결정됩니다. CD-R 디스크를 꺼낼 때는 세 가지 옵션을 사용할 수 있습니다. </p>
+
+
+  <a name="576119"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong> CD를 꺼낼 때 아래에 나와 있는 옵션들을 보려면 꺼내기 옵션 대화 상자 표시 옵션을 미리 선택해 두어야 합니다. <a href="directcd.htm#575584">DirectCD 옵션 변경</a>을 참조하십시오.</td>
+    </tr>
+  </table>
+
+<ul>  <ul>
+    <li><a name="576123"> </a><strong>항상 그대로:</strong> 이 옵션을 세션을 연 채로 UDF v.1.5 형식으로 둡니다. 이러한 CD는 다음과 같은 구성 중 하나를 갖는 컴퓨터에서 읽을 수 있습니다.     <ul>
+      <li><a name="576125"> </a>DirectCD 5.0이 설치되어 있는 CD-R 또는 CD-RW 드라이브      <li><a name="1065865"> </a>UDF v.1.5 호환 리더가 설치되어 있는 CD-R 또는 CD-RW 드라이브. DirectCD를 사용하여 CD를 만들면 Windows용 UDF Reader가 CD에 자동으로 복사됩니다. CD를 드라이브에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다.       <li><a name="1065875"> </a>UDF v.1.5 호환 리더가 설치되어 있는 MultiRead CD-ROM 드라이브. DirectCD를 사용하여 CD를 만들면 Windows용 UDF Reader가 CD에 자동으로 복사됩니다. CD를 드라이브에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다.     </ul>
+    <li><a name="1065880"> </a><strong>UDF v.1.5로 닫기:</strong> 세션은 닫지만 CD는 UDF v.1.5 형식으로 둡니다. 이러한 CD는 다음과 같은 구성 중 하나를 갖는 컴퓨터에서 읽을 수 있습니다.     <ul>
+      <li><a name="576143"> </a>DirectCD 5.0이 설치되어 있는 CD-R 또는 CD-RW 드라이브      <li><a name="1065887"> </a>UDF v.1.5 호환 리더가 설치되어 있는 CD-R 또는 CD-RW 드라이브. DirectCD를 사용하여 CD를 만들면 Windows용 UDF Reader가 CD에 자동으로 복사됩니다. CD를 드라이브에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다.       <li><a name="1065893"> </a> UDF v.1.5 호환 리더가 설치되어 있는 대부분의 CD-ROM 드라이브. DirectCD를 사용하여 CD를 만들면 Windows용 UDF Reader가 CD에 자동으로 복사됩니다. CD를 CD-ROM 드라이브에 넣으면 Windows용 UDF Reader가 그 설치 여부를 자동으로 묻습니다.     </ul>
+    <li><a name="576157"> </a><strong>모든 컴퓨터에서 읽도록 닫기:</strong> 이 옵션은 ISO 9660 표준으로 CD를 닫습니다. CD는 Windows와 Unix, Linux 및 Macintosh와 같은 다른 운영 체제를 사용하는 CD-ROM 드라이브에서 별도의 리더 없이 CD를 읽을 수 있습니다.   </ul>
+  </ul>
+
+<p>
+  <a name="576163"> </a>  꺼내기 옵션에 관한 자세한 내용은 <a href="directcd.htm#576046">CD-R 꺼내기 옵션 비교</a>를 참조하십시오.</p>
+
+
+  <a name="576165"> </a>  <h4>CD-RW 디스크 읽기</h4>
+
+<p>
+  <a name="576171"> </a>  CDRW 디스크는 CD-RW 드라이브 및 MultiRead CD-ROM 드라이브에서만 읽을 수 있습니다. </p>
+
+
+  <a name="1058003"> </a>  <h4>기록 가능한 DVD 디스크 읽기</h4>
+
+<p>
+  <a name="1058006"> </a>  특정 DVD 드라이브 유형을 위해 제조된 기록 가능한 DVD 디스크는 기록 가능한 DVD 드라이브에서만 읽을 수 있습니다. 예를 들면, DVD-RW 디스크는 DVD-RW 드라이브에서만 읽을 수 있고 DVD+RW 디스크는 DVD+RW 드라이브에서만 읽을 수 있습니다.</p>
+
+
+  <hr>
+  <a name="1058008"> </a>  <h3>파일 추가 및 지우기</h3>
+
+<p>
+  <a name="576185"> </a>  CD에 파일을 복사한 후에도 파일을 추가하거나 삭제할 수 있습니다.</p>
+
+
+  <a name="576189"> </a>  <h4>Easy CD Creator CD-R 디스크에 파일 추가</h4>
+
+<p>
+  <a name="576213"> </a>  Easy CD Creator 및 세션 닫고 CD 연 상태로 옵션을 사용하여 만든 CD-R 디스크를 사용하고 있는 경우에는 파일을 추가하기 전에 CD를 읽기 가능하도록 만들어야 합니다. </p>
+
+
+<p>
+  <a name="576215"> </a>  Easy CD Creator CD-R 디스크에 파일을 추가하려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="576217"> </a>CD 레코더에 CD를 넣습니다.   <li value="2"><a name="576219"> </a>DirectCD 창의 CD 선택 드롭다운 목록 상자에서 사용할 CD 레코더를 선택합니다.   <li value="3"><a name="576223"> </a><strong>기록 가능하도록 만들기</strong>를 누릅니다. 그러면 기록 가능하도록 만들기 대화 상자가 나타납니다.   <li value="4"><a name="576225"> </a>필요하면 새 라벨을 입력합니다.     <dl>
+      <dt><a name="576227"> </a>CD 라벨의 최대 길이는 11자입니다. \ / : ; * ? &quot; &lt; &gt; | + = . , [ ] 문자는 라벨에 사용할 수 없습니다.</dt>
+    </dl>
+  <li value="5"><a name="576229"> </a><strong>기록 가능하도록 만들기</strong>를 누르고 CD 준비됨 대화 상자가 나타날 때까지 기다립니다. </ol>
+
+<p>
+  <a name="576235"> </a>  이제, Windows 탐색기나 다른 Windows 프로그램을 사용하여 CD에 파일을 추가할 수 있습니다. <a href="directcd.htm#575908">복사 방법</a>을 참조하십시오.</p>
+
+
+  <a name="576237"> </a>  <h4>다른 모든 CD에 파일 추가</h4>
+
+<p>
+  <a name="576257"> </a>  DirectCD를 사용하여 CD-R, CD-RW 또는 기록 가능한 DVD 디스크를 이미 포맷한 경우에는 CD가 가득 찰 때까지 파일을 추가할 수 있습니다. </p>
+
+
+<p>
+  <a name="576263"> </a>  Easy CD Creator 및 세션 닫고 CD 연 상태로 옵션을 사용하여 만든 CD-R 디스크를 사용하려면 <a href="directcd.htm#576189">Easy CD Creator CD-R 디스크에 파일 추가</a>를 참조하십시오.</p>
+
+
+<p>
+  <a name="576265"> </a>  CD에 파일을 추가하려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="576267"> </a>CD 레코더에 CD를 넣습니다.   <li value="2"><a name="576273"> </a>Show CD Ready Notification 옵션이 선택되어 있는 경우에는 CD 준비됨 대화 상자가 나타날 때까지 기다렸다가 <strong>확인</strong>을 누릅니다. <a href="directcd.htm#575584">DirectCD 옵션 변경</a>을 참조하십시오.  <li value="3"><a name="576279"> </a>CD에 파일을 계속 복사합니다. <a href="directcd.htm#575908">복사 방법</a>을 참조하십시오.</ol>
+
+  <a name="576283"> </a>  <h4>CD 지우기</h4>
+
+<p>
+  <a name="576309"> </a>  기록 가능한 DVD 디스크에서 CD 지우기 기능을 사용하면 CD에 들어 있는 파일을 나열하는 내부 디렉토리를 지울 수 있습니다. 파일을 복사하기 전에 CD를 다시 포맷해야 합니다. <a href="directcd.htm#575716">CD-RW 디스크에 처음으로 파일 복사</a> 및 <a href="directcd.htm#1066010">기록 가능한 DVD 디스크에 처음으로 파일 복사</a>를 참조하십시오.</p>
+
+
+  <a name="576312"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong> CD-R 디스크에서는 CD 지우기 기능을 사용할 수 없습니다. </td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="576314"> </a>  CD 내용을 지우려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="576316"> </a>CD 레코더에 CD를 넣습니다.   <li value="2"><a name="576318"> </a>DirectCD 창의 CD 선택 드롭다운 목록 상자에서 사용할 CD 레코더를 선택합니다.   <li value="3"><a name="576320"> </a><strong>CD 지우기</strong>를 누릅니다.     <dl>
+      <dt><a name="576322"> </a>그러면 DirectCD가 CD에 들어 있는 모든 데이터를 삭제할 것인지 확인하고 지우기 프로세스가 완료될 때까지 몇 분 정도 걸릴 것임을 알리는 메시지를 표시합니다. </dt>
+    </dl>
+  <li value="4"><a name="576324"> </a><strong>예</strong>를 눌러 CD 지우기를 확인합니다. 그러면 DirectCD가 모든 CD 내용을 지웁니다. </ol>
+
+  <a name="576328"> </a>  <h4>개별 파일 삭제</h4>
+
+<p>
+  <a name="576362"> </a>  Windows 탐색기를 사용하면 CD에 들어 있는 파일을 개별적으로 삭제할 수 있습니다. CD-RW 또는 기록 가능한 DVD 디스크에 들어 있는 파일을 삭제하면 CD에 사용 가능한 빈 공간이 늘어납니다. </p>
+
+
+<p>
+  <a name="576364"> </a>  CD-R 디스크에 들어 있는 파일을 삭제하면 파일이 나열되는 내부 디렉토리만 삭제됩니다. 따라서 CD에 들어 있는 파일을 더 이상 볼 수는 없지만 사용 가능한 빈 CD 공간이 실제로 늘어나는 것은 아닙니다. </p>
+
+
+<p>
+  <a name="576366"> </a>  개별 파일을 삭제하려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="576368"> </a>CD 레코더에 CD를 넣습니다.   <li value="2"><a name="576370"> </a>Windows 탐색기에서 마우스 오른쪽 버튼으로 삭제할 파일을 누릅니다.   <li value="3"><a name="576372"> </a>팝업 메뉴에서 <strong>삭제</strong>를 선택합니다. 그러면 Windows 탐색기가 선택한 파일을 삭제할 것인지 확인하는 메시지를 표시합니다.   <li value="4"><a name="576374"> </a><strong>예</strong>를 눌러 선택한 파일을 삭제합니다. </ol>
+
+  <hr>
+  <a name="576378"> </a>  <h3>문제 확인을 위한 CD 검사</h3>
+
+<p>
+  <a name="576384"> </a>  ScanDisc는 DirectCD로 작성한 CD 중 제대로 작동하지 않는 CD의 파일을 복구해 줍니다.다음과 같은 다양한 파일 형식을 복구할 수 있습니다.</p>
+
+<ul>
+  <li><a name="576386"> </a><strong> Windows 탐색에서 보이지 않는 파일:</strong> 파일 디렉토리 정보가 완전히 기록되기 전에 쓰기 프로세스가 중단되었지만 대부분의 데이터 파일이나 모든 데이터 파일은 CD에 기록되었습니다. 이는 파일이 CD에 들어 있는데도 불구하고 Windows 탐색기에 나타나지 않을 수 있음을 의미합니다.  <li><a name="576388"> </a><strong>손상된 파일:</strong> CD가 손상되어 섹션을 읽을 수 없게 된 파일  <li><a name="576390"> </a><strong>손실된 파일:</strong> 연결된 파일 이름이 없는 완전한 파일. 이러한 파일은 CD에서 삭제된 파일일 수 있습니다.</ul>
+
+<p>
+  <a name="576392"> </a>  일부 파일이 ScanDisc에서 복구하지 못할 만큼 손상될 수도 있습니다. ScanDisc에서는 그러한 파일의 이름을 보고하려고 합니다. </p>
+
+
+<p>
+  <a name="576394"> </a>  또한 ScanDisc에서는 손상된 CD를 복구하여 그 중 일부 또는 전부를 다시 사용할 수 있게 만들 수 있습니다. </p>
+
+
+<p>
+  <a name="576400"> </a>  CD 레코더에 들어 있는 CD-R, CD-RW 또는 기록 가능한 DVD 디스크에서 다음과 같은 현상이 발생하면 ScanDisc를 사용하십시오. </p>
+
+<ul>
+  <li><a name="576402"> </a>Windows 탐색기를 사용해서 CD에 있는 일부 파일을 볼 수 없는 경우  <li><a name="576404"> </a>파일을 만들 때 사용했던 소프트웨어로 CD에 있는 파일을 열 수 없는 경우  <li><a name="576406"> </a>시스템 고정 또는 정전으로 인해 CD에 파일을 기록하지 못한 경우  <li><a name="576408"> </a>DirectCD가 <code>인식되지 않는 데이터</code>라는 CD 상태를 보고하는 경우</ul>
+
+  <a name="576410"> </a>  <h4>ScanDisc 시작</h4>
+
+<p>
+  <a name="576418"> </a>  ScanDisc를 시작하려면 다음 단계를 수행하십시오.</p>
+
+<ol type="1">
+  <li value="1"><a name="576420"> </a>CD 레코더에 CD를 넣습니다.   <li value="2"><a name="576426"> </a>DirectCD 창에서 <strong>CD 유틸리티</strong>를 누릅니다. 그러면 유틸리티 대화 상자가 나타납니다.   <li value="3"><a name="576432"> </a><strong>ScanDisc</strong>를 누릅니다. 그러면 ScanDisc 대화 상자가 나타납니다.  <li value="4"><a name="576442"> </a><strong>스캔</strong>을 눌러 ScanDisc 프로세스를 시작합니다. 그러면 ScanDisc가 CD 검사를 시작하고 ScanDisc 진행률 대화 상자가 나타납니다.    <dl>
+      <dt><a name="576446"> </a>ScanDisc가 CD에서 문제를 발견하면 CD를 스캐닝하여 파일과 CD를 복구하는데 필요한 정보를 찾을 것인지 묻습니다. </dt>
+    </dl>
+  <li value="5"><a name="576448"> </a><strong>예</strong>를 누릅니다.     <dl>
+      <dt><a name="576458"> </a>그러면 ScanDisc가 CD 스캐닝을 시작하고 ScanDisc 진행률 대화 상자가 나타납니다. 자세한 내용은 온라인 도움말을 참조하십시오.</dt>
+      <dt><a name="576466"> </a>ScanDisc가 CD에서 복구할 수 있는 파일을 발견하면 그 파일을 복구할 것인지 묻습니다. <a href="directcd.htm#576540">파일 복구</a>를 참조하십시오.</dt>
+      <dt><a name="576472"> </a>ScanDisc가 복구할 파일을 발견하지 못하면 스캐닝 프로세스를 계속합니다.</dt>
+    </dl>
+</ol>
+
+  <a name="576474"> </a>  <h4>ScanDisc 프로세스 이해</h4>
+
+<p>
+  <a name="576486"> </a>  ScanDisc가 실행되면 CD를 읽고 문제점을 찾아서 다음과 같이 진행 상태를 확인합니다.</p>
+
+<ol type="1">
+  <li value="1"><a name="576490"> </a><strong>CD 검사:</strong> ScanDisc는 CD를 읽을 수 있는지 즉, CD에 있는 파일과 폴더 목록을 볼 수 있는지 검사합니다.  <li value="2"><a name="576492"> </a><strong>CD 정보 수집:</strong> ScanDisc가 CD에서 파일과 폴더를 볼 수 없으면 CD에 대한 정보를 수집합니다. 이 작업에는 몇 분 정도 걸릴 수 있습니다.   <ol type="a">
+    <li><a name="576498"> </a>ScanDisc는 정보를 수집한 후 CD에 있는 파일을 복구할 것인지 묻습니다. 파일에 대한 액세스가 필요하다면 <em>반드시</em> 복구를 수행하십시오. <a href="directcd.htm#576540">파일 복구</a>를 참조하십시오.    <li><a name="576500"> </a>파일을 복구하기로 결정한 경우, ScanDisc는 복구할 폴더 및 파일과 이들을 복사할 위치를 선택하라는 메시지를 표시합니다.     <li><a name="576508"> </a>복구 프로세스에서 손상된 파일이 발견되면 ScanDisc가 복구한 손상된 파일 목록을 표시합니다. <a href="directcd.htm#576615">손실된 파일 복구</a>를 참조하십시오.  </ol>
+  <li value="3"><a name="576516"> </a><strong>손실된 파일 찾기:</strong> ScanDisc는 손실된 파일을 찾아서 다른 위치에 그 파일을 복사하라는 메시지를 표시합니다. <a href="directcd.htm#576615">손실된 파일 복구</a>를 참조하십시오.  <li value="4"><a name="576522"> </a><strong>CD 복구:</strong> ScanDisc는 CD를 다시 사용할 수 있게 복구하려고 합니다. 복구가 완료되면 CD에 있었던 파일을 사용하지 못할 수도 있으며 CD에 새 파일을 저장할 공간이 부족할 수도 있습니다. ScanDisc는 손상된 불량 CD를 복구하지 못할 수 있습니다. <a href="directcd.htm#576687">CD 복구</a>를 참조하십시오.  <li value="5"><a name="576528"> </a><strong>파일 무결성 확인:</strong> ScanDisc는 손상된 파일을 찾습니다. 손상된 파일이 없으면 ScanDisc는 찾기가 완료되었다고 보고합니다.  <ol type="a">
+    <li><a name="576534"> </a>손상된 파일을 찾으면 그 파일을 다른 위치(예: 하드 디스크나 플로피 디스크)로 복사할 것인지 묻습니다. ScanDisc가 손상된 파일을 복구할 수 없으므로 CD에서 ScanDisc를 실행할 때마다 손상된 파일이 있음을 보고합니다. <a href="directcd.htm#576722">손상된 파일 복구</a>를 참조하십시오.    <li><a name="576536"> </a>손상된 파일을 복사한 후 ScanDisc는 복사가 완료되었다고 보고합니다.  </ol>
+</ol>
+
+  <a name="576540"> </a>  <h4>파일 복구</h4>
+
+<p>
+  <a name="576562"> </a>  CD에 문제가 있으며 CD에 들어 있는 파일을 복구할 수 있으면 ScanDisc가 CD 파일을 복구할 것인지 묻습니다. 필요한 데이터가 들어 있는 파일은 <em>반드시</em> 복구하십시오. 그렇지 않으면 나중에 ScanDisc에서 처리 중인 CD를 복구한 후 파일에 액세스하지 못할 수도 있습니다.</p>
+
+
+<p>
+  <a name="576564"> </a>  파일을 복구하려면 다음 단계를 수행하십시오.</p>
+
+<ol type="1">
+  <li value="1"><a name="576568"> </a>ScanDisc가 파일을 복구여부를 물으면 <strong>예</strong>를 누릅니다. 그러면 파일 복구 대화 상자가 나타납니다.  <li value="2"><a name="576572"> </a>원본 폴더 목록에서 복구할 파일이 있는 폴더를 선택합니다.     <dl>
+      <dt><a name="576574"> </a>기본적으로 목록의 모든 파일과 폴더가 선택됩니다.</dt>
+    </dl>
+  <li value="3"><a name="576578"> </a>원본 파일 목록에서 복구하지 <em>않을</em> 파일을 선택 취소합니다.   <li value="4"><a name="576582"> </a>대상 드라이브 드롭다운 목록 상자에서 파일을 복사할 위치를 선택합니다.     <dl>
+      <dt><a name="576584"> </a>파일을 복구하고 있는 CD 레코더를 제외한 모든 컴퓨터 드라이브 중에서 하나를 선택할 수 있습니다. 네트워크에 연결된 다른 컴퓨터에 파일을 복사하려면 먼저 드라이브를 매핑해야 합니다. 드라이브 매핑에 대한 자세한 내용은 운영 체제 설명서를 참조하십시오. </dt>
+    </dl>
+  <li value="5"><a name="576588"> </a>대상 폴더 목록에서 파일을 복사할 폴더를 선택합니다.     <dl>
+      <dt><a name="576593"> </a>새 폴더를 생성하려면 <strong>새 폴더</strong> <img src="images/dcd_bas3.jpg" height="25" width="26" alt="">
+를 누른 후 <strong>폴더 이름</strong>을 입력합니다.</dt>
+    </dl>
+  <li value="6"><a name="576595"> </a><strong>복사</strong>를 누릅니다.     <dl>
+      <dt><a name="576597"> </a>ScanDisc가 선택한 위치에 선택한 파일을 복사하고 그 동안 파일 복사 진행 상황 대화 상자가 나타납니다. </dt>
+      <dt><a name="576599"> </a>손상된 파일이 발견되면 ScanDisc가 파일 이름을 표시합니다.</dt>
+    </dl>
+  <li value="7"><a name="576603"> </a><strong>완료</strong>를 누릅니다. 그러면 파일 복구 대화 상자가 나타납니다.  <li value="8"><a name="576605"> </a>CD로부터 원하는 모든 파일을 복사하는데 필요한 횟수만큼 2-7 단계를 반복합니다.   <li value="9"><a name="576609"> </a>파일 복구 대화 상자에서 <strong>완료</strong>를 눌러 복구 프로세스를 계속합니다.</ol>
+
+  <a name="576615"> </a>  <h4>손실된 파일 복구</h4>
+
+<p>
+  <a name="576635"> </a>  복구 프로세스에서 손실된 파일이 발견되면 ScanDisc가 파일을 복구할 것인지 묻습니다. </p>
+
+
+<p>
+  <a name="576637"> </a>  필요한 데이터가 들어 있는 파일은 <em>반드시</em> 복구하십시오. 그렇지 않으면 나중에 ScanDisc에서 처리 중인 CD를 복구한 후 파일에 액세스하지 못할 수도 있습니다.</p>
+
+
+<p>
+  <a name="576639"> </a>  손실된 파일을 복구하려면 다음 단계를 수행하십시오.</p>
+
+<ol type="1">
+  <li value="1"><a name="576643"> </a>ScanDisc가 파일 이름이 없는 파일을 찾았다고 알리면 <strong>예</strong>를 누릅니다. 그러면 대상 선택 대화 상자가 나타납니다.   <li value="2"><a name="576647"> </a>대상 드라이브 드롭다운 목록 상자에서 파일을 복사할 위치를 선택합니다.     <dl>
+      <dt><a name="576649"> </a>파일을 복구하고 있는 CD 레코더를 제외한 모든 컴퓨터 드라이브 중에서 하나를 선택할 수 있습니다. 네트워크에 연결된 다른 컴퓨터에 파일을 복사하려면 먼저 드라이브를 매핑해야 합니다. 드라이브 매핑에 대한 자세한 내용은 운영 체제 설명서를 참조하십시오. </dt>
+    </dl>
+  <li value="3"><a name="576653"> </a>대상 폴더 목록에서 파일을 복사할 폴더를 선택합니다.   <li value="4"><a name="576657"> </a><strong>복사</strong>를 누릅니다. 그러면 ScanDisc 진행률을 보여주는 파일 복사 진행 상황 대화 상자가 나타납니다.     <dl>
+      <dt><a name="1065958"> </a>ScanDisc는 선택한 위치에 손실된 파일을 복사합니다. 손실된 파일에는 <em>sd000001.rec</em>부터 순서대로 번호가 매겨지는 고유의 파일 이름이 부여됩니다.</dt>
+      <dt><a name="576671"> </a>손실된 파일은 또한 손상된 파일일 수도 있습니다. ScanDisc가 손실된 동시에 손상된 파일을 찾으면 고유의 이름(<em>sd000001.rec</em>)을 부여한 후 손상된 파일 대화 상자에 나열합니다. ScanDisc는 선택한 위치에 파일을 복사하고 데이터를 읽을 수 없는 위치에 공백을 추가합니다. 이 파일을 만들 때 사용했던 원래의 응용 프로그램에서는 이러한 손상된 파일을 여전히 열 수 있습니다. 그렇지 않으면 다른 방법을 시도해야 합니다. <a href="directcd.htm#576687">CD 복구</a>를 참조하십시오.</dt>
+    </dl>
+  <li value="5"><a name="576675"> </a>복구 프로세스를 계속하려면 <strong>완료</strong>를 누르십시오. 그러면 손실된 파일에 대한 액세스 정보가 포함된 메시지가 나타납니다.  <li value="6"><a name="576681"> </a>ScanDisc 프로세스를 계속하려면 <strong>계속</strong>을 누르십시오. <a href="directcd.htm#576687">CD 복구</a>를 참조하십시오.</ol>
+
+  <a name="576687"> </a>  <h4>CD 복구</h4>
+
+<p>
+  <a name="576703"> </a>  DirectCD를 사용하여 만든 손상된 CD의 파일을 복구한 후 ScanDisc는 CD를 사용 가능하도록 복구할 것인지 묻습니다. 예를 누르면 ScanDisc는 CD를 사용 가능하도록 만듭니다. </p>
+
+
+  <a name="576708"> </a>  <table border="0" cellpadding="5">
+    <tr>
+      <td valign="top" align="left"><img src="images/note.gif" border="0" width="17" height="17" alt="참고"></td>
+      <td valign="top" align="left"><strong>참고:</strong> CD를 복구한 후에는 원래 CD에 있었던 파일에 더 이상 액세스하지 못할 수도 있습니다. ScanDisc는 손상된 모든 CD를 복구할 수 없습니다.</td>
+    </tr>
+  </table>
+
+
+<p>
+  <a name="576710"> </a>  CD를 복구하려면 다음 단계를 수행하십시오. </p>
+
+<ol type="1">
+  <li value="1"><a name="576714"> </a>ScanDisc가 CD를 복구할 것인지 물으면 <strong>예</strong>를 누릅니다. 그러면 ScanDisc가 CD를 복구하고 ScanDisc 진행률 대화 상자가 나타납니다.    <dl>
+      <dt><a name="576716"> </a>복구가 완료되면 ScanDisc가 CD에 들어 있는 파일의 무결성을 검사할 수도 있습니다.</dt>
+    </dl>
+  <li value="2"><a name="576718"> </a><strong>완료</strong>를 누릅니다. </ol>
+
+  <a name="576722"> </a>  <h4>손상된 파일 복구</h4>
+
+<p>
+  <a name="576746"> </a>  ScanDisc는 CD를 복구한 후 CD에 들어 있는 파일의 무결성을 검사하여 손상된 파일이 있는지 확인합니다. 손상된 파일을 찾으면 그 파일을 다른 위치(예: 하드 디스크나 플로피 디스크)로 복사할 것인지 묻습니다.</p>
+
+
+<p>
+  <a name="576748"> </a>  손상된 파일을 복구하려면 다음 단계를 수행하십시오.</p>
+
+<ol type="1">
+  <li value="1"><a name="576754"> </a>ScanDisc가 손상된 파일을 찾았다고 알리면 <strong>예</strong>를 누릅니다. 그러면 대상 선택 대화 상자가 나타납니다.   <li value="2"><a name="576758"> </a>대상 드라이브 드롭다운 목록 상자에서 파일을 복사할 위치를 선택합니다.     <dl>
+      <dt><a name="576760"> </a>파일을 복구하고 있는 CD 레코더를 제외한 모든 컴퓨터 드라이브 중에서 하나를 선택할 수 있습니다. 네트워크에 연결된 다른 컴퓨터에 파일을 복사하려면 먼저 드라이브를 매핑해야 합니다. 드라이브 매핑에 대한 자세한 내용은 운영 체제 설명서를 참조하십시오. </dt>
+    </dl>
+  <li value="3"><a name="576764"> </a>대상 폴더 목록에서 파일을 복사할 폴더를 선택합니다.     <dl>
+      <dt><a name="576769"> </a>새 폴더를 만들려면 <strong>새 폴더</strong> <img src="images/dcd_bas6.jpg" height="25" width="26" alt="">
+를 누르고 폴더 이름을 입력하십시오. </dt>
+    </dl>
+  <li value="4"><a name="576773"> </a><strong>복사</strong>를 누릅니다. 그러면 ScanDisc 진행률을 보여주는 파일 복사 진행 상황 대화 상자가 나타납니다.   <li value="5"><a name="576779"> </a>복구 프로세스를 계속하려면 <strong>완료</strong>를 누르십시오. 그러면 복사된 파일 중에서 손상된 파일을 보여주는 손상된 파일 대화 상자가 나타납니다.  <li value="6"><a name="576781"> </a>ScanDisc 프로세스를 계속하려면 <strong>계속</strong>을 누르십시오.     <dl>
+      <dt><a name="576785"> </a>ScanDisc가 복구하지 못한 파일이 있으면 해당 파일 목록이 포함된 복구 불가능 대화 상자가 나타납니다.</dt>
+      <dt><a name="1058966"> </a>ScanDisc 프로세스가 완료되었음을 알리는 ScanDisc 진행률 대화 상자가 나타납니다. </dt>
+    </dl>
+</ol>
+
+<p>
+  <a name="1062741"> </a>  </p>
+
+<hr>
+
+<p><a href="index.htm">목차 페이지로 돌아가기</a></p>
+
+</body>
+</html>

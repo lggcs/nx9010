@@ -1,0 +1,38 @@
+[CVA File Information]
+CVA Version=2
+CVASyntaxVersion=1.6A
+
+[Software Title]
+US=Marketing Tweak Scripts
+
+
+[US.Software Description]
+Cross-platform Tweaks to brand the OS with the Compaq or HP logo, wall paper, IE Favorites and URL's.
+
+[General]
+DeliverableID=
+PN=229857-B2R
+Type=Application
+Category=OS AND OS ENHANCEMENTS
+TargetPartition=Primary
+InstallsSystemComponents=0
+Version=1.00
+Revision=R
+Pass=8
+MaxEncryptionLevel=     
+UserMustBeLoggedIn=0
+RequiresAdminPriviledges=0
+SystemMustBeRebooted=0
+InstallableUpdate=0
+VendorVersion=
+DistributionMethod=Pre Install,Restore CD
+
+[SupportedLanguages]
+Languages=GLOBAL
+Default_UI=US_UI
+
+[Operating Systems]
+WinXP32c=oem
+Winxp32p=oem
+win2000=oem
+

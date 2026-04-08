@@ -1,0 +1,342 @@
+;-----------------------------------------------
+; ATI Display Information file : ATIIXPAG.INF
+; Installation INF for the ATI display driver.
+; Copyright(C) 1998-2002 ATI Technologies Inc.
+; Windows XP
+; Base INF Last Updated 2002/08/01
+
+[Version]
+Signature="$Windows NT$"
+Provider=%ATI%
+ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
+Class=Display
+DriverVer=08/15/2002, 6.13.10.6138
+CatalogFile=CX_06126.CAT
+
+[DestinationDirs]
+DefaultDestDir      = 11
+ati2mtag.Miniport   = 12  ; drivers
+ati2mtag.Display    = 11  ; system32
+
+[ControlFlags]
+ExcludeFromSelect=*
+;
+; Driver information
+;
+
+[Manufacturer]
+%ATI% = ATI.Mfg
+
+[ATI.Mfg]
+"IGP 340M" = ati2mtag_RS200M, PCI\VEN_1002&DEV_4337&SUBSYS_002A103C
+"RADEON IGP 345M" = ati2mtag_RS200M, PCI\VEN_1002&DEV_4337&SUBSYS_0850103C
+;
+; General installation section
+;
+
+[ati2mtag_RS200M]
+Include=msdv.inf
+CopyFiles=ati2mtag.Miniport, ati2mtag.Display, ati2mtag.OpenGL, ati2mtag.Desktop, Uninstall.CopyFiles;, DVCR.CopyCodec
+AddReg=Uninstall.AddReg
+;UpdateInis=DVCR.UpdateIni
+UninstallFiles=ati2mtag.Desktop, Uninstall.CopyFiles
+UninstallReg=Uninstall.AddReg, ati2mtag_SoftwareDesktopSettings
+CleanFiles=ati2mtag.Miniport, ati2mtag.Display, ati2mtag.OpenGL
+CleanReg=ati2mtag_SoftwareDeviceSettings, ati2mtag_RS200M_SoftwareDeviceSettings, atioglxx_OpenGLSoftwareSettings
+CleanService=ati2mtag_RemoveService
+
+[ati2mtag_RemoveService]
+ati2mtag
+Ati HotKey Poller
+Ati HotKey Poller
+;
+; File sections
+;
+
+[Uninstall.CopyFiles]
+atiicdxx.dll
+atiicdxx.vxd
+atricdxx.enu
+atiiiexx.dll
+
+[ati2mtag.Miniport]
+ati2mtag.sys
+
+[ati2mtag.Display]
+ati2dvag.dll
+Ati2mdxx.exe
+ati3d1ag.dll
+ati3d2ag.dll
+ati3duag.dll
+atitvo32.dll
+
+[ati2mtag.OpenGL]
+atioglxx.dll
+
+[ati2mtag.Desktop]
+
+[Uninstall.AddReg]
+HKLM,"Software\Microsoft\Windows\CurrentVersion\Uninstall\ATI Display Driver",DisplayName,,"ATI Display Driver"
+HKLM,"Software\Microsoft\Windows\CurrentVersion\Uninstall\ATI Display Driver",UninstallString,,"rundll32 %11%\atiiiexx.dll,_InfEngUnInstallINFFile_RunDLL@16 -force_restart -flags:0x2010001 -inf_class:DISPLAY -clean"
+;
+; Service Installation
+;
+
+[ati2mtag_RS200M.Services]
+AddService = ati2mtag, 0x00000002, ati2mtag_Service_Inst, ati2mtag_EventLog_Inst
+DelService = ATI HotKey Poller. 0x00000200
+
+[ati2mtag_Service_Inst]
+ServiceType    = 1                  ; SERVICE_KERNEL_DRIVER
+StartType      = 1                  ; SERVICE_SYSTEM_START
+ErrorControl   = 0                  ; SERVICE_ERROR_IGNORE
+LoadOrderGroup = Video
+ServiceBinary  = %12%\ati2mtag.sys
+
+[ati2mtag_EventLog_Inst]
+AddReg = ati2mtag_EventLog_AddReg
+
+[ati2mtag_EventLog_AddReg]
+HKR,,EventMessageFile,0x00020000,"%SystemRoot%\System32\IoLogMsg.dll;%SystemRoot%\System32\drivers\ati2mtag.sys"
+HKR,,TypesSupported,0x00010001,7
+
+[ati2mtag_RS200M.SoftwareSettings]
+AddReg = ati2mtag_SoftwareDeviceSettings
+AddReg = ati2mtag_RS200M_SoftwareDeviceSettings
+AddReg = atioglxx_OpenGLSoftwareSettings
+DelReg = ati2mtag_RemoveDeviceSettings
+
+[ati2mtag_RS200M_SoftwareDeviceSettings]
+HKR,, DALRULE_NOTVANDLCDONCRTC,             %REG_DWORD%,    1
+HKR,, DALOPTION_MinResBCD,                  %REG_BINARY%,   00,00,00,00,00,00,00,60
+HKR,, WmAgpMaxIdleClk,                      %REG_DWORD%,    0x20
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Run",ATIModeChange,,"Ati2mdxx.exe"
+HKR,, DALR6 CRT_MaxModeInfo,                  %REG_BINARY%,00,00,00,00,40,06,00,00,B0,04,00,00,00,00,00,00,3C,00,00,00
+HKR,, DisableFullAdapterInit,      %REG_DWORD%,    0
+HKR,, DALNonStandardModesBCD1, %REG_BINARY%,14,00,10,50,00,00,00,60,12,80,06,00,00,00,00,60,10,24,04,80,00,00,00,60,08,00,04,80,00,00,00,60,10,24,06,00,00,00,00,60,12,80,07,68,00,00,00,60
+HKR,, DALRestrictedModesBCD1, %REG_BINARY%,10,24,06,00,00,00,00,00,19,20,12,00,00,00,00,00,18,00,14,40,00,00,00,00,20,48,15,36,00,00,00,00,17,92,13,44,00,00,00,00,12,80,07,68,00,00,00,00,12,80,07,68,00,00,00,00,12,80,06,00,00,00,00,00
+HKR,, DALRestrictedModesBCD2, %REG_BINARY%,10,24,04,80,00,00,00,00,19,20,14,40,00,00,00,00,19,20,10,80,00,00,00,00,08,00,04,80,00,00,00,00,12,80,09,60,00,00,00,00,11,52,08,64,00,00,00,00
+HKR,, DALRULE_ENABLEDALRESUMESUPPORT, %REG_DWORD%,   1
+HKR,, ExtEvent_EnablePolling,      %REG_DWORD%,    1
+HKR,, ExtEvent_EnableMouseRotation,      %REG_DWORD%,    0
+HKR,, ExtEvent_BroadcastDispChange,      %REG_DWORD%,    0
+HKR,, ExtEvent_EnablePowerPlay,      %REG_DWORD%,    0
+HKR,, DALRULE_POWERPLAYFORCEREFRESHSCREEN,      %REG_DWORD%,    0
+HKR,, ExtEvent_DriverMessageSupport,      %REG_DWORD%,    0
+HKR,, GCORULE_DisableHotKeyIfOverlayAllocated,          %REG_DWORD%,    0
+HKR,, GCORULE_DisableHotKeyIfDDExclusiveMode,          %REG_DWORD%,    1
+HKR,, ExtEvent_LCDSetMaxResOnDockChg,      %REG_DWORD%,    0
+HKR,, TVDisableModes,   %REG_DWORD%,    0
+HKR,, DALRULE_LCDSHOWRESOLUTIONCHANGEMESSAGE, %REG_DWORD%, 0
+HKR,, DALRULE_GETLCDFAKEEDID, %REG_DWORD%, 1
+HKR,, GCORULE_ENABLERMXFILTER, %REG_DWORD%,   0
+
+[ati2mtag_SoftwareDeviceSettings]
+HKR,, DDC2Disabled,                         %REG_DWORD%,    0
+HKR,, DisableBlockWrite,                    %REG_DWORD%,    1
+HKR,, DisableDMACopy,                       %REG_DWORD%,    0
+HKR,, InstalledDisplayDrivers,              %REG_MULTI_SZ%, ati2dvag
+HKR,, MultiFunctionSupported,               %REG_DWORD%,    1
+HKR,, TestEnv,                              %REG_DWORD%,    0
+HKR,, TimingSelection,                      %REG_DWORD%,    0
+HKR,, VgaCompatible,                        %REG_DWORD%,    0
+HKR,,"Adaptive De-interlacing",             %REG_DWORD%,    1
+HKR,,"VPE Adaptive De-interlacing",         %REG_DWORD%,    1
+HKR,, GCOOPTION_DisableGPIOPowerSaveMode,   %REG_DWORD%,    1
+HKLM,"Software\ATI Technologies\Desktop",NoAtipta,,"0"
+HKLM,"Software\ATI Technologies\CBT",ReleaseVersion,,"7.74.3.1.1-020815m-006126C-HP"
+HKR,, ReleaseVersion,,"7.74.3.1.1-020815m-006126C-HP"
+HKR,, BuildNumber,,"06126"
+HKR,, drv,, "ati2dvag.dll"
+HKR,, DALGameGammaScale,       %REG_DWORD%,   0x00646464
+HKR,"ATI WDM Configurations","PnP ID Version",%REG_SZ%,"21"
+HKR,, DALRULE_SETDEFAULTMODETO32BPP,      %REG_DWORD%,    1
+HKR,, DisableTimeStampWriteBack,   %REG_DWORD%,    0
+HKR,, DALRULE_GETVGAEXPANSIONATBOOT,                  %REG_DWORD%,    0
+HKLM, "Software\CLASSES\CLSID\{EBB5845F-CA80-11CF-BD3C-008029E89281}\InProcServer32",,,"atitvo32.dll"
+HKLM, "Software\CLASSES\CLSID\{EBB5845F-CA80-11CF-BD3C-008029E89281}\InProcServer32",ThreadingModel,,"Both"
+HKR,MMLIB,ForceOneField,		    %REG_DWORD%,    0
+HKR,, DisableTiling,                        %REG_DWORD%,    0
+HKR,, ExtEvent_EnableHotPlug,      %REG_DWORD%,    0
+HKR,, DisableHotPlugDFP,	%REG_DWORD%,	1
+HKR,, TVContrastDefaultNTSC,        %REG_DWORD%,    88
+HKR,, OvlTheaterMode, %REG_BINARY%, 00,00,00,00
+HKR,, DisableOvlTheaterMode,%REG_DWORD%,1
+HKR,, UseVMRPitch,                        %REG_DWORD%,    1
+HKR,, DisableMMSnifferCode,               %REG_DWORD%,    0
+HKR,, DisableProgPCILatency,               %REG_DWORD%,    0
+HKR,, DALRULE_NOTVANDCRTONSAMECONTROLLER,   %REG_DWORD%,    1
+HKR,, DALRULE_GetTVFakeEDID,        %REG_DWORD%,    1
+HKR,, Catalyst_Version,,"0"
+HKR,, DALRULE_REGISTRYACCESS,      %REG_DWORD%,    0
+HKR,, DALRULE_RESTRICTCRTANALOGDETECTIONONEDIDMISMATCH,   %REG_DWORD%,    0
+HKR,, DALRULE_ENABLEDRIVERMODEPRUNNING,   %REG_DWORD%,    0
+
+[atioglxx_OpenGLSoftwareSettings]
+HKLM, "Software\Microsoft\Windows NT\CurrentVersion\OpenGLDrivers\ati2dvag", Version, %REG_DWORD%, 2
+HKLM, "Software\Microsoft\Windows NT\CurrentVersion\OpenGLDrivers\ati2dvag", DriverVersion, %REG_DWORD%, 1
+HKLM, "Software\Microsoft\Windows NT\CurrentVersion\OpenGLDrivers\ati2dvag", Flags, %REG_DWORD%, 1
+HKLM, "Software\Microsoft\Windows NT\CurrentVersion\OpenGLDrivers\ati2dvag", Dll, %REG_SZ%, atioglxx.dll
+
+[ati2mtag_SoftwareDesktopSettings]
+HKR,"Desktop",DetectLoad,1,08,00,00,00
+;[DriverInfoAddReg]
+; This section is added to all INFs to add registry entries for Driver Info.
+HKLM,Software\InstalledOptions\%DriverOEM%\%DriverFamily%\%DriverMfgr%\%DriverProduct%,Description,,%DriverDescription%
+HKLM,Software\InstalledOptions\%DriverOEM%\%DriverFamily%\%DriverMfgr%\%DriverProduct%,CurrentVer,,%DriverOEMVersion%
+HKLM,Software\InstalledOptions\%DriverOEM%\%DriverFamily%\%DriverMfgr%\%DriverProduct%,Ver_%DriverOEMVersion%,,%DriverVersionID%
+HKLM,Software\InstalledOptions\%DriverOEM%\%DriverFamily%\%DriverMfgr%\%DriverProduct%,BaseDriverFileName,,%BaseDriverFileName%
+HKLM,Software\InstalledOptions\%DriverOEM%\%DriverFamily%\%DriverMfgr%\%DriverProduct%,BaseDriverFileVersion,,%BaseDriverFileVersion%
+
+[ati2mtag_RemoveDeviceSettings]
+HKR,"Desktop",NoAtipta
+HKR,, ActiveBusCaps
+HKR,, Adaptive De-interlacing
+HKR,, AgpLevel
+HKR,, AntiAlias
+HKR,, ATIPoll
+HKR,, DALCurrentObjectData
+HKR,, DALLastConnected
+HKR,, DALLastSelected
+HKR,, DALLastTypes
+HKR,, DALNonStandardModesBCD
+HKR,, DALObjectData
+HKR,, DALObjectData0
+HKR,, DALObjectData1
+HKR,, DALR6 CRT_MaxModeInfo
+HKR,, DALR6 CRT2_MaxModeInfo
+HKR,, DALR6 DFP_MaxModeInfo
+HKR,, DALR6 DFPx_MaxModeInfo
+HKR,, DALR6 GCO_Index0
+HKR,, DALRestrictedModesBCD
+HKR,, DALRULE_ADDNATIVEMODESTOMODETABLE
+HKR,, DALRULE_CRTSUPPORTSALLMODES
+HKR,, DALRULE_DISABLEBANDWIDTH
+HKR,, DALRULE_DISPLAYSRESTRICTMODES
+HKR,, DALRULE_NOCRTANDLCDONSAMECONTROLLER
+HKR,, DALRULE_NOFORCEBOOT
+HKR,, DALRULE_NOTVANDCRTONSAMECONTROLLER
+HKR,, DALRULE_RESTRICTUNKNOWNMONITOR
+HKR,, DALRULE_SAVEPANLOCK
+HKR,, DALSelectObjectData0
+HKR,, DALSelectObjectData1
+HKR,, DDC2Disabled
+HKR,, DefaultMode
+HKR,, DFPRULE_HotplugSupported
+HKR,, DisableAGP
+HKR,, DisableAGPDFB
+HKR,, DisableAGPPM4
+HKR,, DisableAGPTexture
+HKR,, DisableAGPWrite
+HKR,, DisableBlockWrite
+HKR,, DisableD3D
+HKR,, DisableDMA
+HKR,, DisableDMACopy
+HKR,, DisableDrvAlphaBlend
+HKR,, DisableDrvStretchBlt
+HKR,, DisableDynamicEnableMode
+HKR,, DisableEngine
+HKR,, DisableEnumAllChilds
+HKR,, DisableFullAdapterInit
+HKR,, DisableHierarchicalZ
+HKR,, DisableHWAAFonts
+HKR,, DisableIDCT
+HKR,, DisableLCD
+HKR,, DisableMMLIB
+HKR,, DisableOpenGLScrAccelerate
+HKR,, DisablePllInit
+HKR,, DisablePrimaryTiling
+HKR,, DisableRptrWriteBack
+HKR,, DisableTCL
+HKR,, DisableTiling
+HKR,, DisableTimeStampWriteBack
+HKR,, DisableUSWC
+HKR,, DisableVideoUSWC
+HKR,, DisableVPE
+HKR,, EnableWaitUntilIdxTriList2
+HKR,, ExtEvent_BroadcastDispChange
+HKR,, ExtEvent_DriverMessageSupport
+HKR,, ExtEvent_EnableChgLCDResOnHotKey
+HKR,, ExtEvent_EnableHotPlug
+HKR,, ExtEvent_EnableMouseRotation
+HKR,, ExtEvent_EnablePolling
+HKR,, ExtEvent_EnablePowerPlay
+HKR,, ExtEvent_LCDSetMaxResOnDockChg
+HKR,, ExtEvent_UpdateAdapterInfoOnHK
+HKR,, GCORULE_HIGHDISPRI
+HKR,, GCORULE_R200TVPLLWA
+HKR,, LVB
+HKR,, MaxAgpVb
+HKR,, MaxAGPVB
+HKR,, MaxLocalVb
+HKR,, MaxLocalVB
+HKR,, MemInitLatencyTimer
+HKR,, QSindirectBufferLocation
+HKR,, QSringBufferLocation
+HKR,, RequestedBusCaps
+HKR,, SubmitOnDraw
+HKR,, TestedBusCaps
+HKR,, TestEnv
+HKR,, TimingSelection
+HKR,, TVR200Flag
+HKR,, VgaCompatible
+HKR,, VPE Adaptive De-interlacing
+HKR,, DALInstallFlag
+
+[ati2mtag_RS200M.GeneralConfigData]
+MaximumDeviceMemoryConfiguration=128
+MaximumNumberOfDevices=4
+;
+; Source file information
+;
+
+[SourceDisksNames.x86]
+1 = %DiskId%,,,.\BX_05430
+
+[SourceDisksNames.ia64]
+1 = %DiskID%,,,.\BX_05430
+
+[SourceDisksFiles]
+ati2dvag.dll=1
+ati2mdxx.exe=1
+ati2mtag.sys=1
+ati3d1ag.dll=1
+ati3d2ag.dll=1
+ati3duag.dll=1
+atiicdxx.dll=1
+atiicdxx.vxd=1
+atiiiexx.dll=1
+atioglxx.dll=1
+atitvo32.dll=1
+atricdxx.enu=1
+
+[Strings]
+;
+; Non-Localizable Strings
+;
+REG_SZ         = 0x00000000
+REG_MULTI_SZ   = 0x00010000
+REG_EXPAND_SZ  = 0x00020000
+REG_BINARY     = 0x00000001
+REG_DWORD      = 0x00010001
+SERVICEROOT    = System\CurrentControlSet\Services
+;
+; Localizable Strings
+;
+DiskId       = "ATI Technologies Inc. Installation DISK (VIDEO)"
+GraphAdap    = "Graphics Adapter"
+ATI          = "ATI Technologies Inc."
+ATIR200="Chaplin (R200)" 
+; Driver Information Entries
+; These items will be set by IHV...
+DriverMfgr="ATI Technologies Inc."			; IHV name
+DriverVersionID="7.xx"					; The IHV driver version
+BaseDriverFileName="ati2mtag.sys" 			; Key file for version 
+BaseDriverFileVersion="5.13.01.3210" 			; version of key file 
+; These items will be set by IHV and updated by OEM 
+DriverOEM="ATI Technologies Inc."			; name of the OEM 
+DriverFamily="Video" 					; device family (NIC, Storage, Video...)
+DriverProduct="ATI Radeon" 				; Specific Name of device (chipset, for example)
+DriverDescription="Graphics Driver" 			; Description of device (product name, OS or system supported)
+DriverOEMVersion="Centralized Build"                    ; OEM-specified version 
+; ; 	          	  	          	         	 	        	 	   	     		                                                            

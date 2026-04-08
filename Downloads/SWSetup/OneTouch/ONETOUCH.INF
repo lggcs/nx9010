@@ -1,0 +1,133 @@
+[Version]
+signature="$Windows NT$"
+Class=Keyboard
+ClassGUID={4D36E96B-E325-11CE-BFC1-08002BE10318}
+Provider=%Provider%
+CatalogFile=OneTouch.CAT
+DriverVer=01/30/2003,1.6.8
+
+[ClassInstall32]
+AddReg=keyboard_class_addreg
+
+[keyboard_class_addreg]
+HKR,,,,%KeyboardClassName%
+HKR,,Icon,,"-2"
+HKR,,Installer32,,"SysSetup.Dll,KeyboardClassInstaller"
+HKR,,NoInstallClass,,"1"
+
+[ControlFlags]
+ExcludeFromSelect = *PNP030B, *PNP0303
+
+; Manufacturers
+;----------------------------------------
+[Manufacturer]
+%Manufacturer%=MMKBD
+
+; Driver sections
+;----------------------------------------
+[MMKBD]
+%*PNP030b.DeviceDesc%=MMKBD_Inst,*PNP030b
+%*PNP0303.DeviceDesc%=MMKBD_Inst,*PNP0303
+
+; Disk & Directory sections
+;----------------------------------------
+[DestinationDirs]
+MMK_Driver.CopyList = 10, System32\Drivers
+
+CoInstaller.InstallCopyFiles = 11 ; System directory
+
+DefaultDestDir = 24, %ProgramFMLong%\%MMKeyboardLong%
+
+[SourceDisksNames]
+1=%DiskName%,Instd1
+
+[SourceDisksFiles]
+; Catelog File
+;ONETOUCH.CAT = 1
+
+; CoInstaller Library
+FILTRCOI.DLL = 1
+
+; Driver
+DKbFltr.SYS = 1
+
+; Install sections
+;----------------------------------------
+[MMKBD_Inst]
+; perform port related actions from keyboard.inf
+;Include=keyboard.inf
+;Needs=STANDARD_Inst
+
+DriverVer=01/30/2003,1.6.8
+CopyFiles = MMK_Driver.CopyList
+AddReg = MMK.AddReg
+DelReg = MMK.DelReg
+
+; File sections
+[MMK_Driver.CopyList]
+DKbFltr.SYS
+
+[MMK.DelReg]
+HKCU,"Software\Hewlett-Packard\One-Touch"
+
+[MMK.AddReg]
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce",One-touch,,"RunDll32.EXE ""%1%\ExecBat.DLL"",ExecBat ""%1%\Setup.EXE /I"""
+
+; Service Installation
+[MMKBD_Inst.Services]
+AddService = DKbFltr,  , DKbFltr_Service_Inst
+
+; Install the port driver and mouclass from keyboard.inf
+Include=keyboard.inf
+Needs=STANDARD_Inst.Services
+
+[DKbFltr_Service_Inst]
+DisplayName    = %DKbFltr.SvcDesc%
+ServiceType    = 1		    ; SERVICE_KERNEL_DRIVER
+StartType      = 3		    ; SERVICE_DEMAND_START
+ErrorControl   = 0		    ; SERVICE_ERROR_IGNORE
+LoadOrderGroup = Keyboard Port
+ServiceBinary  = %12%\DKbFltr.SYS
+
+;[MMKBD_Inst.HW]
+;; Add the device upper filter
+;AddReg = MMKBD_Inst.HW.AddReg
+
+;; run the directives need by the port driver
+;Include=keyboard.inf
+;Needs=STANDARD_Inst.HW
+
+;[MMKBD_Inst.HW.AddReg]
+;HKR,,"UpperFilters",0x00010000,"DKbFltr"
+
+;; New Add
+[MMKBD_Inst.CoInstallers]
+CopyFiles = CoInstaller.InstallCopyFiles
+AddReg = MMKBD_Inst.CoInstallers_AddReg
+
+[MMKBD_Inst.CoInstallers_AddReg]
+HKR,,CoInstallers32,0x00010000,"FiltrCoI.dll,UpperFilterCoInstaller"
+
+[CoInstaller.InstallCopyFiles]
+FILTRCOI.DLL
+
+;; New Add
+
+[Strings]
+DKbFltr.SvcDesc="Dritek Keyboard Filter Driver"
+KeyboardClassName= "Keyboards"
+
+Provider="Quanta"
+Manufacturer="Quanta"
+*PNP030b.DeviceDesc="One-Touch Buttons"
+*PNP0303.DeviceDesc="One-Touch Buttons"
+
+; for Install Directory
+ProgramFMLong = "Program Files"
+ProgramFM = "Progra~1"
+MMKeyboard = "HPQ\One-To~1"
+MMKeyboardLong = "HPQ\One-Touch"
+
+; for FiltrCoI.DLL
+UpperFilters = "DKbFltr"
+DiskName = "One-Touch Disk"

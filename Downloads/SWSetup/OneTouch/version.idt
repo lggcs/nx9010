@@ -1,0 +1,10 @@
+[Previous Version]
+Version = 1.6.8
+Date = 01/30/2003
+Run = QT4HPOT
+Execute = Onetouch.exe
+
+[Settings]
+Older Driver is not Leagel to Install = 1
+Verify Version = 1
+Verify Date = 1

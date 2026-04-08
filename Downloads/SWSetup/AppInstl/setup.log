@@ -1,0 +1,10 @@
+[InstallShield Silent]
+Version=v5.00.000
+File=Log File
+[Application]
+Name=Software Setup
+Version=2.00 B4
+Company=HPQ
+Lang=0009
+[ResponseResult]
+ResultCode=0
